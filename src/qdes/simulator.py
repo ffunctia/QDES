@@ -1,3 +1,5 @@
+import time
+import warnings
 from itertools import combinations
 import numpy as np
 
@@ -18,7 +20,8 @@ from .constants import (
     CPP_ENTANGLED_CHUNK,
     CPP_NORM_EPS,
     MAX_FUSION_QUBITS,
-    RAND_SEED
+    RAND_SEED,
+    DEFAULT_RESPLIT_MODE
 )
 from .gates import make_gate, compute_sp, compute_ep
 
@@ -54,15 +57,47 @@ def _get_inference():
             from .entanglement_inference import EntanglementInference
             _inference = EntanglementInference()
         except Exception as e:
-            print(f"Onnx model is not available: {e}")
+            warnings.warn(f"ONNX model is not available, ML resplit disabled: {e}")
             _inference = None
         _INFERENCE_LOADED = True
     return _inference
+#+
+def _components(qs, linked):
+    parent = {q: q for q in qs}
+    def find(x):
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+    for i, qi in enumerate(qs):
+        for qj in qs[i+1:]:
+            if linked(qi, qj):
+                parent[find(qj)] = find(qi)
+    clusters = {}
+    for q in qs:
+        clusters.setdefault(find(q), []).append(q)
+    return list(clusters.values())
 
 class QuantumSystem:
-    def __init__(self, n_qubits):
-            
-        self.n = min(n_qubits, MAX_QUBITS)         
+    def __init__(self, n_qubits, resplit_mode=DEFAULT_RESPLIT_MODE,
+                 split_tol=CPP_ENTANGLED_TOL, max_split_error=None):
+        if resplit_mode not in ("ml", "rule", "none"):
+            raise ValueError("resplit_mode must be 'ml', 'rule' or 'none'.")
+        self.resplit_mode = resplit_mode
+        self.split_tol = split_tol
+        self.max_split_error = max_split_error
+        self.stats = {
+            "inference_calls": 0, "inference_time_s": 0.0, "inference_errors": 0,
+            "verify_calls": 0, "verify_time_s": 0.0,
+            "splits_accepted": 0, "split_error_sum": 0.0, "split_error_sqrt_sum": 0.0,
+            "model_size_mb": float("nan"), "model_load_rss_mb": float("nan"),
+            "bsi": [],
+        }
+
+        if resplit_mode == "ml" and n_qubits > MAX_QUBITS:
+            warnings.warn(f"The trained model covers {MAX_QUBITS} qubits; ML proposals are disabled.")
+
+        self.n = n_qubits
         self.groups = {}          
         self.qubit_to_group = {}  
         self.group_qubits = {}    
@@ -102,11 +137,20 @@ class QuantumSystem:
             if gid not in self._fusion_ops:
                 self._fusion_ops[gid] = []
             self._fusion_ops[gid].append((gate, target_qubits))
+            self._record_bsi()
             return
 
         gids_involved = list(dict.fromkeys(self.qubit_to_group[q] for q in target_qubits))
         self._flush_fusion(gid_list=gids_involved)
         self._execute_gate(gate, target_qubits)
+        self._record_bsi()
+    #+
+    def _record_bsi(self):
+        self.stats["bsi"].append(sum((len(g) / self.n) ** 2 for g in self.group_qubits.values() if len(g) > 1))
+    #+
+    def split_error_bound(self):
+        # Worst-case cumulative infidelity bound (sum_i sqrt(eps_i))^2.
+        return self.stats["split_error_sqrt_sum"] ** 2
     #+
     def _can_queue_gate(self, target_qubits):
         if len(set(self.qubit_to_group[q] for q in target_qubits)) != 1:
@@ -238,10 +282,28 @@ class QuantumSystem:
         inf = _get_inference()
         if inf is None:
             return None
+        self.stats["model_size_mb"] = inf.model_size_mb
+        self.stats["model_load_rss_mb"] = inf.load_rss_delta_mb
+        t0 = time.perf_counter()
         try:
             return inf.predict(self.gate_history)
         except Exception:
+            self.stats["inference_errors"] += 1
             return None
+        finally:
+            self.stats["inference_calls"] += 1
+            self.stats["inference_time_s"] += time.perf_counter() - t0
+    #+
+    def _rule_components(self, qubits):
+        # Deterministic baseline: interaction graph of 2-qubit gates inside the group,
+        # edges of a measured (extracted) qubit are dropped.
+        edges = set()
+        for q0, q1, op_name, _, _ in self.gate_history:
+            if op_name.startswith("MEASURE"):
+                edges = {e for e in edges if q0 not in e}
+            elif q0 != q1:
+                edges.add(frozenset((q0, q1)))
+        return _components(qubits, lambda a, b: frozenset((a, b)) in edges)
     #+
     def _resplit_dispatch(self, gid, merge_components=None):
         sv = self.groups[gid] 
@@ -263,9 +325,13 @@ class QuantumSystem:
             right_qs = [q for q in qubits if q not in cand_set]
             sub_idx = [qubits.index(q) for q in left_qs]
             comp_idx = [qubits.index(q) for q in right_qs]
-            
-            if not is_entangled_no_copy(sv, np.array(sub_idx, dtype=DTYPE_INT), np.array(comp_idx, dtype=DTYPE_INT),
-                                        CPP_FACTOR_ENTANGLED_EPS, CPP_ENTANGLED_TOL, CPP_ENTANGLED_CHUNK):
+
+            t0 = time.perf_counter()
+            entangled = is_entangled_no_copy(sv, np.array(sub_idx, dtype=DTYPE_INT), np.array(comp_idx, dtype=DTYPE_INT),
+                                             CPP_FACTOR_ENTANGLED_EPS, self.split_tol, CPP_ENTANGLED_CHUNK)
+            self.stats["verify_calls"] += 1
+            self.stats["verify_time_s"] += time.perf_counter() - t0
+            if not entangled:
                 return (left_qs, right_qs, sub_idx, comp_idx)
             return None
 
@@ -280,33 +346,20 @@ class QuantumSystem:
                     if found_partition: break
                 if found_partition: break
 
-        # 2. ML based 3-stage approach
-        if not found_partition:
+        # 2a. Deterministic interaction-graph rule
+        if not found_partition and self.resplit_mode == "rule":
+            comps = self._rule_components(qubits)
+            if len(comps) > 1:
+                for comp in comps:
+                    found_partition = _try(comp)
+                    if found_partition: break
+
+        # 2b. ML based 3-stage approach
+        if not found_partition and self.resplit_mode == "ml" and self.n <= MAX_QUBITS:
             prob_matrix = self._get_ml_predictions()
             if prob_matrix is not None:
                 def get_components(qs, threshold):
-                    parent = {q: q for q in qs}
-
-                    def find(x):
-                        while parent[x] != x:
-                            parent[x] = parent[parent[x]]
-                            x = parent[x]
-                        return x
-
-                    def union(x, y):
-                        rx, ry = find(x), find(y)
-                        if rx != ry:
-                            parent[ry] = rx
-
-                    for i, qi in enumerate(qs):
-                        for qj in qs[i+1:]:
-                            if prob_matrix[qi, qj] > threshold:
-                                union(qi, qj)
-
-                    clusters = {}
-                    for q in qs:
-                        clusters.setdefault(find(q), []).append(q)
-                    return list(clusters.values())
+                    return _components(qs, lambda a, b: prob_matrix[a, b] > threshold)
 
                 # Stage 1: Not entangled
                 comps_04 = get_components(qubits, THRESHOLD_NOT_ENTANGLED)
@@ -333,8 +386,16 @@ class QuantumSystem:
         # Partitioning and new groups
         if found_partition:
             left_qs, right_qs, sub_idx, comp_idx = found_partition
-            sv_a, sv_b = factor_rank1_no_copy(sv, np.array(sub_idx, dtype=DTYPE_INT), 
-                                              np.array(comp_idx, dtype=DTYPE_INT), CPP_FACTOR_ENTANGLED_EPS)
+            sv_a, sv_b, split_fid = factor_rank1_no_copy(sv, np.array(sub_idx, dtype=DTYPE_INT),
+                                                         np.array(comp_idx, dtype=DTYPE_INT), CPP_FACTOR_ENTANGLED_EPS)
+            eps = max(0.0, 1.0 - split_fid)
+            self.stats["splits_accepted"] += 1
+            self.stats["split_error_sum"] += eps
+            self.stats["split_error_sqrt_sum"] += eps ** 0.5
+            if self.max_split_error is not None and self.split_error_bound() > self.max_split_error:
+                warnings.warn(f"Cumulative split error bound {self.split_error_bound():.3e} "
+                              f"exceeds max_split_error={self.max_split_error:.1e}")
+                self.max_split_error = None  # warn once
 
             del sv
             del self.groups[gid]
@@ -353,9 +414,14 @@ class QuantumSystem:
             self._resplit_dispatch(gid_a)
             self._resplit_dispatch(gid_b)
     #+
-    def measure(self, qubit):
+    def prob_one(self, qubit):
         self._flush_fusion()
-        self.gate_history.append((qubit, qubit, "MEASURE", -1.0, -1.0))
+        gid = self.qubit_to_group[qubit]
+        return measure_probability(self.groups[gid], self.group_qubits[gid].index(qubit))
+    #+
+    def measure(self, qubit, outcome=None):
+        # outcome: force a branch (validation only); None samples it.
+        self._flush_fusion()
 
         gid = self.qubit_to_group[qubit]
         sv = self.groups[gid]
@@ -367,13 +433,15 @@ class QuantumSystem:
         p1 = min(max(p1, 0.0), 1.0)
         p0 = 1.0 - p1
  
-        result = int(np.random.choice([0, 1], p=[p0, p1]))
+        result = int(np.random.choice([0, 1], p=[p0, p1])) if outcome is None else int(outcome)
         norm_value = p1 if result == 1 else p0
+        self.gate_history.append((qubit, qubit, f"MEASURE_{result}", -1.0, -1.0))
  
         if k == 1:
             collapse_and_normalize(sv, local_idx, result, norm_value, CPP_NORM_EPS)
         else:
             self._remove_qubit_from_group(qubit, result, gid, qubits_in_group, sv, norm_value)
+        self._record_bsi()
         return result
     #+
     def sample(self, target_qubits=None, count=1000, return_counts=True, seed=None):
@@ -382,6 +450,8 @@ class QuantumSystem:
             target_qubits = list(range(self.n))
         elif isinstance(target_qubits, int):
             target_qubits = [target_qubits]
+        if len(target_qubits) > 64:
+            raise ValueError("At most 64 qubits can be sampled at once (64-bit outcomes); pass target_qubits.")
 
         if seed is None:
             seed = RAND_SEED()
@@ -454,6 +524,10 @@ class QuantumSystem:
     def custom_group_sizes(self):
         self._flush_fusion()
         return sorted(len(qubits) for qubits in self.group_qubits.values())
+    #+
+    def custom_groups(self):
+        self._flush_fusion()
+        return sorted(sorted(qubits) for qubits in self.group_qubits.values())
     #+
     def full_state(self):
         self._flush_fusion()

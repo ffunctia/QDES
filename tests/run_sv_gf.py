@@ -2,12 +2,15 @@ import sys
 import time
 import pickle
 import resource
+import numpy as np
 from qdes.gates import make_gate
 from qdes.sv_simulator_gf import StateVectorQuantumSystem
 
 def main():
     pickle_file = sys.argv[1]
     n_qubits = int(sys.argv[2])
+    if len(sys.argv) > 3:
+        np.random.seed(int(sys.argv[3]))
 
     with open(pickle_file, 'rb') as f:
         execution_plan = pickle.load(f)

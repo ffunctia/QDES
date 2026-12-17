@@ -1,0 +1,70 @@
+skipped vqe_uccsd_n28: more than 1000 gates
+skipped vqe_n24: more than 1000 gates
+skipped dnn_n16: 2016 gates
+skipped bwt_n21: more than 1000 gates
+skipped factor247_n15: more than 1000 gates
+skipped hhl_n14: more than 1000 gates
+skipped cc_n12: reset or classical control
+skipped square_root_n18: reset or classical control
+skipped ipea_n2: reset or classical control
+skipped hhl_n10: more than 1000 gates
+skipped inverseqft_n4: reset or classical control
+skipped dnn_n8: 1008 gates
+skipped vqe_uccsd_n4: "vqe_uccsd_n4.qasm:225,8: 'q' is not defined in this scope"
+skipped vqe_uccsd_n8: "vqe_uccsd_n8.qasm:10813,8: 'q' is not defined in this scope"
+skipped qec_sm_n5: reset or classical control
+skipped vqe_uccsd_n6: "vqe_uccsd_n6.qasm:2286,8: 'q' is not defined in this scope"
+skipped basis_trotter_n4: 1506 gates
+skipped shor_n5: reset or classical control
+51 circuits selected
+Fidelity test...
+SUMMARY circuits=44 ml:max|1-F|=1.492e-13 none:max|1-F|=1.492e-13 rule:max|1-F|=1.492e-13 SV-GF:max|1-F|=1.510e-13
+17:13:28 qec9xz_n17 (17 qubits, 53 gates) ml
+17:13:30 qec9xz_n17 (17 qubits, 53 gates) none
+17:13:30 qec9xz_n17 (17 qubits, 53 gates) rule
+17:13:30 qec9xz_n17 (17 qubits, 53 gates) sv_gf
+17:13:30 bigadder_n18 (18 qubits, 284 gates) ml
+17:13:31 bigadder_n18 (18 qubits, 284 gates) none
+17:13:31 bigadder_n18 (18 qubits, 284 gates) rule
+17:13:31 bigadder_n18 (18 qubits, 284 gates) sv_gf
+17:13:31 qft_n18 (18 qubits, 783 gates) ml
+17:13:32 qft_n18 (18 qubits, 783 gates) none
+17:13:32 qft_n18 (18 qubits, 783 gates) rule
+17:13:32 qft_n18 (18 qubits, 783 gates) sv_gf
+17:13:34 bv_n19 (19 qubits, 56 gates) ml
+17:13:34 bv_n19 (19 qubits, 56 gates) none
+17:13:34 bv_n19 (19 qubits, 56 gates) rule
+17:13:34 bv_n19 (19 qubits, 56 gates) sv_gf
+17:13:35 qram_n20 (20 qubits, 321 gates) ml
+17:13:35 qram_n20 (20 qubits, 321 gates) none
+17:13:35 qram_n20 (20 qubits, 321 gates) rule
+17:13:35 qram_n20 (20 qubits, 321 gates) sv_gf
+17:13:36 cat_state_n22 (22 qubits, 22 gates) ml
+17:13:43 cat_state_n22 (22 qubits, 22 gates) none
+17:13:44 cat_state_n22 (22 qubits, 22 gates) rule
+17:13:45 cat_state_n22 (22 qubits, 22 gates) sv_gf
+17:13:45 ghz_state_n23 (23 qubits, 23 gates) ml
+17:13:58 ghz_state_n23 (23 qubits, 23 gates) none
+17:13:59 ghz_state_n23 (23 qubits, 23 gates) rule
+17:14:01 ghz_state_n23 (23 qubits, 23 gates) sv_gf
+17:14:02 knn_n25 (25 qubits, 230 gates) ml
+17:14:12 knn_n25 (25 qubits, 230 gates) none
+17:14:15 knn_n25 (25 qubits, 230 gates) rule
+17:14:17 knn_n25 (25 qubits, 230 gates) sv_gf
+17:14:26 swap_test_n25 (25 qubits, 230 gates) ml
+17:14:36 swap_test_n25 (25 qubits, 230 gates) none
+17:14:39 swap_test_n25 (25 qubits, 230 gates) rule
+17:14:42 swap_test_n25 (25 qubits, 230 gates) sv_gf
+17:14:50 ising_n26 (26 qubits, 280 gates) ml
+17:14:59 ising_n26 (26 qubits, 280 gates) none
+17:15:04 ising_n26 (26 qubits, 280 gates) rule
+17:15:09 ising_n26 (26 qubits, 280 gates) sv_gf
+17:15:21 wstate_n27 (27 qubits, 105 gates) ml
+17:18:33 wstate_n27 (27 qubits, 105 gates) none
+17:19:17 wstate_n27 (27 qubits, 105 gates) rule
+17:20:00 wstate_n27 (27 qubits, 105 gates) sv_gf
+17:20:57 adder_n28 (28 qubits, 424 gates) ml
+17:20:57 adder_n28 (28 qubits, 424 gates) none
+17:20:57 adder_n28 (28 qubits, 424 gates) rule
+17:20:57 adder_n28 (28 qubits, 424 gates) sv_gf
+Completed: logs/qasmbench_results.csv

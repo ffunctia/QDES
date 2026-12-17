@@ -164,8 +164,9 @@ def infer_metadata(name, gate):
         return 0.0, float(abs(np.sin(2.0 * phase)))
     return 0.0, 0.0
 
-OPERATION_IDS = {"MEASURE": 0}
-_gid = 1
+# Measurement outcome is part of the token
+OPERATION_IDS = {"MEASURE_0": 0, "MEASURE_1": 1}
+_gid = 2
 for name in ['X','Y','Z','H','S','SDG','T','TDG','SX','CX','CZ','SWAP']:
     OPERATION_IDS[name] = _gid; _gid += 1
 for name in ['RX','RY','RZ','P','U3','CP','CRX','CRY','CRZ','RXX','RYY','RZZ']:

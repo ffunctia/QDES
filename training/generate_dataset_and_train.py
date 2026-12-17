@@ -57,13 +57,11 @@ def generate_dataset(
         for step, operation in enumerate(execution_plan):
             if operation[0] == "MEASURE":
                 internal_target = operation[1]
-                sim.measure(internal_target)
+                result = sim.measure(internal_target)
                 input_matrix[step] = [
                     aliases[internal_target], aliases[internal_target],
-                    OPERATION_IDS["MEASURE"], -1.0, -1.0
+                    OPERATION_IDS[f"MEASURE_{result}"], -1.0, -1.0
                 ]
-                k = 1
-                op_name = "MEASURE"
             else:
                 _, op_name, params, internal_targets = operation
                 k = len(internal_targets)
@@ -132,6 +130,8 @@ class EntanglementDataset(Dataset):
             "op_id": torch.from_numpy(row[:, 2].astype(np.int64) + 1),
             "params": torch.from_numpy(row[:, 3:5].astype(np.float32)),
             "mask": torch.from_numpy((row[:, 2] != -1.0).astype(np.float32)),
+            "active": torch.from_numpy(np.diag(self.y[idx])[self.triu_rows] * np.diag(self.y[idx])[self.triu_cols]
+                                       * (self.triu_rows != self.triu_cols)),
             "target": torch.from_numpy(self.y[idx][self.triu_rows, self.triu_cols]),
         }
 
@@ -229,6 +229,37 @@ def run_epoch(model, loader, device, optimizer = None):
         "z_06": zone_entangled / total_elem
     }
 
+@torch.no_grad()
+def evaluate_test(model, data, max_qubits=MAX_QUBITS, batch_size=DEFAULT_BATCH_SIZE, device=None, threshold=0.5):
+    # Precision/recall/F1 on the held-out test split, counted only over pairs of qubits that
+    # exist in the circuit (unused cells of the 28x28 matrix are trivial zeros).
+    device = device or next(model.parameters()).device
+    model.eval()
+    loader = DataLoader(EntanglementDataset(data["X_test"], data["y_test"], max_qubits),
+                        batch_size=batch_size, shuffle=False)
+    tp = fp = fn = tn = 0
+    zones = [0, 0, 0]
+    for b in loader:
+        probs = torch.sigmoid(model(b["q0"].to(device), b["q1"].to(device), b["op_id"].to(device),
+                                    b["params"].to(device), b["mask"].to(device))).cpu()
+        active = b["active"] > 0
+        p, t = probs[active], b["target"][active] > 0.5
+        pred = p > threshold
+        tp += (pred & t).sum().item(); fp += (pred & ~t).sum().item()
+        fn += (~pred & t).sum().item(); tn += (~pred & ~t).sum().item()
+        zones[0] += (p < THRESHOLD_NOT_ENTANGLED).sum().item()
+        zones[1] += ((p >= THRESHOLD_NOT_ENTANGLED) & (p <= THRESHOLD_ENTANGLED)).sum().item()
+        zones[2] += (p > THRESHOLD_ENTANGLED).sum().item()
+    precision, recall = tp / max(1, tp + fp), tp / max(1, tp + fn)
+    f1 = 2 * precision * recall / max(1e-12, precision + recall)
+    total = max(1, sum(zones))
+    print(f"TEST (active pairs={tp + fp + fn + tn}, thr={threshold}): precision={precision:.4f} "
+          f"recall={recall:.4f} F1={f1:.4f} accuracy={(tp + tn) / max(1, tp + fp + fn + tn):.4f} "
+          f"TP={tp} FP={fp} FN={fn} TN={tn}")
+    print(f"TEST zones (active pairs): NotEnt={zones[0] / total * 100:.2f}% "
+          f"Suspicious={zones[1] / total * 100:.2f}% Ent={zones[2] / total * 100:.2f}%")
+    return {"precision": precision, "recall": recall, "f1": f1}
+
 def train_model(
     data, max_qubits=MAX_QUBITS, epochs = DEFAULT_EPOCHS,
     batch_size = DEFAULT_BATCH_SIZE, lr = DEFAULT_LR,
@@ -312,7 +343,9 @@ if __name__ == "__main__":
         data = generate_dataset()
         
     print("model training is starting...")
+    print(f"dataset sizes: train={len(data['X_train'])} val={len(data['X_val'])} test={len(data['X_test'])}")
     model = train_model(data)
+    evaluate_test(model, data)
     
     print("ONNX export process is starting...")
     export_to_onnx(model)

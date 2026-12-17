@@ -22,12 +22,12 @@ class StateVectorQuantumSystem:
         logical_indices = np.array(target_qubits, dtype=DTYPE_INT)
         apply_gate(self.state, gate, logical_indices)
     #+
-    def measure(self, qubit):
+    def measure(self, qubit, outcome=None):
         p1 = measure_probability(self.state, qubit)
         p1 = min(max(p1, 0.0), 1.0)
         p0 = 1.0 - p1
 
-        result = int(np.random.choice([0, 1], p=[p0, p1]))
+        result = int(np.random.choice([0, 1], p=[p0, p1])) if outcome is None else int(outcome)
         norm_value = p1 if result == 1 else p0
 
         collapse_and_normalize(

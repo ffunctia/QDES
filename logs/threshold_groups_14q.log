@@ -1,0 +1,21 @@
+== 0.25 0.75
+TEST SUMMARY
+Fidelity ok            : 100/100 (max |1-F| = 3.829e-11)
+Max |p1_qdes - p1_ref| : 1.005e-14
+Groups exact/coarse/wrong: 83/17/0
+Max split error bound  : 3.885e-11
+P-matrix (thr 0.5)     : precision=0.7833 recall=0.8781 F1=0.8280
+== 0.5 0.5
+TEST SUMMARY
+Fidelity ok            : 100/100 (max |1-F| = 3.829e-11)
+Max |p1_qdes - p1_ref| : 6.717e-15
+Groups exact/coarse/wrong: 62/38/0
+Max split error bound  : 3.874e-11
+P-matrix (thr 0.5)     : precision=0.7833 recall=0.8781 F1=0.8280
+== 0.1 0.9
+TEST SUMMARY
+Fidelity ok            : 100/100 (max |1-F| = 3.829e-11)
+Max |p1_qdes - p1_ref| : 1.454e-14
+Groups exact/coarse/wrong: 95/5/0
+Max split error bound  : 3.904e-11
+P-matrix (thr 0.5)     : precision=0.7833 recall=0.8781 F1=0.8280

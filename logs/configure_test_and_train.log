@@ -1,3 +1,73 @@
+Starting QDES setup.
+Active virtualenv: /home/Fuad_Nasirli/Documents/QDES_pascal
+Requirement already satisfied: numpy>=1.23 in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from -r requirements.txt (line 1)) (2.5.5)
+Requirement already satisfied: pybind11>=2.10 in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from -r requirements.txt (line 2)) (3.1.0)
+Requirement already satisfied: onnxruntime>=1.29.0 in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from -r requirements.txt (line 3)) (1.32.0)
+Requirement already satisfied: flatbuffers in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from onnxruntime>=1.29.0->-r requirements.txt (line 3)) (25.12.19)
+Requirement already satisfied: packaging in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from onnxruntime>=1.29.0->-r requirements.txt (line 3)) (26.4)
+Requirement already satisfied: protobuf>=4.25.8 in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from onnxruntime>=1.29.0->-r requirements.txt (line 3)) (7.36.2)
+Obtaining file:///home/Fuad_Nasirli/Documents/QDESv3
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Requirement already satisfied: numpy>=1.23 in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from qdes==1.1.0) (2.5.5)
+Building wheels for collected packages: qdes
+  Building editable for qdes (pyproject.toml): started
+  Building editable for qdes (pyproject.toml): finished with status 'done'
+  Created wheel for qdes: filename=qdes-1.1.0-0.editable-cp314-cp314-linux_x86_64.whl size=13727 sha256=182525c4dbd84b8faa9b04b6d431cb296be54e92ab54ca7958c328e16a08b11c
+  Stored in directory: /tmp/pip-ephem-wheel-cache-9ix1k6b3/wheels/56/ca/4d/9a70c5d64cc3dba0a4de9e54a946087ec1f9a06364c635673e
+Successfully built qdes
+Installing collected packages: qdes
+  Attempting uninstall: qdes
+    Found existing installation: qdes 1.1.0
+    Uninstalling qdes-1.1.0:
+      Successfully uninstalled qdes-1.1.0
+Successfully installed qdes-1.1.0
+A new dataset will be generated and the model will be retrained.
+Looking in indexes: https://download.pytorch.org/whl/cu132, https://pypi.org/simple
+Requirement already satisfied: torch==2.14.1 in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (2.14.1+cu126)
+Requirement already satisfied: filelock in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from torch==2.14.1) (4.2.4)
+Requirement already satisfied: typing-extensions>=4.10.0 in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from torch==2.14.1) (4.16.0)
+Requirement already satisfied: setuptools>=77.0.3 in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from torch==2.14.1) (78.1.0)
+Requirement already satisfied: sympy>=1.13.3 in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from torch==2.14.1) (1.14.0)
+Requirement already satisfied: networkx>=2.5.1 in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from torch==2.14.1) (3.7)
+Requirement already satisfied: jinja2 in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from torch==2.14.1) (3.1.6)
+Requirement already satisfied: fsspec>=0.8.5 in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from torch==2.14.1) (2026.9.0)
+Requirement already satisfied: cuda-toolkit==12.6.3 in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvrtc,nvtx]==12.6.3; platform_system == "Linux"->torch==2.14.1) (12.6.3)
+Requirement already satisfied: cuda-bindings<13,>=12.9.4 in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from torch==2.14.1) (12.9.7)
+Requirement already satisfied: nvidia-cudnn-cu12==9.10.2.21 in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from torch==2.14.1) (9.10.2.21)
+Requirement already satisfied: nvidia-cusparselt-cu12==0.7.1 in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from torch==2.14.1) (0.7.1)
+Requirement already satisfied: nvidia-nccl-cu12==2.29.3 in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from torch==2.14.1) (2.29.3)
+Requirement already satisfied: nvidia-nvshmem-cu12==3.4.5 in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from torch==2.14.1) (3.4.5)
+Requirement already satisfied: nvidia-nvjitlink-cu12<13,>=12.6.85 in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from torch==2.14.1) (12.9.86)
+Requirement already satisfied: triton~=3.8.0 in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from torch==2.14.1) (3.8.0)
+Requirement already satisfied: nvidia-cublas-cu12==12.6.4.1.* in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvrtc,nvtx]==12.6.3; platform_system == "Linux"->torch==2.14.1) (12.6.4.1)
+Requirement already satisfied: nvidia-cuda-runtime-cu12==12.6.77.* in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvrtc,nvtx]==12.6.3; platform_system == "Linux"->torch==2.14.1) (12.6.77)
+Requirement already satisfied: nvidia-cufft-cu12==11.3.0.4.* in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvrtc,nvtx]==12.6.3; platform_system == "Linux"->torch==2.14.1) (11.3.0.4)
+Requirement already satisfied: nvidia-cufile-cu12==1.11.1.6.* in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvrtc,nvtx]==12.6.3; platform_system == "Linux"->torch==2.14.1) (1.11.1.6)
+Requirement already satisfied: nvidia-cuda-cupti-cu12==12.6.80.* in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvrtc,nvtx]==12.6.3; platform_system == "Linux"->torch==2.14.1) (12.6.80)
+Requirement already satisfied: nvidia-curand-cu12==10.3.7.77.* in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvrtc,nvtx]==12.6.3; platform_system == "Linux"->torch==2.14.1) (10.3.7.77)
+Requirement already satisfied: nvidia-cusolver-cu12==11.7.1.2.* in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvrtc,nvtx]==12.6.3; platform_system == "Linux"->torch==2.14.1) (11.7.1.2)
+Requirement already satisfied: nvidia-cusparse-cu12==12.5.4.2.* in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvrtc,nvtx]==12.6.3; platform_system == "Linux"->torch==2.14.1) (12.5.4.2)
+Requirement already satisfied: nvidia-cuda-nvrtc-cu12==12.6.85.* in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvrtc,nvtx]==12.6.3; platform_system == "Linux"->torch==2.14.1) (12.6.85)
+Requirement already satisfied: nvidia-nvtx-cu12==12.6.77.* in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvrtc,nvtx]==12.6.3; platform_system == "Linux"->torch==2.14.1) (12.6.77)
+Requirement already satisfied: cuda-pathfinder~=1.1 in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from cuda-bindings<13,>=12.9.4->torch==2.14.1) (1.9.1)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from sympy>=1.13.3->torch==2.14.1) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.0 in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from jinja2->torch==2.14.1) (3.0.3)
+Requirement already satisfied: onnx in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (1.23.2)
+Requirement already satisfied: numpy>=1.23.2 in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from onnx) (2.5.5)
+Requirement already satisfied: protobuf>=6.31.1 in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from onnx) (7.36.2)
+Requirement already satisfied: typing_extensions>=4.7.1 in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from onnx) (4.16.0)
+Requirement already satisfied: ml_dtypes>=0.5.4 in /home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages (from onnx) (0.7.0)
+/home/Fuad_Nasirli/Documents/QDES_pascal/lib/python3.14/site-packages/torch/nn/modules/transformer.py:533: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. We recommend specifying layout=torch.jagged when constructing a nested tensor, as this layout receives active development, has better operator coverage, and works with torch.compile. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:177.)
+  output = torch._nested_tensor_from_mask(
+/home/Fuad_Nasirli/Documents/QDESv3/training/generate_dataset_and_train.py:319: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(
 dataset was not found, generating a new one...
 circuit: 50/120000 completed.
 circuit: 100/120000 completed.
@@ -2400,41 +2470,44 @@ circuit: 119900/120000 completed.
 circuit: 119950/120000 completed.
 circuit: 120000/120000 completed.
 model training is starting...
-E1: TLoss: 0.1678 VLoss: 0.0760 NotEnt(<0.1): 86.71855416887539 Suspicious(0.1-0.9): 10.98377119943303 Ent(>0.9): 2.297674631691586
-E2: TLoss: 0.0820 VLoss: 0.0582 NotEnt(<0.1): 87.92233949885943 Suspicious(0.1-0.9): 8.86404865903589 Ent(>0.9): 3.2136118421046875
-E3: TLoss: 0.0718 VLoss: 0.0555 NotEnt(<0.1): 88.4136039033964 Suspicious(0.1-0.9): 8.676815798099414 Ent(>0.9): 2.9095802985041743
-E4: TLoss: 0.0665 VLoss: 0.0527 NotEnt(<0.1): 88.03053062833214 Suspicious(0.1-0.9): 8.462072864926814 Ent(>0.9): 3.507396506741039
-E5: TLoss: 0.0626 VLoss: 0.0518 NotEnt(<0.1): 88.51808359931941 Suspicious(0.1-0.9): 8.651430292064903 Ent(>0.9): 2.830486108615693
-E6: TLoss: 0.0599 VLoss: 0.0501 NotEnt(<0.1): 88.39514290942641 Suspicious(0.1-0.9): 8.256051144865776 Ent(>0.9): 3.3488059457078037
-E7: TLoss: 0.0581 VLoss: 0.0490 NotEnt(<0.1): 88.13386935351724 Suspicious(0.1-0.9): 8.400661535708144 Ent(>0.9): 3.4654691107746194
-E8: TLoss: 0.0566 VLoss: 0.0486 NotEnt(<0.1): 88.34096647128527 Suspicious(0.1-0.9): 8.471655270511047 Ent(>0.9): 3.187378258203689
-E9: TLoss: 0.0554 VLoss: 0.0467 NotEnt(<0.1): 88.40104448220868 Suspicious(0.1-0.9): 7.897886878478048 Ent(>0.9): 3.70106863931327
-E10: TLoss: 0.0544 VLoss: 0.0459 NotEnt(<0.1): 88.52386276911062 Suspicious(0.1-0.9): 7.885869527679207 Ent(>0.9): 3.590267703210167
-E11: TLoss: 0.0537 VLoss: 0.0456 NotEnt(<0.1): 88.37298359651288 Suspicious(0.1-0.9): 7.965619447876829 Ent(>0.9): 3.661396955610293
-E12: TLoss: 0.0530 VLoss: 0.0449 NotEnt(<0.1): 88.68322709190865 Suspicious(0.1-0.9): 7.610663888468492 Ent(>0.9): 3.7061090196228608
-E13: TLoss: 0.0525 VLoss: 0.0447 NotEnt(<0.1): 88.5409598440376 Suspicious(0.1-0.9): 7.635804588520926 Ent(>0.9): 3.8232355674414684
-E14: TLoss: 0.0521 VLoss: 0.0441 NotEnt(<0.1): 88.74299035228368 Suspicious(0.1-0.9): 7.608180856364549 Ent(>0.9): 3.6488287913517743
-E15: TLoss: 0.0518 VLoss: 0.0441 NotEnt(<0.1): 88.98874932907862 Suspicious(0.1-0.9): 7.475294923449606 Ent(>0.9): 3.5359557474717884
-E16: TLoss: 0.0514 VLoss: 0.0433 NotEnt(<0.1): 88.78062490049292 Suspicious(0.1-0.9): 7.093970262543049 Ent(>0.9): 4.125404836964024
-E17: TLoss: 0.0510 VLoss: 0.0438 NotEnt(<0.1): 88.83345927726805 Suspicious(0.1-0.9): 6.831284700701517 Ent(>0.9): 4.33525602203044
-E18: TLoss: 0.0509 VLoss: 0.0434 NotEnt(<0.1): 88.77688723773083 Suspicious(0.1-0.9): 6.593691752023082 Ent(>0.9): 4.629421010246093
-E19: TLoss: 0.0507 VLoss: 0.0429 NotEnt(<0.1): 88.82378944097591 Suspicious(0.1-0.9): 7.339029793674895 Ent(>0.9): 3.8371807653491823
-E20: TLoss: 0.0505 VLoss: 0.0429 NotEnt(<0.1): 88.73563305821513 Suspicious(0.1-0.9): 6.9544264812226375 Ent(>0.9): 4.309940460562237
-E21: TLoss: 0.0504 VLoss: 0.0430 NotEnt(<0.1): 88.76563053409059 Suspicious(0.1-0.9): 7.011986487758957 Ent(>0.9): 4.222382978150454
-E22: TLoss: 0.0502 VLoss: 0.0428 NotEnt(<0.1): 88.82832709471518 Suspicious(0.1-0.9): 7.379999823389969 Ent(>0.9): 3.791673081894858
-E23: TLoss: 0.0500 VLoss: 0.0427 NotEnt(<0.1): 88.81248027891095 Suspicious(0.1-0.9): 6.673629648242656 Ent(>0.9): 4.513890072846392
-E24: TLoss: 0.0499 VLoss: 0.0426 NotEnt(<0.1): 88.8028323002958 Suspicious(0.1-0.9): 6.9176225247383 Ent(>0.9): 4.279545174965895
-E25: TLoss: 0.0497 VLoss: 0.0422 NotEnt(<0.1): 88.86440100478866 Suspicious(0.1-0.9): 6.370017772039992 Ent(>0.9): 4.765581223171341
-E26: TLoss: 0.0496 VLoss: 0.0422 NotEnt(<0.1): 88.91914137099567 Suspicious(0.1-0.9): 6.44071861397148 Ent(>0.9): 4.640140015032836
-E27: TLoss: 0.0495 VLoss: 0.0439 NotEnt(<0.1): 88.61015250625806 Suspicious(0.1-0.9): 6.638434416783409 Ent(>0.9): 4.75141307695852
-E28: TLoss: 0.0493 VLoss: 0.0421 NotEnt(<0.1): 88.99340064273811 Suspicious(0.1-0.9): 6.880752995223048 Ent(>0.9): 4.125846362038846
-E29: TLoss: 0.0492 VLoss: 0.0419 NotEnt(<0.1): 88.84758370812692 Suspicious(0.1-0.9): 6.57329416787343 Ent(>0.9): 4.5791221239996505
-E30: TLoss: 0.0491 VLoss: 0.0425 NotEnt(<0.1): 89.13557171683047 Suspicious(0.1-0.9): 7.104663038117429 Ent(>0.9): 3.7597652450520997
+dataset sizes: train=458543 val=56343 test=57408
+E1: TLoss: 0.1706 VLoss: 0.0774 NotEnt(<0.25): 89.56693734339521 Suspicious(0.25-0.75): 6.418742905544497 Ent(>0.75): 4.014319751060294
+E2: TLoss: 0.0830 VLoss: 0.0593 NotEnt(<0.25): 89.47403347319623 Suspicious(0.25-0.75): 4.689022523811535 Ent(>0.75): 5.836944002992229
+E3: TLoss: 0.0728 VLoss: 0.0561 NotEnt(<0.25): 89.33365472861551 Suspicious(0.25-0.75): 4.39323569596461 Ent(>0.75): 6.273109575419871
+E4: TLoss: 0.0676 VLoss: 0.0548 NotEnt(<0.25): 88.86428297333302 Suspicious(0.25-0.75): 3.9753693706973707 Ent(>0.75): 7.160347655969606
+E5: TLoss: 0.0636 VLoss: 0.0527 NotEnt(<0.25): 89.27810125682517 Suspicious(0.25-0.75): 4.175104822861451 Ent(>0.75): 6.546793920313379
+E6: TLoss: 0.0604 VLoss: 0.0510 NotEnt(<0.25): 89.09062358990661 Suspicious(0.25-0.75): 3.714266304668564 Ent(>0.75): 7.195110105424822
+E7: TLoss: 0.0580 VLoss: 0.0491 NotEnt(<0.25): 89.4105412931299 Suspicious(0.25-0.75): 3.9627006611247837 Ent(>0.75): 6.626758045745321
+E8: TLoss: 0.0563 VLoss: 0.0480 NotEnt(<0.25): 89.55012441826887 Suspicious(0.25-0.75): 3.640107578240211 Ent(>0.75): 6.809768003490933
+E9: TLoss: 0.0551 VLoss: 0.0463 NotEnt(<0.25): 89.37947279108283 Suspicious(0.25-0.75): 3.3712450368865783 Ent(>0.75): 7.2492821720305844
+E10: TLoss: 0.0542 VLoss: 0.0461 NotEnt(<0.25): 89.24856279216611 Suspicious(0.25-0.75): 3.2097430332807613 Ent(>0.75): 7.541694174553134
+E11: TLoss: 0.0536 VLoss: 0.0453 NotEnt(<0.25): 89.61468325297139 Suspicious(0.25-0.75): 3.8016270679876047 Ent(>0.75): 6.5836896790409964
+E12: TLoss: 0.0530 VLoss: 0.0453 NotEnt(<0.25): 89.39933267637899 Suspicious(0.25-0.75): 3.2040075788434828 Ent(>0.75): 7.396659744777523
+E13: TLoss: 0.0526 VLoss: 0.0445 NotEnt(<0.25): 89.47546733680556 Suspicious(0.25-0.75): 3.2173757340791522 Ent(>0.75): 7.307156929115291
+E14: TLoss: 0.0522 VLoss: 0.0448 NotEnt(<0.25): 89.39835782398607 Suspicious(0.25-0.75): 2.9125223418245163 Ent(>0.75): 7.689119834189411
+E15: TLoss: 0.0519 VLoss: 0.0442 NotEnt(<0.25): 89.57724979539029 Suspicious(0.25-0.75): 3.1921913186727777 Ent(>0.75): 7.230558885936937
+E16: TLoss: 0.0516 VLoss: 0.0444 NotEnt(<0.25): 89.5232438471295 Suspicious(0.25-0.75): 3.511916674338712 Ent(>0.75): 6.964839478531783
+E17: TLoss: 0.0514 VLoss: 0.0436 NotEnt(<0.25): 89.54206330700183 Suspicious(0.25-0.75): 2.8652616726770908 Ent(>0.75): 7.592675020321082
+E18: TLoss: 0.0511 VLoss: 0.0435 NotEnt(<0.25): 89.57882791966762 Suspicious(0.25-0.75): 3.1192653652256075 Ent(>0.75): 7.301906715106776
+E19: TLoss: 0.0509 VLoss: 0.0432 NotEnt(<0.25): 89.74765224505883 Suspicious(0.25-0.75): 3.4294782598736155 Ent(>0.75): 6.822869495067553
+E20: TLoss: 0.0508 VLoss: 0.0435 NotEnt(<0.25): 89.5156942055036 Suspicious(0.25-0.75): 3.056393943185253 Ent(>0.75): 7.427911851311142
+E21: TLoss: 0.0506 VLoss: 0.0434 NotEnt(<0.25): 89.48140825340637 Suspicious(0.25-0.75): 2.6087006319229276 Ent(>0.75): 7.909891114670707
+E22: TLoss: 0.0504 VLoss: 0.0429 NotEnt(<0.25): 89.62886014225501 Suspicious(0.25-0.75): 2.738334142504535 Ent(>0.75): 7.632805715240458
+E23: TLoss: 0.0502 VLoss: 0.0422 NotEnt(<0.25): 89.73857693758033 Suspicious(0.25-0.75): 2.8250042032312814 Ent(>0.75): 7.436418859188386
+E24: TLoss: 0.0501 VLoss: 0.0423 NotEnt(<0.25): 89.6089609131403 Suspicious(0.25-0.75): 2.8468094217778876 Ent(>0.75): 7.54422966508181
+E25: TLoss: 0.0500 VLoss: 0.0428 NotEnt(<0.25): 89.46759857309587 Suspicious(0.25-0.75): 3.0516289696055012 Ent(>0.75): 7.480772457298624
+E26: TLoss: 0.0497 VLoss: 0.0424 NotEnt(<0.25): 89.55951010476035 Suspicious(0.25-0.75): 2.9605786304136985 Ent(>0.75): 7.479911264825953
+E27: TLoss: 0.0496 VLoss: 0.0422 NotEnt(<0.25): 89.68012076628818 Suspicious(0.25-0.75): 3.2133670361226088 Ent(>0.75): 7.106512197589203
+E28: TLoss: 0.0495 VLoss: 0.0432 NotEnt(<0.25): 89.35041956685254 Suspicious(0.25-0.75): 3.0004251755324467 Ent(>0.75): 7.649155257615018
+E29: TLoss: 0.0493 VLoss: 0.0420 NotEnt(<0.25): 89.69233046464437 Suspicious(0.25-0.75): 3.103930019062517 Ent(>0.75): 7.203739516293107
+E30: TLoss: 0.0493 VLoss: 0.0417 NotEnt(<0.25): 89.62400773796737 Suspicious(0.25-0.75): 2.9889673812640716 Ent(>0.75): 7.387024880768559
+TEST (active pairs=2650336, thr=0.5): precision=0.8188 recall=0.9232 F1=0.8679 accuracy=0.8443 TP=1354922 FP=299888 FN=112644 TN=882882
+TEST zones (active pairs): NotEnt=28.69% Suspicious=26.20% Ent=45.12%
 ONNX export process is starting...
-/home/Fuad_Nasirli/Documents/app/tests/qdes_pipeline2.py:288: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
-  torch.onnx.export(
 Model has been exported to ONNX format at: model_files/entanglement_model.onnx
 
 Completed successfully.
-217639.44user 526.90system 13:36:32elapsed 445%CPU (0avgtext+0avgdata 17498184maxresident)k
-392176inputs+621280outputs (890major+2011272minor)pagefaults 0swaps
+
+QDES setup and selected tasks completed.
+You may remove these optional packages manually later: onnx torch
+This script did not uninstall any packages.

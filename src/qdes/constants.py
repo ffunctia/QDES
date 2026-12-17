@@ -14,8 +14,10 @@ MAX_STEPS = MAX_QUBITS * 16
 
 #Main simulation parameters
 BRANCH_DEPTH = 2
-THRESHOLD_ENTANGLED = 0.9
-THRESHOLD_NOT_ENTANGLED = 0.1
+THRESHOLD_ENTANGLED = 0.75
+THRESHOLD_NOT_ENTANGLED = 0.25
+# Resplit proposal mode: 'ml' (Transformer), 'rule' (interaction graph), 'none' (Stage 1 only)
+DEFAULT_RESPLIT_MODE = 'ml'
 
 #Fusion limits
 MAX_FUSION_QUBITS = 6
@@ -26,7 +28,7 @@ TEST_FIDELITY_TOL = 1e-5
 
 # Tolerance and Epsilon values C++ side
 CPP_FACTOR_ENTANGLED_EPS = 1e-8
-CPP_ENTANGLED_TOL = 1e-8
+CPP_ENTANGLED_TOL = 1e-8          # default split_tol; e.g. 1e-6 = approximate mode
 CPP_NORM_EPS = 1e-300
 
 #OpenMP chunk size for entangled state simulation in C++

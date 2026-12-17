@@ -5,13 +5,8 @@ import pickle
 import os
 
 from qdes.constants import MAX_QUBITS, CALCULATE_STEPS
-from qdes.simulator import QuantumSystem
 from qdes.utils_pyside import generate_circuit
 from qdes.gates import compute_sp, compute_ep, make_gate
-
-#+
-def calculate_BSI(group_sizes, num_qubits):
-    return sum((size / num_qubits) ** 2 for size in group_sizes if size > 1)
 
 #+
 def calculate_circuit_metrics(ops, execution_plan, n_qubits, n_measure):
@@ -67,25 +62,7 @@ def generate_single_test(test_no, n_qubits, output_dir):
     n_gates = len(ops)
     n_measure = sum(step[0] == "MEASURE" for step in execution_plan)
 
-    qs_dummy = QuantumSystem(n_qubits)
-    BSI_history = []
-    bm_BSI_history = []
-
-    for step in execution_plan:
-        if step[0] == "MEASURE":
-            bm_BSI_history.append(calculate_BSI(qs_dummy.custom_group_sizes(), n_qubits))
-            qs_dummy.measure(step[1])
-            BSI_history.append(calculate_BSI(qs_dummy.custom_group_sizes(), n_qubits))
-        elif step[0] == "GATE":
-            qs_dummy.apply(step[1], step[3], *step[2])
-            BSI_history.append(calculate_BSI(qs_dummy.custom_group_sizes(), n_qubits))
-
-    max_BSI = max(BSI_history) if BSI_history else 0.0
-    avg_BSI = sum(BSI_history) / len(BSI_history) if BSI_history else 0.0
-    avg_bm_BSI = sum(bm_BSI_history) / len(bm_BSI_history) if bm_BSI_history else 0.0
-
-    del qs_dummy
-
+    # BSI is no longer replayed here; run_qdes.py collects it from the timed run.
     metrics = calculate_circuit_metrics(ops, execution_plan, n_qubits, n_measure)
 
     formatted_test_no = f"{test_no:03d}"
@@ -98,7 +75,7 @@ def generate_single_test(test_no, n_qubits, output_dir):
         pickle.dump(execution_plan, f)
 
     print(
-        f"{test_no},{n_qubits},{n_gates},{max_BSI:.6f},{avg_BSI:.6f},{avg_bm_BSI:.6f},"
+        f"{test_no},{n_qubits},{n_gates},"
         f"{metrics['avg_gate_distance']:.6f},{metrics['n_multi_gates']},"
         f"{metrics['max_depth']},{metrics['n_measurements']}"
     )

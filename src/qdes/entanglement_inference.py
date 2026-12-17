@@ -6,13 +6,24 @@ from pathlib import Path
 from .gates import OPERATION_IDS
 from .constants import MAX_QUBITS, MAX_STEPS
 
+def current_rss_mb():
+    # Current (not peak) resident set size, Linux only.
+    try:
+        with open("/proc/self/statm") as f:
+            return int(f.read().split()[1]) * os.sysconf("SC_PAGE_SIZE") / 2**20
+    except (OSError, ValueError, IndexError):
+        return float("nan")
+
 class EntanglementInference:
     def __init__(self, onnx_path=None, max_qubits=MAX_QUBITS, max_steps=MAX_STEPS):
         self.max_qubits = max_qubits
         self.max_steps = max_steps
         if onnx_path is None:
             onnx_path = self._find_model_path()
+        self.model_size_mb = os.path.getsize(onnx_path) / 2**20
+        rss_before = current_rss_mb()
         self.session = ort.InferenceSession(str(onnx_path), providers=['CPUExecutionProvider'])
+        self.load_rss_delta_mb = current_rss_mb() - rss_before
         self.triu_rows, self.triu_cols = np.triu_indices(max_qubits)
 
     @staticmethod

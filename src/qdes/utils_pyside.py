@@ -1,7 +1,6 @@
 import random
 import itertools
 from numpy import asarray, array, zeros
-import quimb.tensor as qtn
 
 from . import gates as g
 from . import utils_cside
@@ -86,15 +85,6 @@ def run_on_custom(ops, n_qubits):
         else:
             qs.measure(step[1])
     return qs
-#+
-def run_on_quimb(ops, n_qubits):
-    circ = qtn.Circuit(n_qubits)
-    for step in ops:
-        if step[0] == "GATE":
-            _, op_name, params, targets = step
-            circ.apply_gate_raw(make_gate(op_name, *params), targets)
-    sv = asarray(circ.to_dense()).flatten()
-    return sv
 #+
 def run_on_sv_sim(ops, n_qubits):
     qs = StateVectorQuantumSystem(n_qubits)

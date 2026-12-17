@@ -1,0 +1,22 @@
+none 1/10 qubits=40 |1-F|=4.44e-16 max|dp|=1.89e-15
+none 2/10 qubits=40 |1-F|=6.22e-15 max|dp|=1.33e-15
+none 3/10 qubits=40 |1-F|=7.11e-15 max|dp|=2.78e-15
+none 4/10 qubits=40 |1-F|=4.44e-15 max|dp|=1.05e-15
+none 5/10 qubits=40 |1-F|=1.22e-14 max|dp|=1.89e-15
+none 6/10 qubits=40 |1-F|=6.66e-16 max|dp|=3.44e-15
+none 7/10 qubits=40 |1-F|=2.66e-15 max|dp|=1.22e-15
+none 8/10 qubits=40 |1-F|=1.55e-15 max|dp|=3.44e-15
+none 9/10 qubits=40 |1-F|=4.44e-16 max|dp|=1.44e-15
+none 10/10 qubits=40 |1-F|=7.55e-15 max|dp|=1.89e-15
+SUMMARY none: max|1-F|=1.221e-14 max|dp|=3.442e-15
+rule 1/10 qubits=40 |1-F|=4.44e-16 max|dp|=1.89e-15
+rule 2/10 qubits=40 |1-F|=5.55e-15 max|dp|=1.33e-15
+rule 3/10 qubits=40 |1-F|=6.66e-15 max|dp|=2.78e-15
+rule 4/10 qubits=40 |1-F|=4.44e-15 max|dp|=1.05e-15
+rule 5/10 qubits=40 |1-F|=1.22e-14 max|dp|=1.89e-15
+rule 6/10 qubits=40 |1-F|=1.55e-15 max|dp|=3.44e-15
+rule 7/10 qubits=40 |1-F|=2.66e-15 max|dp|=1.22e-15
+rule 8/10 qubits=40 |1-F|=8.88e-16 max|dp|=2.00e-15
+rule 9/10 qubits=40 |1-F|=2.44e-15 max|dp|=1.44e-15
+rule 10/10 qubits=40 |1-F|=5.77e-15 max|dp|=1.89e-15
+SUMMARY rule: max|1-F|=1.221e-14 max|dp|=3.442e-15

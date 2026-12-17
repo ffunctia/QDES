@@ -67,7 +67,10 @@ else
 fi
 
 if [[ "$run_training" == true ]]; then
-    install_packages torch onnx
+    "$PYTHON_BIN" -m pip install torch==2.14.1 \
+    --index-url https://download.pytorch.org/whl/cu132 \
+    --extra-index-url https://pypi.org/simple
+    install_packages onnx
     OPTIONAL_PACKAGES+=(torch onnx)
     QDES_MODEL_PATH="$APP_ROOT/model_files/entanglement_model.onnx" \
         "$PYTHON_BIN" training/generate_dataset_and_train.py

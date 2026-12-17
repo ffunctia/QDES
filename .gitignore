@@ -10,13 +10,20 @@ dist/
 .pytest_cache/
 .coverage
 
-# Generated circuits, benchmark output, and logs
+# Generated circuits
 circuits/
 temp/
-logs/
-final_performance_results.csv
+
+# Superseded logs
+logs/scheduler_18q.log
+logs/uni_test_18q_ml_thr01_09.log
 
 # Local IDE and OS files
 .vscode/
 .idea/
 .DS_Store
+model_files/entanglement_dataset.npz
+
+# Manuscript files (not part of the public repository)
+article source/
+IEEE_upload/

@@ -1,21 +1,18 @@
-import sys
+import argparse
 import random
 import numpy as np
 from qdes.constants import (
-    PYTHON_NORM_EPS,
     MAX_QUBITS,
     TEST_FIDELITY_TOL,
     CALCULATE_STEPS,
-    DEFAULT_TEST_SEED
+    DEFAULT_TEST_SEED,
+    CPP_ENTANGLED_TOL,
 )
-from qdes.simulator import QuantumSystem
+from qdes.simulator import QuantumSystem, _get_inference
 from qdes.sv_simulator import StateVectorQuantumSystem
-from qdes.utils_pyside import (
-    generate_circuit,
-    make_gate,
-    project_qubit,
-    true_group_sizes
-)
+from qdes.sv_simulator_gf import StateVectorQuantumSystem as StateVectorGF
+from qdes.utils_cside import measure_probability
+from qdes.utils_pyside import generate_circuit, make_gate, find_true_blocks_cpp
 #+
 def compute_fidelity(sv_custom, sv_ref):
     inner_product = np.vdot(sv_ref, sv_custom)
@@ -31,110 +28,153 @@ def reconstruct_full_statevector(qs, n_qubits):
     
     return tensor.flatten()
 
-def run_interleaved_sim(actions, n_qubits):
-    qs = QuantumSystem(n_qubits)
+def run_interleaved_sim(actions, n_qubits, mode, split_tol):
+    # Outcome probabilities are compared before every measurement; the branch is
+    # drawn from the reference probability and applied to both simulators.
+    qs = QuantumSystem(n_qubits, resplit_mode=mode, split_tol=split_tol)
     qs_ref = StateVectorQuantumSystem(n_qubits)
-    
-    outcomes = {}
+    max_dp = 0.0
     for action in actions:
         if action[0] == 'GATE':
             _, op_name, params, targets = action
             qs.apply(op_name, targets, *params)
             qs_ref.apply(make_gate(op_name, *params), targets)
-            
         elif action[0] == 'MEASURE':
             _, q = action
-            r = qs.measure(q)
-            outcomes[q] = r
-            
-            sv_ref = qs_ref.state
-            sv_ref = project_qubit(sv_ref, n_qubits, q, r)
-            norm = np.linalg.norm(sv_ref)
-            
-            if norm < PYTHON_NORM_EPS:
-                return qs, sv_ref, outcomes, False 
-                
-            sv_ref = sv_ref / norm
-            qs_ref.state = sv_ref
-            
-    return qs, qs_ref.state, outcomes, True
+            p_ref = measure_probability(qs_ref.state, q)
+            max_dp = max(max_dp, abs(qs.prob_one(q) - p_ref))
+            r = int(np.random.random() < p_ref)
+            qs.measure(q, outcome=r)
+            qs_ref.measure(q, outcome=r)
+    return qs, qs_ref.state, max_dp
 
 #+
-def run_test(n_tests, n_qubits=MAX_QUBITS // 2, n_gates_range=None, seed=None,
-             tol=TEST_FIDELITY_TOL, verbose_fail=True):
+def classify_groups(custom, ref):
+    # exact: same qubit sets; coarse: every reference block lies inside one custom group (safe);
+    # wrong: a truly entangled block was split.
+    if custom == ref:
+        return "exact"
+    if all(any(set(b) <= set(g) for g in custom) for b in ref):
+        return "coarse"
+    return "wrong"
 
-    if n_qubits < 2:
-        raise ValueError("n_qubits must be at least 2.")
+#+
+def run_test(n_tests, n_qubits=MAX_QUBITS // 2, seed=DEFAULT_TEST_SEED, mode="ml",
+             split_tol=CPP_ENTANGLED_TOL, tol=TEST_FIDELITY_TOL):
+    random.seed(seed)
+    np.random.seed(seed)
+    inf = _get_inference() if mode == "ml" else None
+    classes = {"exact": 0, "coarse": 0, "wrong": 0}
+    n_fid_ok, max_dp_all, max_infid, max_bound = 0, 0.0, 0.0, 0.0
+    tp = fp = fn = 0
 
-    score_fidelity = 0
-    score_groups = 0
-    score_both = 0
-    fails = []
-    skipped = 0
-
-    print("Running interleaved simulator tests...")
-
+    print(f"Running interleaved tests: n={n_qubits}, mode={mode}, split_tol={split_tol:g}, seed={seed}")
     for t in range(n_tests):
-        if n_gates_range is None:
-            max_allowed_steps = CALCULATE_STEPS(n_qubits)
-            current_steps_range = (n_qubits, max_allowed_steps)
-        else:
-            current_steps_range = n_gates_range
-            
-        max_steps = random.randint(*current_steps_range)
-        
-        steps = generate_circuit(n_qubits, max_steps)
-        n_gates = sum(step[0] == "GATE" for step in steps)
-        n_measure = sum(step[0] == "MEASURE" for step in steps)
-        measure_order = [step[1] for step in steps if step[0] == "MEASURE"]
-
-        qs, sv_ref, outcomes, ok_run = run_interleaved_sim(steps, n_qubits)
-        if not ok_run:
-            skipped += 1
-            continue
+        steps = generate_circuit(n_qubits, random.randint(n_qubits, CALCULATE_STEPS(n_qubits)))
+        qs, sv_ref, max_dp = run_interleaved_sim(steps, n_qubits, mode, split_tol)
 
         sv_custom = reconstruct_full_statevector(qs, n_qubits)
-        sv_custom = sv_custom / np.linalg.norm(sv_custom)
-        fidelity = compute_fidelity(sv_custom, sv_ref)
-        ok_fidelity = abs(1.0 - fidelity) < tol
+        fidelity = compute_fidelity(sv_custom / np.linalg.norm(sv_custom), sv_ref)
+        ok_fid = abs(1.0 - fidelity) < tol
+        ref_blocks = find_true_blocks_cpp(sv_ref.copy(), n_qubits)
+        cls = classify_groups(qs.custom_groups(), sorted(ref_blocks))
 
-        custom_sizes = qs.custom_group_sizes()
-        ref_sizes = true_group_sizes(sv_ref, n_qubits)
-        ok_groups = (custom_sizes == ref_sizes)
+        n_fid_ok += ok_fid
+        classes[cls] += 1
+        max_dp_all = max(max_dp_all, max_dp)
+        max_infid = max(max_infid, abs(1.0 - fidelity))
+        max_bound = max(max_bound, qs.split_error_bound())
 
-        ok = ok_fidelity and ok_groups
-        score_fidelity += int(ok_fidelity)
-        score_groups += int(ok_groups)
-        score_both += int(ok)
+        # Transformer P matrix vs. true blocks on active pairs
+        if inf is not None:
+            P = inf.predict(qs.gate_history)
+            block_of = {q: i for i, b in enumerate(ref_blocks) for q in b}
+            for i in range(n_qubits):
+                for j in range(i + 1, n_qubits):
+                    truth, pred = block_of[i] == block_of[j], P[i, j] > 0.5
+                    tp += truth and pred; fp += pred and not truth; fn += truth and not pred
 
-        status = "PASS" if ok else "FAIL"
-        print(f"{status}! TEST: {t + 1}/{n_tests} steps={len(steps)} (gates={n_gates}, measure={n_measure}) fid={fidelity} score={score_both}/{t + 1 - skipped}")
+        print(f"{'PASS' if ok_fid and cls != 'wrong' else 'FAIL'} {t + 1}/{n_tests} steps={len(steps)} "
+              f"fid={fidelity:.15f} max|dp|={max_dp:.2e} groups={cls} "
+              f"splits={qs.stats['splits_accepted']} split_err_sum={qs.stats['split_error_sum']:.2e}"
+              + ("" if cls == "exact" else f" custom={qs.custom_groups()} ref={sorted(ref_blocks)}"))
 
-        if not ok:
-            fails.append({
-                "test": t, "n_gates": n_gates, "measured": measure_order,
-                "outcomes": outcomes, "fidelity": fidelity,
-                "fidelity_ok": ok_fidelity, "custom_sizes": custom_sizes,
-                "ref_sizes": ref_sizes, "groups_ok": ok_groups,
-            })
-            if verbose_fail:
-                print(f"fid_ok={ok_fidelity}, groups_ok={ok_groups}")
-                if not ok_groups:
-                    print(f"            custom={custom_sizes} | ref={ref_sizes}")
-
-    ran = n_tests - skipped
     print("TEST SUMMARY")
-    print(f"Successful tests       : {score_both}/{ran} ({score_both / max(1, ran) * 100}%)")
-    print(f"Fidelity               : {score_fidelity}/{ran}")
-    print(f"BSI                    : {score_groups}/{ran}")
-    if skipped > 0:
-        print(f" Skipped tests          : {skipped} (zero-probability measurement)")
+    print(f"Fidelity ok            : {n_fid_ok}/{n_tests} (max |1-F| = {max_infid:.3e})")
+    print(f"Max |p1_qdes - p1_ref| : {max_dp_all:.3e}")
+    print(f"Groups exact/coarse/wrong: {classes['exact']}/{classes['coarse']}/{classes['wrong']}")
+    print(f"Max split error bound  : {max_bound:.3e}")
+    if inf is not None:
+        prec, rec = tp / max(1, tp + fp), tp / max(1, tp + fn)
+        print(f"P-matrix (thr 0.5)     : precision={prec:.4f} recall={rec:.4f} "
+              f"F1={2 * prec * rec / max(1e-12, prec + rec):.4f}")
+    return classes, n_fid_ok
 
-    return score_both, ran, fails
+#+
+def run_aer(steps, n_qubits):
+    from qiskit import QuantumCircuit
+    from qiskit_aer import AerSimulator
+    qc = QuantumCircuit(n_qubits)
+    for _, name, params, targets in steps:
+        # Aer is little-endian and the first qubit of a unitary is its LSB; QDES uses q0 = MSB.
+        qc.unitary(make_gate(name, *params), [n_qubits - 1 - q for q in reversed(targets)])
+    qc.save_statevector()
+    return np.asarray(AerSimulator(method="statevector").run(qc).result().get_statevector())
+
+#+
+def aer_test(n_tests, n_qubits=8, seed=DEFAULT_TEST_SEED, mode="ml"):
+    # Final-state fidelity of QDES, SV and SV-GF against Qiskit Aer on measurement-free circuits.
+    random.seed(seed)
+    np.random.seed(seed)
+    worst = {"QDES": [0.0, 0.0], "SV": [0.0, 0.0], "SV-GF": [0.0, 0.0]}
+    for t in range(n_tests):
+        steps = [s for s in generate_circuit(n_qubits, CALCULATE_STEPS(n_qubits)) if s[0] == "GATE"]
+        sv_aer = run_aer(steps, n_qubits)
+        qs, sv, gf = QuantumSystem(n_qubits, resplit_mode=mode), StateVectorQuantumSystem(n_qubits), StateVectorGF(n_qubits)
+        for _, name, params, targets in steps:
+            qs.apply(name, targets, *params)
+            sv.apply(make_gate(name, *params), targets)
+            gf.apply(make_gate(name, *params), targets)
+        states = {"QDES": reconstruct_full_statevector(qs, n_qubits), "SV": sv.state, "SV-GF": gf.full_state()[0]}
+        for key, st in states.items():
+            worst[key][0] = max(worst[key][0], abs(1.0 - compute_fidelity(st, sv_aer)))
+            worst[key][1] = max(worst[key][1], float(np.max(np.abs(st - sv_aer))))
+        print(f"[{t + 1}/{n_tests}] gates={len(steps)} " +
+              " ".join(f"{k}:|1-F|={abs(1 - compute_fidelity(v, sv_aer)):.2e}" for k, v in states.items()))
+    for key, (infid, elem) in worst.items():
+        print(f"{key:6s} vs Aer: tests={n_tests} max|1-F|={infid:.3e} max element error={elem:.3e} "
+              f"{'PASS' if infid < TEST_FIDELITY_TOL else 'FAIL'}")
+
+#+
+def split_tol_test(eps=1e-3, ks=(1, 10, 100, 1000), tols=(1e-8, 1e-6, 1e-4)):
+    # H(q0) followed by k small-angle CRY(eps): every accepted split truncates weak entanglement,
+    # and the error accumulates with k. Illustrative example, not a guarantee.
+    print(f"split_tol,k,splits,infidelity,split_error_sum,split_error_bound  (eps={eps:g})")
+    for tol in tols:
+        for k in ks:
+            qs = QuantumSystem(2, resplit_mode="none", split_tol=tol)
+            ref = StateVectorQuantumSystem(2)
+            qs.apply("H", [0]); ref.apply(make_gate("H"), [0])
+            for _ in range(k):
+                qs.apply("CRY", [0, 1], eps); ref.apply(make_gate("CRY", eps), [0, 1])
+            infid = 1.0 - compute_fidelity(reconstruct_full_statevector(qs, 2) /
+                                           np.linalg.norm(reconstruct_full_statevector(qs, 2)), ref.state)
+            print(f"{tol:g},{k},{qs.stats['splits_accepted']},{infid:.3e},"
+                  f"{qs.stats['split_error_sum']:.3e},{qs.split_error_bound():.3e}")
 
 if __name__ == "__main__":
-    n = int(sys.argv[1]) if len(sys.argv) > 1 else 300
-    seed = int(sys.argv[2]) if len(sys.argv) > 2 else DEFAULT_TEST_SEED
-    n_qubits = int(sys.argv[3]) if len(sys.argv) > 3 else MAX_QUBITS // 2
-
-    run_test(n, n_qubits=n_qubits, seed=seed)
+    ap = argparse.ArgumentParser()
+    ap.add_argument("test", choices=["interleaved", "aer", "splittol"])
+    ap.add_argument("--n-tests", type=int, default=100)
+    ap.add_argument("--qubits", type=int, default=MAX_QUBITS // 2)
+    ap.add_argument("--seed", type=int, default=DEFAULT_TEST_SEED)
+    ap.add_argument("--mode", choices=["ml", "rule", "none"], default="ml")
+    ap.add_argument("--split-tol", type=float, default=CPP_ENTANGLED_TOL)
+    ap.add_argument("--eps", type=float, default=1e-3)
+    a = ap.parse_args()
+    if a.test == "interleaved":
+        run_test(a.n_tests, n_qubits=a.qubits, seed=a.seed, mode=a.mode, split_tol=a.split_tol)
+    elif a.test == "aer":
+        aer_test(a.n_tests, n_qubits=a.qubits, seed=a.seed, mode=a.mode)
+    else:
+        split_tol_test(eps=a.eps)

@@ -1,0 +1,1006 @@
+Running interleaved tests: n=16, mode=rule, split_tol=1e-08, seed=42
+PASS 1/1000 steps=179 fid=1.000000000000000 max|dp|=6.66e-16 groups=exact splits=20 split_err_sum=2.78e-15
+PASS 2/1000 steps=110 fid=1.000000000000000 max|dp|=5.55e-16 groups=coarse splits=21 split_err_sum=1.44e-15 custom=[[0, 1, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15], [2], [3], [6]] ref=[[0, 1, 4, 7, 8, 9, 10, 11, 12, 13, 14, 15], [2], [3], [5], [6]]
+PASS 3/1000 steps=206 fid=1.000000000000001 max|dp|=1.44e-15 groups=exact splits=22 split_err_sum=2.44e-15
+PASS 4/1000 steps=205 fid=0.999999999999999 max|dp|=1.78e-15 groups=coarse splits=28 split_err_sum=7.88e-15 custom=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15], [6]] ref=[[0, 1, 2, 4, 5, 7, 9, 10, 11, 12, 13, 14, 15], [3], [6], [8]]
+PASS 5/1000 steps=96 fid=1.000000000000000 max|dp|=1.44e-15 groups=coarse splits=26 split_err_sum=1.44e-15 custom=[[0], [1, 2, 3, 6, 7, 8, 10, 11, 12, 13, 14, 15], [4], [5], [9]] ref=[[0], [1, 2, 6, 7, 8, 10, 11, 13, 15], [3], [4], [5], [9], [12], [14]]
+PASS 6/1000 steps=227 fid=1.000000000000000 max|dp|=1.44e-15 groups=coarse splits=28 split_err_sum=9.21e-15 custom=[[0, 1, 2, 3, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15], [4], [8]] ref=[[0, 1, 2, 3, 5, 6, 7, 9, 11, 12, 13, 14, 15], [4], [8], [10]]
+PASS 7/1000 steps=77 fid=1.000000000000000 max|dp|=3.33e-16 groups=coarse splits=20 split_err_sum=8.88e-16 custom=[[0, 1, 6, 7, 8, 9, 10, 11, 12, 13, 15], [2], [3], [4], [5], [14]] ref=[[0, 1, 6, 7, 8, 9, 10, 11, 13, 15], [2], [3], [4], [5], [12], [14]]
+PASS 8/1000 steps=152 fid=1.000000000000001 max|dp|=1.89e-15 groups=exact splits=23 split_err_sum=5.33e-15
+PASS 9/1000 steps=40 fid=1.000000000000001 max|dp|=2.22e-16 groups=exact splits=14 split_err_sum=8.88e-16
+PASS 10/1000 steps=255 fid=0.999999999999998 max|dp|=3.44e-15 groups=coarse splits=33 split_err_sum=8.44e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15], [12]] ref=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 13, 14, 15], [6], [12]]
+PASS 11/1000 steps=243 fid=1.000000000000003 max|dp|=7.77e-16 groups=coarse splits=45 split_err_sum=8.55e-15 custom=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [1]] ref=[[0], [1], [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]]
+PASS 12/1000 steps=66 fid=0.999999999999999 max|dp|=0.00e+00 groups=coarse splits=12 split_err_sum=1.55e-15 custom=[[0, 2, 3, 6, 7, 8, 10, 11, 13, 14, 15], [1], [4], [5], [9], [12]] ref=[[0, 2, 8, 11, 14], [1], [3, 15], [4], [5], [6, 7, 10], [9], [12], [13]]
+PASS 13/1000 steps=242 fid=1.000000000000008 max|dp|=2.13e-14 groups=coarse splits=28 split_err_sum=1.60e-14 custom=[[0], [1], [2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [5]] ref=[[0], [1], [2, 3, 6, 7, 8, 9, 10, 11, 12, 15], [4], [5], [13, 14]]
+PASS 14/1000 steps=70 fid=1.000000000000000 max|dp|=8.88e-16 groups=coarse splits=24 split_err_sum=8.88e-16 custom=[[0, 1, 3, 4, 7, 10, 11, 12, 13], [2], [5], [6], [8], [9], [14], [15]] ref=[[0], [1, 3, 7, 10, 11, 12, 13], [2], [4], [5], [6], [8], [9], [14], [15]]
+PASS 15/1000 steps=18 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=7 split_err_sum=2.22e-16
+PASS 16/1000 steps=208 fid=0.999999999999999 max|dp|=6.66e-16 groups=exact splits=18 split_err_sum=5.55e-16
+PASS 17/1000 steps=29 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=16 split_err_sum=0.00e+00
+PASS 18/1000 steps=193 fid=1.000000000000000 max|dp|=2.89e-15 groups=exact splits=33 split_err_sum=3.55e-15
+PASS 19/1000 steps=56 fid=0.999999999999999 max|dp|=2.22e-16 groups=coarse splits=11 split_err_sum=2.22e-16 custom=[[0], [1, 4, 7, 11, 14], [2, 15], [3], [5, 6, 9, 10], [8], [12], [13]] ref=[[0], [1, 11, 14], [2, 15], [3], [4], [5, 10], [6], [7], [8], [9], [12], [13]]
+PASS 20/1000 steps=37 fid=0.999999999999997 max|dp|=7.77e-16 groups=coarse splits=12 split_err_sum=2.22e-16 custom=[[0], [1, 6, 10, 15], [2], [3], [4], [5], [7], [8], [9], [11], [12], [13], [14]] ref=[[0], [1, 15], [2], [3], [4], [5], [6], [7], [8], [9], [10], [11], [12], [13], [14]]
+PASS 21/1000 steps=55 fid=0.999999999999999 max|dp|=1.73e-18 groups=coarse splits=13 split_err_sum=0.00e+00 custom=[[0, 5], [1], [2, 9, 15], [3, 10, 13, 14], [4], [6], [7], [8], [11], [12]] ref=[[0, 5], [1], [2, 15], [3], [4], [6], [7], [8], [9], [10, 14], [11], [12], [13]]
+PASS 22/1000 steps=66 fid=1.000000000000000 max|dp|=3.33e-16 groups=coarse splits=23 split_err_sum=7.77e-16 custom=[[0, 4], [1, 5, 9, 12, 13, 15], [2], [3], [6], [7, 8], [10], [11], [14]] ref=[[0, 4], [1], [2], [3], [5], [6], [7, 8], [9, 12, 13, 15], [10], [11], [14]]
+PASS 23/1000 steps=19 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=10 split_err_sum=0.00e+00
+PASS 24/1000 steps=185 fid=1.000000000000000 max|dp|=9.99e-16 groups=exact splits=35 split_err_sum=2.78e-15
+PASS 25/1000 steps=75 fid=1.000000000000000 max|dp|=5.66e-15 groups=coarse splits=19 split_err_sum=0.00e+00 custom=[[0, 1, 2, 5, 6, 7, 8, 10, 12, 13], [3], [4], [9], [11], [14], [15]] ref=[[0, 1, 2, 5, 10, 12], [3], [4], [6, 7, 8, 13], [9], [11], [14], [15]]
+PASS 26/1000 steps=149 fid=1.000000000000001 max|dp|=7.22e-16 groups=coarse splits=19 split_err_sum=3.33e-16 custom=[[0, 1, 2, 4, 5, 6, 7, 8, 11, 12, 13, 14], [3], [9], [10], [15]] ref=[[0, 1, 2, 4, 5, 6, 7, 8, 11, 12, 14], [3], [9], [10], [13], [15]]
+PASS 27/1000 steps=226 fid=1.000000000000003 max|dp|=4.88e-15 groups=exact splits=29 split_err_sum=1.07e-14
+PASS 28/1000 steps=169 fid=1.000000000000000 max|dp|=2.11e-15 groups=exact splits=29 split_err_sum=3.44e-15
+PASS 29/1000 steps=20 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=6 split_err_sum=0.00e+00
+PASS 30/1000 steps=246 fid=0.999999999999998 max|dp|=2.11e-15 groups=coarse splits=26 split_err_sum=2.66e-15 custom=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [5]] ref=[[0], [1, 2, 3, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [4], [5]]
+PASS 31/1000 steps=137 fid=0.999999999999999 max|dp|=1.67e-16 groups=coarse splits=18 split_err_sum=2.22e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]]
+PASS 32/1000 steps=203 fid=1.000000000000000 max|dp|=1.78e-15 groups=coarse splits=23 split_err_sum=7.77e-15 custom=[[0], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0], [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 14], [8], [13], [15]]
+PASS 33/1000 steps=219 fid=1.000000000000000 max|dp|=4.11e-15 groups=coarse splits=19 split_err_sum=3.00e-15 custom=[[0, 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [2]] ref=[[0, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14], [1], [2], [11], [15]]
+PASS 34/1000 steps=253 fid=1.000000000000000 max|dp|=4.33e-15 groups=coarse splits=21 split_err_sum=1.44e-15 custom=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [3], [15]] ref=[[0], [1], [2], [3], [4], [5, 7, 8, 10, 11, 12, 13, 14], [6], [9], [15]]
+PASS 35/1000 steps=97 fid=1.000000000000000 max|dp|=2.22e-16 groups=coarse splits=20 split_err_sum=1.67e-15 custom=[[0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15], [4], [13]] ref=[[0, 1, 2, 3, 5, 6, 7, 8, 10, 12, 14, 15], [4], [9], [11], [13]]
+PASS 36/1000 steps=187 fid=0.999999999999994 max|dp|=2.44e-15 groups=coarse splits=36 split_err_sum=5.11e-15 custom=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 13, 14, 15], [5], [12]] ref=[[0, 1, 2, 3, 4, 6, 8, 9, 10, 11, 13, 14, 15], [5], [7], [12]]
+PASS 37/1000 steps=81 fid=1.000000000000000 max|dp|=2.78e-17 groups=exact splits=16 split_err_sum=6.66e-16
+PASS 38/1000 steps=186 fid=1.000000000000000 max|dp|=2.33e-15 groups=coarse splits=27 split_err_sum=4.33e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15], [7]] ref=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 14, 15], [7], [12], [13]]
+PASS 39/1000 steps=18 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=6 split_err_sum=0.00e+00
+PASS 40/1000 steps=128 fid=0.999999999999994 max|dp|=2.89e-15 groups=coarse splits=18 split_err_sum=5.44e-15 custom=[[0, 1, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15], [2], [8]] ref=[[0, 1, 3, 4, 5, 6, 7, 10, 11, 12, 13, 14, 15], [2], [8], [9]]
+PASS 41/1000 steps=191 fid=0.999999999999999 max|dp|=7.05e-15 groups=coarse splits=31 split_err_sum=7.77e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15], [1], [14]]
+PASS 42/1000 steps=215 fid=0.999999999999996 max|dp|=8.16e-15 groups=exact splits=20 split_err_sum=9.33e-15
+PASS 43/1000 steps=63 fid=1.000000000000000 max|dp|=6.11e-16 groups=coarse splits=12 split_err_sum=1.67e-15 custom=[[0, 1, 2, 5, 6, 7, 9, 11, 14, 15], [3], [4], [8], [10], [12], [13]] ref=[[0, 1, 2, 5, 6, 9, 11, 14, 15], [3], [4], [7], [8], [10], [12], [13]]
+PASS 44/1000 steps=60 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=29 split_err_sum=0.00e+00 custom=[[0, 4, 14], [1], [2], [3], [5], [6], [7], [8], [9], [10, 11], [12], [13], [15]] ref=[[0], [1], [2], [3], [4, 14], [5], [6], [7], [8], [9], [10, 11], [12], [13], [15]]
+PASS 45/1000 steps=130 fid=1.000000000000000 max|dp|=1.11e-16 groups=exact splits=17 split_err_sum=2.22e-16
+PASS 46/1000 steps=101 fid=1.000000000000000 max|dp|=1.11e-16 groups=coarse splits=38 split_err_sum=6.66e-16 custom=[[0], [1, 2, 4, 8, 11, 12, 15], [3], [5], [6], [7], [9], [10], [13], [14]] ref=[[0], [1], [2], [3], [4, 11, 12, 15], [5], [6], [7], [8], [9], [10], [13], [14]]
+PASS 47/1000 steps=103 fid=1.000000000000000 max|dp|=2.22e-16 groups=coarse splits=33 split_err_sum=5.55e-16 custom=[[0, 2, 3, 8], [1], [4], [5], [6, 10, 14], [7, 12], [9], [11], [13], [15]] ref=[[0, 3, 8], [1], [2], [4], [5], [6, 10, 14], [7, 12], [9], [11], [13], [15]]
+PASS 48/1000 steps=55 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=25 split_err_sum=2.22e-16
+PASS 49/1000 steps=126 fid=0.999999999999998 max|dp|=4.66e-15 groups=coarse splits=18 split_err_sum=0.00e+00 custom=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14], [5], [15]] ref=[[0, 1, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14], [2], [5], [15]]
+PASS 50/1000 steps=245 fid=1.000000000000001 max|dp|=6.11e-16 groups=exact splits=21 split_err_sum=2.44e-15
+PASS 51/1000 steps=87 fid=1.000000000000000 max|dp|=4.44e-16 groups=coarse splits=21 split_err_sum=3.33e-16 custom=[[0, 1, 3, 7, 9, 10, 11, 12, 14, 15], [2], [4], [5], [6], [8], [13]] ref=[[0, 1, 7, 9, 10, 11, 12, 14], [2], [3], [4], [5], [6], [8], [13], [15]]
+PASS 52/1000 steps=152 fid=1.000000000000000 max|dp|=8.88e-16 groups=coarse splits=31 split_err_sum=1.33e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15], [10]] ref=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 11, 12, 13, 14, 15], [7], [10]]
+PASS 53/1000 steps=143 fid=0.999999999999999 max|dp|=2.72e-15 groups=exact splits=19 split_err_sum=3.00e-15
+PASS 54/1000 steps=179 fid=1.000000000000000 max|dp|=4.44e-16 groups=exact splits=25 split_err_sum=2.89e-15
+PASS 55/1000 steps=69 fid=1.000000000000000 max|dp|=1.91e-17 groups=coarse splits=28 split_err_sum=0.00e+00 custom=[[0], [1], [2], [3], [4], [5], [6, 8, 9, 11, 12, 13], [7], [10, 15], [14]] ref=[[0], [1], [2], [3], [4], [5], [6], [7], [8, 9, 12], [10, 15], [11], [13], [14]]
+PASS 56/1000 steps=169 fid=0.999999999999999 max|dp|=5.55e-16 groups=coarse splits=23 split_err_sum=3.00e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15], [7]]
+PASS 57/1000 steps=110 fid=1.000000000000000 max|dp|=2.22e-15 groups=coarse splits=28 split_err_sum=1.11e-15 custom=[[0, 1, 3, 4, 7, 9, 10, 11, 12, 13], [2], [5, 15], [6], [8], [14]] ref=[[0, 1, 3, 4, 10, 11, 12, 13], [2], [5], [6], [7], [8], [9], [14], [15]]
+PASS 58/1000 steps=155 fid=0.999999999999999 max|dp|=8.88e-16 groups=exact splits=14 split_err_sum=1.55e-15
+PASS 59/1000 steps=82 fid=1.000000000000000 max|dp|=1.67e-16 groups=coarse splits=19 split_err_sum=7.77e-16 custom=[[0, 2, 5, 6, 7, 8, 9, 10], [1], [3], [4], [11], [12], [13], [14], [15]] ref=[[0, 7, 8, 9], [1], [2, 5, 6], [3], [4], [10], [11], [12], [13], [14], [15]]
+PASS 60/1000 steps=82 fid=0.999999999999999 max|dp|=1.67e-15 groups=coarse splits=20 split_err_sum=1.22e-15 custom=[[0, 1, 3, 4, 5, 7, 9, 14], [2], [6], [8], [10], [11], [12], [13], [15]] ref=[[0, 1, 3, 4, 5, 7, 9], [2], [6], [8], [10], [11], [12], [13], [14], [15]]
+PASS 61/1000 steps=252 fid=1.000000000000001 max|dp|=1.33e-15 groups=coarse splits=24 split_err_sum=3.22e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15], [11]]
+PASS 62/1000 steps=255 fid=0.999999999999999 max|dp|=1.59e-14 groups=exact splits=23 split_err_sum=2.31e-14
+PASS 63/1000 steps=39 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=11 split_err_sum=5.55e-16 custom=[[0, 2, 4, 6, 8, 12], [1], [3], [5], [7], [9], [10], [11], [13], [14], [15]] ref=[[0, 2, 6, 8, 12], [1], [3], [4], [5], [7], [9], [10], [11], [13], [14], [15]]
+PASS 64/1000 steps=194 fid=1.000000000000000 max|dp|=2.22e-15 groups=coarse splits=20 split_err_sum=6.00e-15 custom=[[0, 1, 2, 3, 5, 7, 8, 9, 10, 11, 12, 14, 15], [4], [6], [13]] ref=[[0, 1, 2, 3, 7, 8, 9, 10, 11, 12, 14, 15], [4], [5], [6], [13]]
+PASS 65/1000 steps=123 fid=1.000000000000000 max|dp|=2.22e-16 groups=coarse splits=33 split_err_sum=1.89e-15 custom=[[0, 1, 2, 3, 7, 9, 11, 13, 14, 15], [4], [5], [6], [8], [10], [12]] ref=[[0, 2, 3, 7, 9, 11, 13, 14, 15], [1], [4], [5], [6], [8], [10], [12]]
+PASS 66/1000 steps=37 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=21 split_err_sum=0.00e+00
+PASS 67/1000 steps=134 fid=1.000000000000000 max|dp|=1.78e-15 groups=coarse splits=28 split_err_sum=2.00e-15 custom=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 13, 14, 15], [3], [11], [12]] ref=[[0, 4, 5, 6, 8, 9, 13], [1, 15], [2], [3], [7], [10], [11], [12], [14]]
+PASS 68/1000 steps=201 fid=1.000000000000000 max|dp|=3.89e-15 groups=exact splits=23 split_err_sum=2.89e-15
+PASS 69/1000 steps=210 fid=1.000000000000001 max|dp|=6.00e-15 groups=exact splits=31 split_err_sum=2.33e-15
+PASS 70/1000 steps=232 fid=1.000000000000000 max|dp|=2.55e-15 groups=coarse splits=29 split_err_sum=1.78e-15 custom=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15], [1], [14]] ref=[[0, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 15], [1], [5], [14]]
+PASS 71/1000 steps=199 fid=1.000000000000000 max|dp|=6.66e-16 groups=coarse splits=33 split_err_sum=8.88e-16 custom=[[0, 1, 3, 5, 6, 9, 10, 11, 13, 14, 15], [2], [4], [7], [8], [12]] ref=[[0, 1, 3, 5, 6, 9, 10, 11, 13, 14], [2], [4], [7], [8], [12], [15]]
+PASS 72/1000 steps=29 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=13 split_err_sum=0.00e+00 custom=[[0], [1, 7, 11, 12], [2], [3], [4], [5], [6], [8], [9], [10], [13], [14], [15]] ref=[[0], [1], [2], [3], [4], [5], [6], [7, 11, 12], [8], [9], [10], [13], [14], [15]]
+PASS 73/1000 steps=23 fid=1.000000000000000 max|dp|=3.33e-16 groups=exact splits=9 split_err_sum=0.00e+00
+PASS 74/1000 steps=77 fid=1.000000000000000 max|dp|=2.78e-16 groups=coarse splits=19 split_err_sum=3.33e-16 custom=[[0, 1, 2, 3, 4, 6, 7, 8, 12, 14, 15], [5], [9], [10], [11], [13]] ref=[[0, 1, 3, 4, 6, 7, 8, 12, 14], [2], [5], [9], [10], [11], [13], [15]]
+PASS 75/1000 steps=163 fid=1.000000000000000 max|dp|=2.11e-15 groups=coarse splits=31 split_err_sum=3.66e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15], [8]] ref=[[0], [1, 2, 3, 4, 6, 7, 9, 10, 11, 13, 14, 15], [5], [8], [12]]
+PASS 76/1000 steps=96 fid=0.999999999999999 max|dp|=1.11e-15 groups=coarse splits=21 split_err_sum=5.55e-16 custom=[[0, 2, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15], [1], [3], [4], [6]] ref=[[0, 2, 7, 8, 10, 11, 15], [1], [3], [4], [5, 9, 12], [6], [13], [14]]
+PASS 77/1000 steps=222 fid=1.000000000000031 max|dp|=9.44e-15 groups=exact splits=32 split_err_sum=6.00e-15
+PASS 78/1000 steps=30 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=8 split_err_sum=2.22e-16
+PASS 79/1000 steps=223 fid=0.999999999999998 max|dp|=1.24e-14 groups=coarse splits=27 split_err_sum=3.11e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15], [14]]
+PASS 80/1000 steps=106 fid=1.000000000000000 max|dp|=2.22e-16 groups=coarse splits=25 split_err_sum=7.77e-16 custom=[[0, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14], [1], [3], [13], [15]] ref=[[0, 12, 14], [1], [2, 4, 5, 6, 7, 8, 9, 10], [3], [11], [13], [15]]
+PASS 81/1000 steps=150 fid=1.000000000000002 max|dp|=3.44e-15 groups=coarse splits=24 split_err_sum=2.89e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [2]]
+PASS 82/1000 steps=181 fid=1.000000000000000 max|dp|=4.44e-16 groups=coarse splits=30 split_err_sum=1.89e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15], [8]]
+PASS 83/1000 steps=186 fid=1.000000000000000 max|dp|=9.99e-16 groups=exact splits=21 split_err_sum=7.44e-15
+PASS 84/1000 steps=187 fid=0.999999999999998 max|dp|=2.44e-15 groups=coarse splits=22 split_err_sum=3.11e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15], [10]]
+PASS 85/1000 steps=94 fid=1.000000000000000 max|dp|=8.88e-16 groups=coarse splits=21 split_err_sum=2.22e-16 custom=[[0, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15], [1], [9]] ref=[[0, 2, 3, 5, 6, 7, 10, 11, 13, 14], [1], [4], [8], [9], [12], [15]]
+PASS 86/1000 steps=229 fid=1.000000000000000 max|dp|=1.22e-15 groups=coarse splits=29 split_err_sum=2.00e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15], [10]]
+PASS 87/1000 steps=108 fid=1.000000000000000 max|dp|=4.44e-16 groups=coarse splits=28 split_err_sum=8.88e-16 custom=[[0, 6, 8, 12], [1, 7, 10], [2], [3, 14], [4], [5], [9], [11], [13], [15]] ref=[[0, 8, 12], [1, 7], [2], [3, 14], [4], [5], [6], [9], [10], [11], [13], [15]]
+PASS 88/1000 steps=20 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=9 split_err_sum=0.00e+00
+PASS 89/1000 steps=81 fid=1.000000000000000 max|dp|=8.88e-16 groups=coarse splits=28 split_err_sum=4.44e-16 custom=[[0, 1, 5, 8, 11, 12, 13, 14], [2], [3], [4, 6], [7], [9], [10], [15]] ref=[[0], [1, 5, 8, 11, 12, 13], [2], [3], [4, 6], [7], [9], [10], [14], [15]]
+PASS 90/1000 steps=27 fid=1.000000000000000 max|dp|=2.22e-16 groups=coarse splits=5 split_err_sum=1.11e-16 custom=[[0], [1], [2], [3], [4], [5], [6, 8], [7], [9], [10], [11], [12], [13], [14], [15]] ref=[[0], [1], [2], [3], [4], [5], [6], [7], [8], [9], [10], [11], [12], [13], [14], [15]]
+PASS 91/1000 steps=95 fid=1.000000000000000 max|dp|=6.66e-16 groups=coarse splits=22 split_err_sum=1.11e-15 custom=[[0, 1, 3, 4, 6, 7, 8, 9, 12, 13, 15], [2], [5], [10], [11], [14]] ref=[[0, 1, 3, 4, 6, 7, 9, 12, 13, 15], [2], [5], [8], [10], [11], [14]]
+PASS 92/1000 steps=171 fid=1.000000000000000 max|dp|=2.66e-15 groups=coarse splits=31 split_err_sum=7.11e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 9, 11, 12, 13, 14, 15], [8], [10]] ref=[[0, 1, 2, 4, 5, 6, 7, 9, 11, 12, 13, 14], [3], [8], [10], [15]]
+PASS 93/1000 steps=230 fid=1.000000000000001 max|dp|=8.22e-15 groups=coarse splits=24 split_err_sum=3.00e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15], [7]]
+PASS 94/1000 steps=42 fid=0.999999999999999 max|dp|=3.89e-16 groups=coarse splits=12 split_err_sum=0.00e+00 custom=[[0], [1], [2], [3, 5, 11, 15], [4, 6, 14], [7], [8], [9], [10], [12], [13]] ref=[[0], [1], [2], [3, 5, 11, 15], [4, 14], [6], [7], [8], [9], [10], [12], [13]]
+PASS 95/1000 steps=90 fid=1.000000000000001 max|dp|=1.11e-15 groups=coarse splits=22 split_err_sum=1.55e-15 custom=[[0, 2, 3, 4, 6, 7, 8, 9, 13, 14, 15], [1], [5, 11], [10], [12]] ref=[[0, 2, 4, 6, 7, 8, 13, 15], [1], [3], [5, 11], [9], [10], [12], [14]]
+PASS 96/1000 steps=145 fid=1.000000000000000 max|dp|=1.78e-15 groups=exact splits=29 split_err_sum=2.22e-16
+PASS 97/1000 steps=21 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=7 split_err_sum=0.00e+00 custom=[[0, 12], [1], [2], [3], [4], [5, 10], [6], [7], [8], [9], [11], [13], [14], [15]] ref=[[0], [1], [2], [3], [4], [5, 10], [6], [7], [8], [9], [11], [12], [13], [14], [15]]
+PASS 98/1000 steps=61 fid=1.000000000000000 max|dp|=1.11e-16 groups=coarse splits=16 split_err_sum=2.22e-16 custom=[[0, 1, 8, 10, 14, 15], [2], [3], [4], [5], [6], [7], [9], [11], [12], [13]] ref=[[0, 1, 8, 10, 15], [2], [3], [4], [5], [6], [7], [9], [11], [12], [13], [14]]
+PASS 99/1000 steps=132 fid=1.000000000000000 max|dp|=7.77e-16 groups=exact splits=24 split_err_sum=6.22e-15
+PASS 100/1000 steps=254 fid=1.000000000000001 max|dp|=2.50e-15 groups=coarse splits=26 split_err_sum=3.11e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15], [6]]
+PASS 101/1000 steps=35 fid=1.000000000000000 max|dp|=5.55e-17 groups=coarse splits=17 split_err_sum=0.00e+00 custom=[[0], [1], [2], [3], [4], [5, 14], [6], [7], [8], [9], [10], [11], [12, 15], [13]] ref=[[0], [1], [2], [3], [4], [5, 14], [6], [7], [8], [9], [10], [11], [12], [13], [15]]
+PASS 102/1000 steps=99 fid=1.000000000000000 max|dp|=6.66e-16 groups=exact splits=18 split_err_sum=3.33e-15
+PASS 103/1000 steps=22 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=5 split_err_sum=0.00e+00
+PASS 104/1000 steps=163 fid=1.000000000000000 max|dp|=1.55e-15 groups=exact splits=22 split_err_sum=5.55e-16
+PASS 105/1000 steps=228 fid=1.000000000000000 max|dp|=3.22e-15 groups=coarse splits=39 split_err_sum=4.44e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15], [7]]
+PASS 106/1000 steps=231 fid=1.000000000000000 max|dp|=3.33e-15 groups=exact splits=16 split_err_sum=3.22e-15
+PASS 107/1000 steps=152 fid=1.000000000000002 max|dp|=8.33e-16 groups=coarse splits=26 split_err_sum=8.44e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 11, 12, 13, 15], [7], [10], [14]] ref=[[0], [1, 2, 3, 4, 5, 6, 8, 9, 11, 12, 13, 15], [7], [10], [14]]
+PASS 108/1000 steps=82 fid=1.000000000000000 max|dp|=1.11e-16 groups=coarse splits=25 split_err_sum=4.44e-16 custom=[[0], [1], [2, 4, 8, 9, 10, 12, 13], [3, 5, 7, 14, 15], [6], [11]] ref=[[0], [1], [2, 4, 8, 9, 10, 12, 13], [3], [5, 7, 14, 15], [6], [11]]
+PASS 109/1000 steps=122 fid=1.000000000000001 max|dp|=1.11e-15 groups=coarse splits=15 split_err_sum=1.55e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15], [12], [14]] ref=[[0, 1, 2, 3, 5, 6, 7, 9, 10, 11, 13, 15], [4], [8], [12], [14]]
+PASS 110/1000 steps=176 fid=1.000000000000003 max|dp|=1.60e-14 groups=coarse splits=21 split_err_sum=4.44e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 11, 12, 13, 14], [7], [10], [15]] ref=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 12, 13, 14], [7], [10], [11], [15]]
+PASS 111/1000 steps=243 fid=1.000000000000001 max|dp|=8.88e-16 groups=coarse splits=17 split_err_sum=9.99e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15], [9]]
+PASS 112/1000 steps=105 fid=0.999999999999998 max|dp|=2.22e-15 groups=coarse splits=10 split_err_sum=7.77e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15], [11], [13]]
+PASS 113/1000 steps=203 fid=0.999999999999999 max|dp|=2.11e-15 groups=exact splits=21 split_err_sum=2.22e-16
+PASS 114/1000 steps=194 fid=1.000000000000000 max|dp|=2.22e-15 groups=exact splits=38 split_err_sum=1.74e-14
+PASS 115/1000 steps=241 fid=0.999999999999999 max|dp|=8.88e-16 groups=exact splits=27 split_err_sum=2.22e-15
+PASS 116/1000 steps=68 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=25 split_err_sum=1.44e-15 custom=[[0, 1, 2, 4, 5, 7, 15], [3, 9], [6], [8], [10], [11], [12], [13], [14]] ref=[[0, 4], [1, 2, 5, 7, 15], [3, 9], [6], [8], [10], [11], [12], [13], [14]]
+PASS 117/1000 steps=237 fid=0.999999999999998 max|dp|=1.39e-15 groups=exact splits=28 split_err_sum=2.22e-15
+PASS 118/1000 steps=243 fid=0.999999999999999 max|dp|=4.00e-15 groups=coarse splits=35 split_err_sum=4.55e-15 custom=[[0], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0], [1, 2, 4, 5, 6, 7, 8, 9, 10, 12, 13, 15], [3], [11], [14]]
+PASS 119/1000 steps=66 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=21 split_err_sum=1.11e-16 custom=[[0, 1, 2, 4, 5, 6, 10, 11, 12, 13, 15], [3], [7], [8], [9], [14]] ref=[[0], [1, 2, 4, 5, 6, 10, 11, 12, 13, 15], [3], [7], [8], [9], [14]]
+PASS 120/1000 steps=180 fid=0.999999999999997 max|dp|=7.77e-16 groups=exact splits=23 split_err_sum=4.66e-15
+PASS 121/1000 steps=111 fid=1.000000000000005 max|dp|=1.44e-15 groups=exact splits=26 split_err_sum=4.66e-15
+PASS 122/1000 steps=20 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=5 split_err_sum=0.00e+00
+PASS 123/1000 steps=157 fid=1.000000000000001 max|dp|=1.17e-15 groups=coarse splits=31 split_err_sum=8.33e-15 custom=[[0], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15], [11]] ref=[[0], [1], [2], [3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15], [11]]
+PASS 124/1000 steps=30 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=7 split_err_sum=0.00e+00
+PASS 125/1000 steps=92 fid=0.999999999999999 max|dp|=2.22e-16 groups=coarse splits=11 split_err_sum=6.66e-16 custom=[[0, 1, 2, 3, 4, 6, 8, 9, 11, 12, 13, 14, 15], [5], [7], [10]] ref=[[0, 1, 3, 6, 8, 9, 11, 12, 14, 15], [2], [4], [5], [7], [10], [13]]
+PASS 126/1000 steps=234 fid=1.000000000000000 max|dp|=1.44e-15 groups=coarse splits=20 split_err_sum=2.11e-15 custom=[[0, 2, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15], [1], [3], [10]] ref=[[0, 4, 5, 6, 7, 9, 11, 12, 13, 15], [1], [2], [3], [8], [10], [14]]
+PASS 127/1000 steps=74 fid=0.999999999999999 max|dp|=4.16e-17 groups=coarse splits=18 split_err_sum=2.22e-16 custom=[[0], [1], [2, 3, 5, 7, 9, 10, 11, 12, 13, 14, 15], [4], [6], [8]] ref=[[0], [1], [2, 3, 5, 7, 9, 10, 11, 12, 13, 15], [4], [6], [8], [14]]
+PASS 128/1000 steps=121 fid=1.000000000000000 max|dp|=3.00e-15 groups=coarse splits=23 split_err_sum=2.66e-15 custom=[[0], [1, 2, 3, 4, 5, 6, 7, 9, 10, 12, 13, 14], [8], [11], [15]] ref=[[0], [1, 2, 3, 4, 6, 7, 9, 10, 12, 14], [5], [8], [11], [13], [15]]
+PASS 129/1000 steps=92 fid=0.999999999999999 max|dp|=5.55e-16 groups=coarse splits=25 split_err_sum=4.44e-16 custom=[[0], [1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15], [4], [13]] ref=[[0], [1, 2, 3, 5, 6, 7, 8, 9, 11, 12, 14, 15], [4], [10], [13]]
+PASS 130/1000 steps=252 fid=1.000000000000000 max|dp|=1.78e-15 groups=exact splits=23 split_err_sum=1.21e-14
+PASS 131/1000 steps=88 fid=1.000000000000000 max|dp|=4.44e-16 groups=coarse splits=24 split_err_sum=2.22e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 14], [9], [12], [13], [15]] ref=[[0, 1, 2, 3, 6, 7, 8, 10, 14], [4], [5], [9], [11], [12], [13], [15]]
+PASS 132/1000 steps=180 fid=0.999999999999999 max|dp|=2.33e-15 groups=exact splits=22 split_err_sum=1.11e-15
+PASS 133/1000 steps=171 fid=1.000000000000000 max|dp|=3.89e-15 groups=coarse splits=30 split_err_sum=5.33e-15 custom=[[0], [1], [2], [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0], [1], [2], [3, 4, 5, 6, 7, 9, 11, 12, 13, 14, 15], [8], [10]]
+PASS 134/1000 steps=145 fid=1.000000000000000 max|dp|=7.77e-16 groups=exact splits=28 split_err_sum=5.55e-16
+PASS 135/1000 steps=20 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=12 split_err_sum=0.00e+00
+PASS 136/1000 steps=29 fid=1.000000000000000 max|dp|=3.33e-16 groups=coarse splits=10 split_err_sum=0.00e+00 custom=[[0], [1], [2], [3], [4], [5], [6, 8], [7], [9], [10], [11], [12, 15], [13, 14]] ref=[[0], [1], [2], [3], [4], [5], [6], [7], [8], [9], [10], [11], [12, 15], [13], [14]]
+PASS 137/1000 steps=225 fid=0.999999999999999 max|dp|=4.44e-16 groups=exact splits=33 split_err_sum=3.77e-15
+PASS 138/1000 steps=252 fid=1.000000000000000 max|dp|=2.11e-15 groups=exact splits=52 split_err_sum=1.78e-15
+PASS 139/1000 steps=66 fid=0.999999999999999 max|dp|=2.78e-16 groups=exact splits=17 split_err_sum=6.00e-15
+PASS 140/1000 steps=246 fid=1.000000000000000 max|dp|=5.11e-15 groups=exact splits=32 split_err_sum=3.77e-15
+PASS 141/1000 steps=22 fid=1.000000000000000 max|dp|=1.11e-16 groups=exact splits=9 split_err_sum=0.00e+00
+PASS 142/1000 steps=127 fid=0.999999999999998 max|dp|=8.88e-16 groups=coarse splits=23 split_err_sum=1.89e-15 custom=[[0, 1, 2, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15], [3], [8]] ref=[[0, 2, 4, 5, 7, 10, 11, 13, 14, 15], [1, 9], [3], [6], [8], [12]]
+PASS 143/1000 steps=218 fid=0.999999999999999 max|dp|=2.33e-15 groups=coarse splits=23 split_err_sum=2.55e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14], [8], [15]] ref=[[0], [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14], [8], [15]]
+PASS 144/1000 steps=256 fid=1.000000000000000 max|dp|=3.31e-14 groups=coarse splits=33 split_err_sum=7.66e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [15]] ref=[[0, 1, 2, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14], [3], [6], [15]]
+PASS 145/1000 steps=205 fid=1.000000000000000 max|dp|=9.33e-15 groups=coarse splits=34 split_err_sum=8.77e-15 custom=[[0, 1, 2, 3, 4, 5, 8, 9, 10, 11, 14, 15], [6], [7], [12], [13]] ref=[[0, 1, 2, 3, 4, 5, 8, 9, 11, 14, 15], [6], [7], [10], [12], [13]]
+PASS 146/1000 steps=209 fid=1.000000000000000 max|dp|=4.44e-15 groups=exact splits=37 split_err_sum=9.33e-15
+PASS 147/1000 steps=131 fid=0.999999999999998 max|dp|=6.11e-16 groups=exact splits=20 split_err_sum=8.33e-15
+PASS 148/1000 steps=134 fid=0.999999999999998 max|dp|=9.99e-16 groups=coarse splits=28 split_err_sum=8.88e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], [14], [15]]
+PASS 149/1000 steps=187 fid=0.999999999999998 max|dp|=1.13e-14 groups=exact splits=31 split_err_sum=2.00e-15
+PASS 150/1000 steps=171 fid=0.999999999999998 max|dp|=6.66e-16 groups=coarse splits=27 split_err_sum=8.88e-16 custom=[[0, 1, 2, 4, 7, 8, 9, 10, 11, 12, 13, 14, 15], [3], [5], [6]] ref=[[0, 1, 2, 4, 7, 8, 9, 10, 11, 12, 13, 14], [3], [5], [6], [15]]
+PASS 151/1000 steps=236 fid=1.000000000000000 max|dp|=3.22e-15 groups=coarse splits=40 split_err_sum=5.77e-15 custom=[[0, 3, 4, 5, 7, 8, 9, 10, 12, 13, 14, 15], [1], [2], [6], [11]] ref=[[0, 3, 5, 7, 8, 9, 12, 13, 14, 15], [1], [2], [4], [6], [10], [11]]
+PASS 152/1000 steps=188 fid=1.000000000000000 max|dp|=4.00e-15 groups=exact splits=25 split_err_sum=2.22e-16
+PASS 153/1000 steps=120 fid=0.999999999999996 max|dp|=8.88e-16 groups=exact splits=31 split_err_sum=1.55e-15
+PASS 154/1000 steps=202 fid=1.000000000000001 max|dp|=2.78e-15 groups=coarse splits=29 split_err_sum=5.33e-15 custom=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [5]] ref=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 11, 12, 13], [5], [10], [14], [15]]
+PASS 155/1000 steps=28 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=9 split_err_sum=0.00e+00 custom=[[0], [1], [2], [3], [4, 5, 6], [7], [8], [9], [10], [11], [12], [13], [14], [15]] ref=[[0], [1], [2], [3], [4, 5], [6], [7], [8], [9], [10], [11], [12], [13], [14], [15]]
+PASS 156/1000 steps=36 fid=1.000000000000000 max|dp|=2.22e-16 groups=coarse splits=9 split_err_sum=3.33e-16 custom=[[0], [1], [2, 7, 10, 14], [3, 4, 11], [5], [6], [8], [9], [12], [13], [15]] ref=[[0], [1], [2], [3, 4, 11], [5], [6], [7, 14], [8], [9], [10], [12], [13], [15]]
+PASS 157/1000 steps=30 fid=1.000000000000000 max|dp|=2.22e-16 groups=coarse splits=10 split_err_sum=2.22e-16 custom=[[0], [1], [2, 3, 4], [5], [6], [7], [8], [9], [10], [11], [12], [13], [14], [15]] ref=[[0], [1], [2, 3], [4], [5], [6], [7], [8], [9], [10], [11], [12], [13], [14], [15]]
+PASS 158/1000 steps=220 fid=1.000000000000000 max|dp|=5.88e-15 groups=coarse splits=43 split_err_sum=2.33e-15 custom=[[0, 1, 2, 3, 5, 6, 7, 8, 9, 11, 13, 14, 15], [4], [10], [12]] ref=[[0], [1, 2, 3, 5, 6, 7, 8, 11, 13, 14, 15], [4], [9], [10], [12]]
+PASS 159/1000 steps=117 fid=1.000000000000000 max|dp|=8.88e-16 groups=coarse splits=16 split_err_sum=1.11e-15 custom=[[0], [1, 2, 4, 5, 7, 9, 10, 11, 13, 14, 15], [3], [6], [8], [12]] ref=[[0], [1, 2, 4, 5, 7, 9, 11, 13, 15], [3], [6], [8], [10], [12], [14]]
+PASS 160/1000 steps=51 fid=1.000000000000000 max|dp|=4.44e-16 groups=coarse splits=7 split_err_sum=0.00e+00 custom=[[0, 1, 2, 3, 4, 5, 10, 12, 13, 14, 15], [6], [7], [8], [9], [11]] ref=[[0], [1, 2, 4, 5, 10, 13, 15], [3, 12, 14], [6], [7], [8], [9], [11]]
+PASS 161/1000 steps=56 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=16 split_err_sum=2.22e-16
+PASS 162/1000 steps=235 fid=1.000000000000000 max|dp|=3.66e-15 groups=exact splits=42 split_err_sum=2.33e-15
+PASS 163/1000 steps=51 fid=1.000000000000001 max|dp|=3.33e-16 groups=coarse splits=16 split_err_sum=0.00e+00 custom=[[0, 8, 10, 11, 12, 13], [1], [2, 9], [3], [4], [5], [6], [7], [14], [15]] ref=[[0, 11, 12, 13], [1], [2, 9], [3], [4], [5], [6], [7], [8, 10], [14], [15]]
+PASS 164/1000 steps=64 fid=1.000000000000000 max|dp|=4.44e-16 groups=coarse splits=14 split_err_sum=0.00e+00 custom=[[0], [1, 2, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15], [3], [7]] ref=[[0], [1, 2, 5, 6, 8, 9, 10, 11, 12, 13, 14], [3], [4], [7], [15]]
+PASS 165/1000 steps=164 fid=1.000000000000000 max|dp|=1.44e-15 groups=exact splits=23 split_err_sum=2.33e-15
+PASS 166/1000 steps=246 fid=1.000000000000000 max|dp|=4.55e-15 groups=coarse splits=29 split_err_sum=1.44e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14], [10], [15]]
+PASS 167/1000 steps=109 fid=0.999999999999999 max|dp|=1.67e-16 groups=exact splits=17 split_err_sum=7.77e-16
+PASS 168/1000 steps=164 fid=0.999999999999905 max|dp|=2.53e-14 groups=coarse splits=22 split_err_sum=4.77e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15], [11]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 10, 12, 13, 14, 15], [8], [9], [11]]
+PASS 169/1000 steps=207 fid=1.000000000000000 max|dp|=1.78e-15 groups=coarse splits=23 split_err_sum=1.55e-15 custom=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [3], [15]] ref=[[0, 1, 2, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [3], [4], [15]]
+PASS 170/1000 steps=117 fid=1.000000000000001 max|dp|=6.66e-16 groups=exact splits=27 split_err_sum=1.11e-15
+PASS 171/1000 steps=105 fid=1.000000000000000 max|dp|=2.22e-16 groups=coarse splits=25 split_err_sum=3.66e-15 custom=[[0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 13, 14, 15], [4], [11], [12]] ref=[[0, 9], [1, 2, 3, 5, 6, 7, 8, 10, 13], [4], [11], [12], [14], [15]]
+PASS 172/1000 steps=145 fid=1.000000000000000 max|dp|=8.88e-16 groups=coarse splits=32 split_err_sum=2.22e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 11, 12, 13, 14, 15], [9], [10]] ref=[[0, 2, 3, 4, 5, 6, 7, 8, 11, 12, 13, 14, 15], [1], [9], [10]]
+PASS 173/1000 steps=185 fid=0.999999999999996 max|dp|=1.67e-15 groups=exact splits=21 split_err_sum=0.00e+00
+PASS 174/1000 steps=185 fid=1.000000000000000 max|dp|=2.05e-15 groups=coarse splits=21 split_err_sum=3.77e-15 custom=[[0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 13, 14], [4], [12], [15]] ref=[[0, 1, 2, 3, 5, 6, 9, 11, 13, 14], [4], [7], [8], [10], [12], [15]]
+PASS 175/1000 steps=100 fid=0.999999999999999 max|dp|=2.78e-16 groups=coarse splits=15 split_err_sum=7.77e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15], [2], [9]]
+PASS 176/1000 steps=53 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=15 split_err_sum=2.22e-16
+PASS 177/1000 steps=114 fid=1.000000000000000 max|dp|=1.22e-15 groups=coarse splits=25 split_err_sum=1.78e-15 custom=[[0, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 15], [1], [9], [14]] ref=[[0, 2, 3, 4, 5, 6, 7, 8, 12, 13], [1], [9], [10], [11], [14], [15]]
+PASS 178/1000 steps=144 fid=1.000000000000000 max|dp|=5.55e-16 groups=coarse splits=24 split_err_sum=3.11e-15 custom=[[0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [4]] ref=[[0, 1, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [2], [4]]
+PASS 179/1000 steps=251 fid=1.000000000000001 max|dp|=2.00e-15 groups=exact splits=36 split_err_sum=4.66e-15
+PASS 180/1000 steps=233 fid=1.000000000000000 max|dp|=1.17e-15 groups=coarse splits=28 split_err_sum=4.44e-16 custom=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [1]] ref=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15], [1], [10]]
+PASS 181/1000 steps=190 fid=1.000000000000000 max|dp|=6.22e-15 groups=exact splits=31 split_err_sum=1.28e-14
+PASS 182/1000 steps=168 fid=1.000000000000000 max|dp|=2.00e-15 groups=coarse splits=21 split_err_sum=4.33e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14], [11], [15]] ref=[[0, 1, 3, 5, 6, 7, 8, 9, 10, 12, 13], [2], [4], [11], [14], [15]]
+PASS 183/1000 steps=145 fid=0.999999999999999 max|dp|=5.55e-15 groups=coarse splits=25 split_err_sum=1.21e-14 custom=[[0, 1, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15], [2], [7]] ref=[[0, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15], [1], [2], [7]]
+PASS 184/1000 steps=61 fid=0.999999999999999 max|dp|=0.00e+00 groups=coarse splits=12 split_err_sum=0.00e+00 custom=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 11, 12, 13], [7], [10], [14], [15]] ref=[[0, 1, 3, 4, 5, 11, 12], [2, 6, 9, 13], [7], [8], [10], [14], [15]]
+PASS 185/1000 steps=124 fid=0.999999999999998 max|dp|=1.11e-15 groups=coarse splits=24 split_err_sum=2.22e-16 custom=[[0, 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [2], [15]] ref=[[0, 1, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14], [2], [5], [15]]
+PASS 186/1000 steps=231 fid=0.999999999999999 max|dp|=4.00e-15 groups=coarse splits=37 split_err_sum=4.44e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [5]]
+PASS 187/1000 steps=137 fid=0.999999999999992 max|dp|=5.55e-16 groups=coarse splits=20 split_err_sum=1.55e-15 custom=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [1], [15]] ref=[[0, 2, 3, 4, 5, 6, 8, 9, 10, 12, 13, 14], [1], [7], [11], [15]]
+PASS 188/1000 steps=114 fid=1.000000000000000 max|dp|=2.22e-16 groups=coarse splits=20 split_err_sum=1.67e-15 custom=[[0, 1, 2, 3, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15], [4], [9]] ref=[[0, 1, 2, 3, 5, 6, 7, 8, 10, 11, 12, 15], [4], [9], [13], [14]]
+PASS 189/1000 steps=249 fid=0.999999999999998 max|dp|=2.55e-15 groups=exact splits=25 split_err_sum=1.11e-15
+PASS 190/1000 steps=144 fid=1.000000000000002 max|dp|=3.66e-15 groups=exact splits=18 split_err_sum=1.35e-14
+PASS 191/1000 steps=16 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=5 split_err_sum=4.44e-16 custom=[[0], [1], [2], [3], [4, 5, 9, 14], [6], [7], [8], [10], [11], [12], [13], [15]] ref=[[0], [1], [2], [3], [4, 9], [5], [6], [7], [8], [10], [11], [12], [13], [14], [15]]
+PASS 192/1000 steps=76 fid=0.999999999999999 max|dp|=2.22e-16 groups=coarse splits=17 split_err_sum=6.66e-16 custom=[[0], [1, 2, 3, 4, 5, 6, 7, 9, 13, 14, 15], [8], [10], [11, 12]] ref=[[0], [1, 2, 3, 4, 5, 6, 7, 9, 13, 14], [8], [10], [11], [12], [15]]
+PASS 193/1000 steps=207 fid=1.000000000000001 max|dp|=1.89e-15 groups=coarse splits=29 split_err_sum=6.00e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15], [1], [12]]
+PASS 194/1000 steps=185 fid=0.999999999999999 max|dp|=7.55e-15 groups=coarse splits=22 split_err_sum=4.88e-15 custom=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [1]] ref=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15], [1], [11]]
+PASS 195/1000 steps=116 fid=0.999999999999999 max|dp|=7.77e-16 groups=coarse splits=21 split_err_sum=3.00e-15 custom=[[0, 1, 2, 3, 6, 7, 8, 9, 11, 12, 13, 14, 15], [4], [5], [10]] ref=[[0, 1, 3, 6, 7, 8, 11, 12, 13, 14, 15], [2], [4], [5], [9], [10]]
+PASS 196/1000 steps=188 fid=1.000000000000000 max|dp|=5.77e-15 groups=coarse splits=44 split_err_sum=9.33e-15 custom=[[0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15], [4], [13]] ref=[[0, 1, 2, 3, 6, 7, 8, 9, 10, 11, 12, 14, 15], [4], [5], [13]]
+PASS 197/1000 steps=27 fid=0.999999999999999 max|dp|=0.00e+00 groups=coarse splits=6 split_err_sum=0.00e+00 custom=[[0], [1, 6, 8, 14, 15], [2], [3], [4], [5], [7], [9], [10], [11], [12], [13]] ref=[[0], [1], [2], [3], [4], [5], [6, 8, 15], [7], [9], [10], [11], [12], [13], [14]]
+PASS 198/1000 steps=190 fid=1.000000000000000 max|dp|=2.78e-15 groups=exact splits=23 split_err_sum=2.22e-16
+PASS 199/1000 steps=226 fid=0.999999999999998 max|dp|=1.23e-14 groups=exact splits=25 split_err_sum=1.48e-14
+PASS 200/1000 steps=159 fid=1.000000000000000 max|dp|=6.11e-16 groups=exact splits=28 split_err_sum=1.89e-15
+PASS 201/1000 steps=82 fid=0.999999999999999 max|dp|=2.22e-16 groups=coarse splits=16 split_err_sum=6.11e-15 custom=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 12, 13, 14, 15], [6], [11]] ref=[[0, 1, 4, 7, 8, 12, 14, 15], [2], [3], [5], [6], [9, 10, 13], [11]]
+PASS 202/1000 steps=86 fid=1.000000000000000 max|dp|=1.44e-15 groups=exact splits=23 split_err_sum=7.77e-16
+PASS 203/1000 steps=249 fid=1.000000000000000 max|dp|=4.39e-15 groups=coarse splits=30 split_err_sum=3.89e-15 custom=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 11, 14, 15], [5], [10], [12], [13]] ref=[[0, 1, 3, 4, 6, 7, 8, 9, 11, 14, 15], [2], [5], [10], [12], [13]]
+PASS 204/1000 steps=89 fid=0.999999999999998 max|dp|=3.33e-16 groups=coarse splits=43 split_err_sum=4.44e-16 custom=[[0], [1, 3, 4, 5, 7, 10, 14], [2], [6], [8, 11, 15], [9], [12], [13]] ref=[[0], [1, 4, 5, 7, 14], [2], [3], [6], [8, 11, 15], [9], [10], [12], [13]]
+PASS 205/1000 steps=62 fid=1.000000000000001 max|dp|=8.88e-16 groups=coarse splits=14 split_err_sum=3.33e-16 custom=[[0], [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14], [3], [13, 15]] ref=[[0], [1, 2, 4, 6, 7, 8, 9, 10, 11, 12, 14], [3], [5], [13, 15]]
+PASS 206/1000 steps=155 fid=0.999999999999999 max|dp|=4.22e-15 groups=exact splits=14 split_err_sum=0.00e+00
+PASS 207/1000 steps=157 fid=1.000000000000000 max|dp|=4.44e-16 groups=coarse splits=24 split_err_sum=6.88e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 14, 15], [12], [13]] ref=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 14, 15], [5], [12], [13]]
+PASS 208/1000 steps=243 fid=1.000000000000001 max|dp|=3.11e-15 groups=coarse splits=21 split_err_sum=1.49e-14 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15], [10]]
+PASS 209/1000 steps=152 fid=1.000000000000000 max|dp|=1.11e-16 groups=exact splits=23 split_err_sum=4.44e-16
+PASS 210/1000 steps=83 fid=1.000000000000000 max|dp|=1.33e-15 groups=coarse splits=15 split_err_sum=1.11e-16 custom=[[0, 1, 2, 3, 5, 6, 7, 10, 11, 12, 13], [4], [8], [9], [14], [15]] ref=[[0, 1, 2, 3, 7, 12, 13], [4], [5], [6, 10], [8], [9], [11], [14], [15]]
+PASS 211/1000 steps=47 fid=1.000000000000000 max|dp|=1.11e-16 groups=coarse splits=19 split_err_sum=0.00e+00 custom=[[0, 5, 6, 11], [1], [2], [3], [4], [7], [8], [9], [10], [12], [13], [14], [15]] ref=[[0], [1], [2], [3], [4], [5, 6], [7], [8], [9], [10], [11], [12], [13], [14], [15]]
+PASS 212/1000 steps=117 fid=0.999999999999999 max|dp|=3.33e-16 groups=exact splits=26 split_err_sum=8.88e-16
+PASS 213/1000 steps=146 fid=1.000000000000000 max|dp|=2.22e-16 groups=exact splits=32 split_err_sum=7.77e-16
+PASS 214/1000 steps=213 fid=1.000000000000000 max|dp|=7.99e-15 groups=coarse splits=40 split_err_sum=2.44e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 12, 13, 14, 15], [8], [11]] ref=[[0, 2, 3, 4, 5, 6, 10, 12, 13, 15], [1], [7], [8], [9], [11], [14]]
+PASS 215/1000 steps=62 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=15 split_err_sum=2.22e-16
+PASS 216/1000 steps=183 fid=1.000000000000001 max|dp|=4.44e-16 groups=exact splits=36 split_err_sum=4.11e-15
+PASS 217/1000 steps=123 fid=1.000000000000001 max|dp|=9.99e-16 groups=coarse splits=18 split_err_sum=0.00e+00 custom=[[0, 1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [2], [3]] ref=[[0, 1, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15], [2], [3], [11]]
+PASS 218/1000 steps=67 fid=1.000000000000000 max|dp|=1.11e-16 groups=exact splits=19 split_err_sum=5.55e-16
+PASS 219/1000 steps=253 fid=0.999999999999999 max|dp|=3.89e-15 groups=exact splits=45 split_err_sum=1.12e-14
+PASS 220/1000 steps=123 fid=1.000000000000000 max|dp|=4.44e-16 groups=coarse splits=31 split_err_sum=7.77e-16 custom=[[0, 1, 2, 3, 7, 8, 9, 10, 12, 13, 14, 15], [4], [5], [6], [11]] ref=[[0, 1, 2, 7, 8, 9, 10, 12, 13, 14], [3], [4], [5], [6], [11], [15]]
+PASS 221/1000 steps=256 fid=1.000000000000000 max|dp|=7.88e-15 groups=exact splits=38 split_err_sum=8.44e-15
+PASS 222/1000 steps=214 fid=1.000000000000003 max|dp|=2.55e-15 groups=coarse splits=18 split_err_sum=7.77e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [1]]
+PASS 223/1000 steps=179 fid=1.000000000000001 max|dp|=1.33e-15 groups=exact splits=30 split_err_sum=2.11e-15
+PASS 224/1000 steps=137 fid=0.999999999999999 max|dp|=6.66e-16 groups=coarse splits=32 split_err_sum=1.67e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15], [14]] ref=[[0, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13], [1], [7], [14], [15]]
+PASS 225/1000 steps=157 fid=1.000000000000001 max|dp|=2.22e-15 groups=coarse splits=28 split_err_sum=5.44e-15 custom=[[0, 1, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15], [2], [7]] ref=[[0], [1, 3, 4, 5, 6, 8, 9, 11, 12, 13, 14, 15], [2], [7], [10]]
+PASS 226/1000 steps=233 fid=0.999999999999999 max|dp|=7.22e-15 groups=coarse splits=34 split_err_sum=7.66e-15 custom=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [1]] ref=[[0, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15], [1], [2], [14]]
+PASS 227/1000 steps=242 fid=1.000000000000000 max|dp|=9.21e-15 groups=exact splits=18 split_err_sum=7.44e-15
+PASS 228/1000 steps=102 fid=1.000000000000000 max|dp|=3.05e-15 groups=coarse splits=11 split_err_sum=5.11e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 13, 14, 15], [10], [12]] ref=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 11, 13, 15], [7], [10], [12], [14]]
+PASS 229/1000 steps=245 fid=1.000000000000000 max|dp|=4.55e-15 groups=exact splits=25 split_err_sum=1.67e-15
+PASS 230/1000 steps=202 fid=1.000000000000000 max|dp|=1.33e-15 groups=coarse splits=39 split_err_sum=3.77e-15 custom=[[0], [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14], [7], [15]] ref=[[0], [1, 2, 3, 4, 5, 6, 8, 9, 11, 12, 13, 14], [7], [10], [15]]
+PASS 231/1000 steps=29 fid=0.999999999999999 max|dp|=0.00e+00 groups=exact splits=9 split_err_sum=0.00e+00
+PASS 232/1000 steps=183 fid=0.999999999999991 max|dp|=7.84e-14 groups=coarse splits=20 split_err_sum=3.33e-16 custom=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [3]] ref=[[0, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [1], [3]]
+PASS 233/1000 steps=91 fid=1.000000000000000 max|dp|=6.66e-16 groups=coarse splits=22 split_err_sum=1.78e-15 custom=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 15], [5], [13], [14]] ref=[[0], [1, 2, 3, 4, 6, 7, 8, 10, 11], [5], [9, 12], [13], [14], [15]]
+PASS 234/1000 steps=159 fid=1.000000000000000 max|dp|=9.99e-16 groups=exact splits=14 split_err_sum=0.00e+00
+PASS 235/1000 steps=175 fid=0.999999999999998 max|dp|=3.44e-15 groups=exact splits=39 split_err_sum=2.00e-15
+PASS 236/1000 steps=78 fid=1.000000000000000 max|dp|=3.89e-16 groups=coarse splits=14 split_err_sum=3.33e-16 custom=[[0, 1, 2, 3, 5, 6, 7, 8, 10, 11, 12, 13, 15], [4], [9], [14]] ref=[[0, 1, 2, 3, 5, 6, 7, 8, 10, 12, 13, 15], [4], [9], [11], [14]]
+PASS 237/1000 steps=26 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=10 split_err_sum=4.44e-16
+PASS 238/1000 steps=229 fid=1.000000000000000 max|dp|=1.11e-15 groups=exact splits=35 split_err_sum=4.22e-15
+PASS 239/1000 steps=248 fid=1.000000000000000 max|dp|=6.66e-16 groups=coarse splits=29 split_err_sum=4.33e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15], [9]]
+PASS 240/1000 steps=170 fid=0.999999999999999 max|dp|=1.28e-15 groups=coarse splits=29 split_err_sum=1.33e-15 custom=[[0, 1, 2, 3, 4, 6, 7, 9, 10, 11, 12, 13, 14, 15], [5], [8]] ref=[[0, 2, 3, 4, 6, 10, 11, 12, 13], [1, 15], [5], [7], [8], [9], [14]]
+PASS 241/1000 steps=209 fid=1.000000000000000 max|dp|=9.99e-15 groups=exact splits=30 split_err_sum=4.00e-15
+PASS 242/1000 steps=93 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=15 split_err_sum=0.00e+00
+PASS 243/1000 steps=94 fid=1.000000000000001 max|dp|=2.22e-16 groups=coarse splits=31 split_err_sum=7.77e-16 custom=[[0, 1, 3, 4, 5, 7, 8, 12, 13, 14, 15], [2], [6], [9], [10], [11]] ref=[[0], [1, 3, 4, 5, 7, 8, 12, 14, 15], [2], [6], [9], [10], [11], [13]]
+PASS 244/1000 steps=155 fid=0.999999999999999 max|dp|=2.00e-15 groups=coarse splits=18 split_err_sum=3.11e-15 custom=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14], [6], [15]] ref=[[0], [1], [2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14], [6], [15]]
+PASS 245/1000 steps=113 fid=0.999999999999996 max|dp|=8.33e-16 groups=coarse splits=25 split_err_sum=3.33e-16 custom=[[0, 1, 2, 3, 4, 5, 7, 9, 10, 11, 12, 13, 14, 15], [6], [8]] ref=[[0, 1, 2, 3, 4, 5, 7, 9, 10, 11, 12, 13, 15], [6], [8], [14]]
+PASS 246/1000 steps=206 fid=0.999999999999998 max|dp|=5.11e-15 groups=exact splits=25 split_err_sum=9.99e-16
+PASS 247/1000 steps=231 fid=1.000000000000000 max|dp|=9.99e-16 groups=coarse splits=33 split_err_sum=1.44e-15 custom=[[0, 2, 3, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15], [1], [4], [7]] ref=[[0, 3, 5, 6, 8, 10, 11, 12, 13, 14, 15], [1], [2, 9], [4], [7]]
+PASS 248/1000 steps=158 fid=1.000000000000000 max|dp|=1.89e-15 groups=coarse splits=17 split_err_sum=1.02e-14 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 15], [5], [14]]
+PASS 249/1000 steps=250 fid=1.000000000000000 max|dp|=4.44e-16 groups=exact splits=11 split_err_sum=7.77e-16
+PASS 250/1000 steps=241 fid=0.999999999999996 max|dp|=2.16e-15 groups=coarse splits=38 split_err_sum=1.11e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15], [12], [14]] ref=[[0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 13, 15], [4], [12], [14]]
+PASS 251/1000 steps=88 fid=0.999999999999999 max|dp|=4.44e-16 groups=coarse splits=20 split_err_sum=3.33e-16 custom=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 15], [5], [10], [11], [12], [13], [14]] ref=[[0, 1, 2, 3, 4, 7, 9], [5], [6, 8, 15], [10], [11], [12], [13], [14]]
+PASS 252/1000 steps=177 fid=1.000000000000003 max|dp|=9.44e-16 groups=coarse splits=25 split_err_sum=2.00e-15 custom=[[0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15], [4], [12]] ref=[[0, 1, 2, 5, 7, 8, 9, 11, 13, 14, 15], [3], [4], [6], [10], [12]]
+PASS 253/1000 steps=243 fid=1.000000000000000 max|dp|=5.44e-15 groups=exact splits=22 split_err_sum=7.77e-16
+PASS 254/1000 steps=86 fid=0.999999999999998 max|dp|=6.66e-16 groups=coarse splits=16 split_err_sum=8.88e-16 custom=[[0], [1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 13, 14, 15], [10], [11]] ref=[[0], [1, 2, 3, 6, 7, 8, 9, 12, 13, 14, 15], [4], [5], [10], [11]]
+PASS 255/1000 steps=253 fid=0.999999999999983 max|dp|=8.44e-15 groups=coarse splits=27 split_err_sum=7.77e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15], [8]] ref=[[0], [1, 2, 3, 4, 6, 7, 9, 10, 11, 12, 13, 14, 15], [5], [8]]
+PASS 256/1000 steps=231 fid=1.000000000000000 max|dp|=8.88e-16 groups=coarse splits=40 split_err_sum=2.66e-15 custom=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 11, 13, 14, 15], [1], [10], [12]] ref=[[0, 3, 4, 5, 6, 7, 8, 9, 11, 13, 14, 15], [1], [2], [10], [12]]
+PASS 257/1000 steps=86 fid=1.000000000000000 max|dp|=6.66e-16 groups=exact splits=22 split_err_sum=1.33e-15
+PASS 258/1000 steps=109 fid=0.999999999999998 max|dp|=3.33e-16 groups=coarse splits=11 split_err_sum=1.67e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15], [6]]
+PASS 259/1000 steps=232 fid=0.999999999999997 max|dp|=2.72e-15 groups=coarse splits=18 split_err_sum=1.78e-14 custom=[[0, 2, 3, 4, 5, 7, 8, 9, 10, 11, 13, 14, 15], [1], [6], [12]] ref=[[0, 2, 3, 4, 5, 7, 8, 9, 11, 13, 14, 15], [1], [6], [10], [12]]
+PASS 260/1000 steps=109 fid=1.000000000000000 max|dp|=4.44e-16 groups=coarse splits=27 split_err_sum=7.77e-16 custom=[[0], [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 13, 14, 15], [5], [12]] ref=[[0], [1, 2, 3, 4, 7, 8, 9, 11, 13, 14, 15], [5], [6], [10], [12]]
+PASS 261/1000 steps=35 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=17 split_err_sum=0.00e+00
+PASS 262/1000 steps=193 fid=1.000000000000000 max|dp|=2.33e-15 groups=coarse splits=42 split_err_sum=2.22e-15 custom=[[0, 1, 2, 3, 4, 5, 8, 9, 10, 11, 12, 14, 15], [6], [7], [13]] ref=[[0, 1, 2, 3, 4, 5, 8, 9, 10, 12, 14, 15], [6], [7], [11], [13]]
+PASS 263/1000 steps=221 fid=0.999999999999999 max|dp|=3.33e-15 groups=exact splits=27 split_err_sum=1.22e-15
+PASS 264/1000 steps=107 fid=0.999999999999999 max|dp|=1.11e-16 groups=coarse splits=24 split_err_sum=9.99e-16 custom=[[0, 1, 3, 4, 5, 6, 7, 8, 9, 11, 13, 14, 15], [2], [10], [12]] ref=[[0, 3, 4, 5, 6, 8, 9, 13, 14, 15], [1], [2], [7], [10], [11], [12]]
+PASS 265/1000 steps=164 fid=1.000000000000000 max|dp|=1.33e-15 groups=coarse splits=18 split_err_sum=1.44e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], [14], [15]] ref=[[0, 1, 2, 3, 5, 6, 7, 8, 9, 11, 12, 13], [4], [10], [14], [15]]
+PASS 266/1000 steps=173 fid=0.999999999999999 max|dp|=1.39e-15 groups=coarse splits=35 split_err_sum=2.33e-15 custom=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15], [1], [12]] ref=[[0, 2, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15], [1], [3], [12]]
+PASS 267/1000 steps=87 fid=1.000000000000000 max|dp|=5.00e-16 groups=coarse splits=23 split_err_sum=1.11e-15 custom=[[0, 1, 2, 3, 4, 8, 9, 10, 12, 14], [5], [6], [7], [11], [13], [15]] ref=[[0], [1, 4, 8, 9, 10, 12], [2], [3], [5], [6], [7], [11], [13], [14], [15]]
+PASS 268/1000 steps=179 fid=0.999999999999998 max|dp|=2.11e-15 groups=exact splits=22 split_err_sum=2.00e-15
+PASS 269/1000 steps=107 fid=1.000000000000004 max|dp|=1.22e-15 groups=exact splits=19 split_err_sum=8.88e-16
+PASS 270/1000 steps=140 fid=1.000000000000000 max|dp|=5.72e-15 groups=coarse splits=21 split_err_sum=5.44e-15 custom=[[0, 1, 3, 4, 5, 6, 8, 9, 10, 12, 13, 14, 15], [2], [7], [11]] ref=[[0, 1, 3, 4, 5, 6, 8, 9, 12, 13, 14, 15], [2], [7], [10], [11]]
+PASS 271/1000 steps=195 fid=1.000000000000000 max|dp|=1.78e-15 groups=coarse splits=26 split_err_sum=4.66e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 12, 13, 14, 15], [9], [10], [11]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 12, 15], [9], [10], [11], [13], [14]]
+PASS 272/1000 steps=242 fid=1.000000000000000 max|dp|=1.22e-15 groups=exact splits=30 split_err_sum=2.22e-15
+PASS 273/1000 steps=109 fid=1.000000000000000 max|dp|=1.22e-15 groups=coarse splits=16 split_err_sum=1.33e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [4]]
+PASS 274/1000 steps=158 fid=1.000000000000000 max|dp|=5.55e-16 groups=exact splits=28 split_err_sum=1.98e-14
+PASS 275/1000 steps=153 fid=1.000000000000000 max|dp|=1.72e-15 groups=coarse splits=21 split_err_sum=1.44e-15 custom=[[0], [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 13, 14, 15], [5], [12]] ref=[[0], [1, 3, 4, 6, 7, 8, 9, 10, 11, 13, 14, 15], [2], [5], [12]]
+PASS 276/1000 steps=18 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=9 split_err_sum=0.00e+00
+PASS 277/1000 steps=94 fid=0.999999999999999 max|dp|=1.11e-16 groups=coarse splits=5 split_err_sum=3.33e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [15]] ref=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14], [6], [15]]
+PASS 278/1000 steps=64 fid=1.000000000000000 max|dp|=2.22e-16 groups=coarse splits=11 split_err_sum=0.00e+00 custom=[[0, 3, 4, 7, 9, 11, 14], [1, 10, 12], [2, 13], [5, 6], [8], [15]] ref=[[0, 3, 4, 7, 9, 11, 14], [1, 12], [2, 13], [5, 6], [8], [10], [15]]
+PASS 279/1000 steps=111 fid=1.000000000000000 max|dp|=9.99e-16 groups=coarse splits=25 split_err_sum=5.55e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15], [12]] ref=[[0, 2, 3, 4, 6, 7, 8, 9, 10, 11, 13, 14, 15], [1], [5], [12]]
+PASS 280/1000 steps=217 fid=1.000000000000002 max|dp|=3.44e-15 groups=exact splits=34 split_err_sum=2.11e-15
+PASS 281/1000 steps=256 fid=1.000000000000001 max|dp|=1.89e-15 groups=coarse splits=25 split_err_sum=6.88e-15 custom=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [1]] ref=[[0, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [1], [3]]
+PASS 282/1000 steps=229 fid=0.999999999999997 max|dp|=1.22e-15 groups=coarse splits=21 split_err_sum=7.77e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15], [14]] ref=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 15], [5], [14]]
+PASS 283/1000 steps=39 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=15 split_err_sum=2.22e-16
+PASS 284/1000 steps=251 fid=1.000000000000000 max|dp|=1.58e-14 groups=exact splits=39 split_err_sum=9.33e-15
+PASS 285/1000 steps=51 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=12 split_err_sum=4.44e-16 custom=[[0, 3, 7, 10, 13, 15], [1, 2, 9, 11], [4], [5], [6, 14], [8], [12]] ref=[[0, 3, 15], [1, 2, 11], [4], [5], [6, 14], [7, 10, 13], [8], [9], [12]]
+PASS 286/1000 steps=244 fid=1.000000000000011 max|dp|=1.02e-14 groups=coarse splits=29 split_err_sum=1.01e-14 custom=[[0, 1, 2, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15], [3], [4], [6]] ref=[[0, 2, 5, 7, 10, 11, 13, 14, 15], [1, 12], [3], [4], [6], [8], [9]]
+PASS 287/1000 steps=247 fid=1.000000000000000 max|dp|=1.55e-15 groups=exact splits=49 split_err_sum=1.23e-14
+PASS 288/1000 steps=128 fid=1.000000000000000 max|dp|=2.78e-16 groups=exact splits=29 split_err_sum=2.22e-16
+PASS 289/1000 steps=53 fid=1.000000000000000 max|dp|=4.44e-16 groups=coarse splits=25 split_err_sum=0.00e+00 custom=[[0], [1], [2, 6, 11, 12], [3], [4], [5], [7], [8], [9], [10], [13], [14], [15]] ref=[[0], [1], [2, 12], [3], [4], [5], [6, 11], [7], [8], [9], [10], [13], [14], [15]]
+PASS 290/1000 steps=249 fid=1.000000000000000 max|dp|=2.66e-15 groups=coarse splits=22 split_err_sum=7.77e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15], [14]]
+PASS 291/1000 steps=157 fid=0.999999999999998 max|dp|=2.05e-15 groups=coarse splits=41 split_err_sum=3.77e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15], [7]] ref=[[0, 1, 2, 3, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15], [4], [7]]
+PASS 292/1000 steps=179 fid=1.000000000000000 max|dp|=4.22e-15 groups=coarse splits=45 split_err_sum=3.44e-15 custom=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [5]] ref=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 14, 15], [5], [13]]
+PASS 293/1000 steps=184 fid=1.000000000000002 max|dp|=3.11e-15 groups=coarse splits=20 split_err_sum=3.66e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 13, 14, 15], [10], [11]]
+PASS 294/1000 steps=143 fid=1.000000000000000 max|dp|=9.99e-16 groups=coarse splits=27 split_err_sum=4.88e-15 custom=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [1]] ref=[[0], [1], [2, 3, 4, 5, 7, 8, 9, 11, 12, 13, 14, 15], [6], [10]]
+PASS 295/1000 steps=207 fid=0.999999999999998 max|dp|=1.44e-15 groups=coarse splits=30 split_err_sum=1.23e-14 custom=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 11, 12, 13, 14, 15], [6], [10]] ref=[[0, 1, 2, 3, 5, 7, 8, 9, 11, 12, 13, 14, 15], [4], [6], [10]]
+PASS 296/1000 steps=210 fid=1.000000000000001 max|dp|=2.44e-15 groups=exact splits=25 split_err_sum=6.66e-16
+PASS 297/1000 steps=97 fid=1.000000000000000 max|dp|=5.22e-15 groups=coarse splits=19 split_err_sum=1.11e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 14, 15], [10], [11], [13]] ref=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 14, 15], [6], [10], [11], [12], [13]]
+PASS 298/1000 steps=238 fid=1.000000000000000 max|dp|=2.33e-15 groups=exact splits=33 split_err_sum=1.58e-14
+PASS 299/1000 steps=109 fid=1.000000000000000 max|dp|=2.78e-16 groups=coarse splits=22 split_err_sum=1.22e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14], [13], [15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 14], [10, 11], [13], [15]]
+PASS 300/1000 steps=240 fid=0.999999999999997 max|dp|=6.05e-15 groups=coarse splits=35 split_err_sum=3.77e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15], [7]] ref=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 12, 13, 14, 15], [7], [11]]
+PASS 301/1000 steps=122 fid=1.000000000000000 max|dp|=8.88e-16 groups=coarse splits=22 split_err_sum=5.11e-15 custom=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15], [3], [13]] ref=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 15], [3], [12, 14], [13]]
+PASS 302/1000 steps=50 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=20 split_err_sum=6.66e-16
+PASS 303/1000 steps=101 fid=0.999999999999999 max|dp|=4.44e-16 groups=coarse splits=34 split_err_sum=8.88e-16 custom=[[0, 1, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15], [2], [3], [4], [8]] ref=[[0, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15], [1], [2], [3], [4], [8]]
+PASS 304/1000 steps=35 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=11 split_err_sum=0.00e+00 custom=[[0], [1], [2], [3, 6, 7], [4], [5], [8], [9], [10], [11], [12], [13], [14], [15]] ref=[[0], [1], [2], [3], [4], [5], [6], [7], [8], [9], [10], [11], [12], [13], [14], [15]]
+PASS 305/1000 steps=78 fid=0.999999999999999 max|dp|=0.00e+00 groups=coarse splits=20 split_err_sum=4.44e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 6, 7, 8, 10, 11, 12, 13, 14, 15], [5], [9]]
+PASS 306/1000 steps=224 fid=1.000000000000000 max|dp|=1.05e-15 groups=coarse splits=23 split_err_sum=9.33e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 13, 14, 15], [10], [12]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 14, 15], [10], [12], [13]]
+PASS 307/1000 steps=145 fid=1.000000000000002 max|dp|=7.77e-16 groups=coarse splits=29 split_err_sum=6.66e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15], [14]] ref=[[0, 2], [1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15], [3], [14]]
+PASS 308/1000 steps=57 fid=0.999999999999999 max|dp|=0.00e+00 groups=coarse splits=17 split_err_sum=2.22e-16 custom=[[0, 3, 4, 5, 7, 8, 13, 14], [1], [2], [6], [9], [10], [11], [12], [15]] ref=[[0, 3, 4, 5, 13, 14], [1], [2], [6], [7], [8], [9], [10], [11], [12], [15]]
+PASS 309/1000 steps=34 fid=1.000000000000000 max|dp|=6.66e-16 groups=exact splits=12 split_err_sum=2.22e-16
+PASS 310/1000 steps=29 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=9 split_err_sum=0.00e+00 custom=[[0, 3, 5, 13], [1, 4, 6, 9], [2], [7], [8], [10], [11], [12], [14], [15]] ref=[[0, 3, 5, 13], [1, 6], [2], [4, 9], [7], [8], [10], [11], [12], [14], [15]]
+PASS 311/1000 steps=239 fid=0.999999999999999 max|dp|=3.25e-14 groups=exact splits=41 split_err_sum=3.00e-15
+PASS 312/1000 steps=79 fid=1.000000000000000 max|dp|=3.33e-16 groups=coarse splits=24 split_err_sum=1.11e-15 custom=[[0, 1, 2, 3, 4, 5, 8, 10, 11, 12, 13, 14], [6], [7], [9], [15]] ref=[[0, 8, 10], [1, 3, 4, 11, 12, 13], [2, 5, 14], [6], [7], [9], [15]]
+PASS 313/1000 steps=23 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=8 split_err_sum=0.00e+00
+PASS 314/1000 steps=123 fid=0.999999999999997 max|dp|=7.99e-15 groups=coarse splits=18 split_err_sum=1.11e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14], [11], [15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 13], [9], [11], [14], [15]]
+PASS 315/1000 steps=23 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=3 split_err_sum=1.11e-16 custom=[[0, 2, 3], [1, 5, 6, 14], [4, 8, 9], [7], [10], [11], [12], [13], [15]] ref=[[0, 2, 3], [1, 5, 6], [4, 8, 9], [7], [10], [11], [12], [13], [14], [15]]
+PASS 316/1000 steps=229 fid=1.000000000000001 max|dp|=9.05e-15 groups=exact splits=30 split_err_sum=8.88e-15
+PASS 317/1000 steps=129 fid=1.000000000000000 max|dp|=2.11e-15 groups=coarse splits=26 split_err_sum=4.88e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15], [8]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 10, 11, 12, 13, 14, 15], [8], [9]]
+PASS 318/1000 steps=123 fid=1.000000000000000 max|dp|=8.88e-16 groups=coarse splits=40 split_err_sum=8.88e-16 custom=[[0], [1, 3], [2, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15], [4], [12]] ref=[[0], [1, 3], [2, 7, 8, 13, 14], [4], [5, 9, 10, 11, 15], [6], [12]]
+PASS 319/1000 steps=197 fid=0.999999999999996 max|dp|=8.88e-16 groups=exact splits=19 split_err_sum=9.88e-15
+PASS 320/1000 steps=167 fid=1.000000000000000 max|dp|=6.11e-16 groups=coarse splits=27 split_err_sum=6.66e-16 custom=[[0, 1, 2, 3, 4, 5, 7, 9, 12, 13, 15], [6], [8], [10], [11], [14]] ref=[[0, 1, 2, 3, 4, 5, 7, 9, 12, 13], [6], [8], [10], [11], [14], [15]]
+PASS 321/1000 steps=25 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=6 split_err_sum=0.00e+00
+PASS 322/1000 steps=163 fid=0.999999999999999 max|dp|=1.67e-15 groups=exact splits=27 split_err_sum=2.89e-15
+PASS 323/1000 steps=234 fid=1.000000000000000 max|dp|=1.67e-15 groups=coarse splits=25 split_err_sum=2.22e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15], [9]] ref=[[0, 1, 2, 3, 4, 5, 6, 8, 10, 11, 12, 13, 14, 15], [7], [9]]
+PASS 324/1000 steps=84 fid=1.000000000000001 max|dp|=7.77e-16 groups=coarse splits=13 split_err_sum=0.00e+00 custom=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 15], [5], [14]] ref=[[0, 1, 2, 4, 6, 7, 8, 10, 11, 15], [3], [5], [9, 12, 13], [14]]
+PASS 325/1000 steps=242 fid=0.999999999999999 max|dp|=1.89e-15 groups=coarse splits=32 split_err_sum=2.55e-15 custom=[[0, 1, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15], [2], [11]] ref=[[0, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15], [1], [2], [11]]
+PASS 326/1000 steps=214 fid=1.000000000000000 max|dp|=2.66e-15 groups=coarse splits=30 split_err_sum=3.44e-15 custom=[[0, 1, 2, 3, 4, 7, 8, 9, 10, 11, 12, 13, 14, 15], [5], [6]] ref=[[0, 1, 2, 3, 4, 7, 8, 10, 11, 12, 14, 15], [5], [6], [9], [13]]
+PASS 327/1000 steps=229 fid=1.000000000000001 max|dp|=1.92e-14 groups=exact splits=25 split_err_sum=1.48e-14
+PASS 328/1000 steps=216 fid=1.000000000000000 max|dp|=6.66e-16 groups=coarse splits=27 split_err_sum=6.88e-15 custom=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15], [1], [11]] ref=[[0, 15], [1], [2, 3, 4, 5, 6, 8, 9, 12, 13, 14], [7], [10], [11]]
+PASS 329/1000 steps=79 fid=0.999999999999999 max|dp|=5.55e-17 groups=exact splits=36 split_err_sum=3.33e-16
+PASS 330/1000 steps=247 fid=0.999999999999992 max|dp|=4.55e-15 groups=exact splits=21 split_err_sum=1.01e-14
+PASS 331/1000 steps=75 fid=1.000000000000001 max|dp|=8.88e-16 groups=coarse splits=21 split_err_sum=6.66e-16 custom=[[0], [1], [2, 5, 9, 10], [3], [4], [6], [7], [8], [11], [12], [13], [14], [15]] ref=[[0], [1], [2, 9, 10], [3], [4], [5], [6], [7], [8], [11], [12], [13], [14], [15]]
+PASS 332/1000 steps=25 fid=0.999999999999999 max|dp|=0.00e+00 groups=exact splits=8 split_err_sum=0.00e+00
+PASS 333/1000 steps=55 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=17 split_err_sum=0.00e+00 custom=[[0], [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 13], [5], [12], [14], [15]] ref=[[0], [1, 2, 3, 4, 6, 7, 8, 9, 10, 11], [5], [12], [13], [14], [15]]
+PASS 334/1000 steps=230 fid=1.000000000000000 max|dp|=3.77e-15 groups=coarse splits=39 split_err_sum=4.44e-15 custom=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [1]] ref=[[0, 2, 3, 4, 6, 7, 8, 11, 12, 13, 14, 15], [1], [5], [9], [10]]
+PASS 335/1000 steps=249 fid=0.999999999999999 max|dp|=4.72e-15 groups=coarse splits=31 split_err_sum=1.41e-14 custom=[[0, 1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 13, 14], [7], [8], [15]] ref=[[0, 1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 13], [7], [8], [14], [15]]
+PASS 336/1000 steps=231 fid=0.999999999999999 max|dp|=3.16e-15 groups=coarse splits=40 split_err_sum=1.41e-14 custom=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [1]] ref=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15], [1], [10]]
+PASS 337/1000 steps=149 fid=0.999999999999997 max|dp|=1.11e-15 groups=exact splits=16 split_err_sum=3.33e-16
+PASS 338/1000 steps=234 fid=1.000000000000003 max|dp|=7.77e-15 groups=coarse splits=44 split_err_sum=3.22e-15 custom=[[0], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 14, 15], [12, 13]] ref=[[0], [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 14, 15], [10], [12, 13]]
+PASS 339/1000 steps=256 fid=1.000000000000000 max|dp|=3.89e-15 groups=exact splits=35 split_err_sum=4.00e-15
+PASS 340/1000 steps=90 fid=1.000000000000000 max|dp|=1.11e-15 groups=coarse splits=25 split_err_sum=1.33e-15 custom=[[0, 1, 4, 6, 8, 9, 10, 11, 12, 13, 14], [2], [3], [5], [7], [15]] ref=[[0, 1, 8, 10, 11, 12, 13, 14], [2], [3], [4, 6, 9], [5], [7], [15]]
+PASS 341/1000 steps=90 fid=1.000000000000001 max|dp|=3.33e-16 groups=coarse splits=21 split_err_sum=0.00e+00 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15], [10]] ref=[[0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13, 14, 15], [4], [7], [10]]
+PASS 342/1000 steps=203 fid=1.000000000000000 max|dp|=2.66e-15 groups=exact splits=29 split_err_sum=4.33e-15
+PASS 343/1000 steps=89 fid=1.000000000000000 max|dp|=3.47e-18 groups=exact splits=34 split_err_sum=1.55e-15
+PASS 344/1000 steps=185 fid=1.000000000000000 max|dp|=2.00e-15 groups=exact splits=32 split_err_sum=5.77e-15
+PASS 345/1000 steps=43 fid=1.000000000000001 max|dp|=2.22e-16 groups=coarse splits=11 split_err_sum=2.22e-16 custom=[[0, 1, 2, 5, 15], [3, 13], [4, 10, 11, 12], [6], [7], [8], [9], [14]] ref=[[0, 2, 5, 15], [1], [3, 13], [4, 10, 12], [6], [7], [8], [9], [11], [14]]
+PASS 346/1000 steps=171 fid=1.000000000000000 max|dp|=6.61e-15 groups=exact splits=16 split_err_sum=4.88e-15
+PASS 347/1000 steps=76 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=18 split_err_sum=6.66e-16 custom=[[0, 1, 2, 3, 4, 5, 8, 9, 10, 11, 12, 13], [6], [7], [14], [15]] ref=[[0], [1, 11, 12], [2, 3, 4, 5, 10, 13], [6], [7], [8], [9], [14], [15]]
+PASS 348/1000 steps=221 fid=1.000000000000000 max|dp|=2.11e-15 groups=exact splits=21 split_err_sum=9.99e-16
+PASS 349/1000 steps=25 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=8 split_err_sum=0.00e+00
+PASS 350/1000 steps=242 fid=0.999999999999995 max|dp|=1.55e-15 groups=exact splits=38 split_err_sum=6.99e-15
+PASS 351/1000 steps=220 fid=1.000000000000000 max|dp|=2.78e-15 groups=exact splits=21 split_err_sum=1.60e-14
+PASS 352/1000 steps=31 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=9 split_err_sum=0.00e+00
+PASS 353/1000 steps=247 fid=0.999999999999999 max|dp|=4.44e-16 groups=exact splits=28 split_err_sum=6.66e-16
+PASS 354/1000 steps=23 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=10 split_err_sum=3.33e-16 custom=[[0, 3, 4, 9, 10], [1], [2], [5], [6], [7], [8], [11], [12], [13], [14], [15]] ref=[[0], [1], [2], [3, 4, 10], [5], [6], [7], [8], [9], [11], [12], [13], [14], [15]]
+PASS 355/1000 steps=235 fid=1.000000000000002 max|dp|=1.89e-15 groups=exact splits=42 split_err_sum=4.44e-15
+PASS 356/1000 steps=102 fid=1.000000000000000 max|dp|=5.55e-16 groups=coarse splits=22 split_err_sum=2.78e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15], [7]] ref=[[0, 1, 2, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15], [3], [7]]
+PASS 357/1000 steps=73 fid=1.000000000000000 max|dp|=5.55e-16 groups=coarse splits=23 split_err_sum=5.55e-16 custom=[[0, 1, 2, 3, 6, 9, 10, 12, 13, 15], [4], [5, 8], [7], [11], [14]] ref=[[0, 2, 3, 12, 13], [1], [4], [5, 8], [6], [7], [9, 15], [10], [11], [14]]
+PASS 358/1000 steps=52 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=13 split_err_sum=2.22e-16 custom=[[0], [1, 11, 12], [2], [3, 5, 7, 10, 13, 14, 15], [4], [6], [8], [9]] ref=[[0], [1], [2], [3, 5, 7, 10, 13, 14, 15], [4], [6], [8], [9], [11, 12]]
+PASS 359/1000 steps=204 fid=1.000000000000000 max|dp|=6.05e-15 groups=exact splits=37 split_err_sum=2.30e-14
+PASS 360/1000 steps=119 fid=1.000000000000000 max|dp|=3.33e-16 groups=coarse splits=23 split_err_sum=5.55e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 12, 13, 14, 15], [7], [10], [11]] ref=[[0, 1, 2, 3, 4, 6, 8, 9, 12, 13, 14, 15], [5], [7], [10], [11]]
+PASS 361/1000 steps=153 fid=1.000000000000000 max|dp|=2.89e-15 groups=coarse splits=28 split_err_sum=1.44e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [15]] ref=[[0, 1, 2, 3, 4, 5, 6, 8, 10, 12, 13, 14], [7], [9], [11], [15]]
+PASS 362/1000 steps=184 fid=1.000000000000001 max|dp|=5.22e-15 groups=exact splits=16 split_err_sum=6.22e-15
+PASS 363/1000 steps=34 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=12 split_err_sum=0.00e+00
+PASS 364/1000 steps=114 fid=1.000000000000000 max|dp|=1.94e-16 groups=coarse splits=23 split_err_sum=4.44e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], [14], [15]] ref=[[0, 1, 2, 3, 5, 7, 9, 10, 13], [4], [6, 8], [11, 12], [14], [15]]
+PASS 365/1000 steps=164 fid=0.999999999999999 max|dp|=1.44e-15 groups=coarse splits=17 split_err_sum=1.89e-15 custom=[[0, 1, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [2], [5]] ref=[[0, 1, 4, 7, 8, 9, 10, 11, 13, 14, 15], [2], [3], [5], [6], [12]]
+PASS 366/1000 steps=186 fid=1.000000000000000 max|dp|=2.33e-15 groups=coarse splits=32 split_err_sum=2.44e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 10, 11, 12, 13, 14], [8, 9], [15]]
+PASS 367/1000 steps=155 fid=1.000000000000000 max|dp|=4.44e-16 groups=coarse splits=26 split_err_sum=5.55e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]]
+PASS 368/1000 steps=145 fid=0.999999999999997 max|dp|=5.55e-16 groups=coarse splits=21 split_err_sum=1.33e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15], [12]] ref=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 14, 15], [1], [12], [13]]
+PASS 369/1000 steps=59 fid=0.999999999999999 max|dp|=1.11e-16 groups=coarse splits=13 split_err_sum=6.66e-16 custom=[[0, 1, 2, 3, 4, 7, 8, 9, 10, 11, 12, 14, 15], [5], [6], [13]] ref=[[0, 7, 14], [1, 3, 8, 11, 12, 15], [2], [4], [5], [6], [9], [10], [13]]
+PASS 370/1000 steps=25 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=12 split_err_sum=1.11e-16
+PASS 371/1000 steps=251 fid=1.000000000000002 max|dp|=5.33e-15 groups=exact splits=22 split_err_sum=4.22e-15
+PASS 372/1000 steps=94 fid=1.000000000000000 max|dp|=5.55e-17 groups=coarse splits=19 split_err_sum=2.22e-16 custom=[[0, 1, 3, 5, 6, 8, 9, 10, 12, 13, 14, 15], [2], [4], [7], [11]] ref=[[0, 1, 3, 5, 6, 8, 9, 10, 12, 14, 15], [2], [4], [7], [11], [13]]
+PASS 373/1000 steps=216 fid=1.000000000000000 max|dp|=2.44e-15 groups=coarse splits=29 split_err_sum=7.44e-15 custom=[[0], [1, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15], [2], [10]] ref=[[0], [1, 3, 4, 5, 6, 7, 9, 11, 12, 13, 14, 15], [2], [8], [10]]
+PASS 374/1000 steps=141 fid=1.000000000000000 max|dp|=1.11e-15 groups=exact splits=16 split_err_sum=2.22e-16
+PASS 375/1000 steps=58 fid=1.000000000000000 max|dp|=5.55e-16 groups=exact splits=19 split_err_sum=7.77e-16
+PASS 376/1000 steps=22 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=7 split_err_sum=0.00e+00
+PASS 377/1000 steps=159 fid=1.000000000000000 max|dp|=1.33e-15 groups=exact splits=20 split_err_sum=2.66e-15
+PASS 378/1000 steps=225 fid=1.000000000000004 max|dp|=6.44e-15 groups=exact splits=31 split_err_sum=9.99e-15
+PASS 379/1000 steps=33 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=9 split_err_sum=2.22e-16 custom=[[0], [1, 2], [3, 4, 7, 11, 12], [5], [6], [8], [9], [10], [13], [14], [15]] ref=[[0], [1, 2], [3, 7, 11, 12], [4], [5], [6], [8], [9], [10], [13], [14], [15]]
+PASS 380/1000 steps=236 fid=0.999999999999999 max|dp|=1.22e-14 groups=coarse splits=39 split_err_sum=6.11e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 14, 15], [10], [13]] ref=[[0, 2, 3, 4, 6, 7, 8, 9, 11, 12, 14, 15], [1], [5], [10], [13]]
+PASS 381/1000 steps=59 fid=0.999999999999998 max|dp|=0.00e+00 groups=coarse splits=12 split_err_sum=4.44e-16 custom=[[0, 1, 2, 3, 4, 5, 7, 8, 10, 11, 12, 14], [6], [9], [13], [15]] ref=[[0, 1, 2, 3, 8, 11, 14], [4, 7, 10, 12], [5], [6], [9], [13], [15]]
+PASS 382/1000 steps=132 fid=0.999999999999996 max|dp|=2.00e-15 groups=coarse splits=31 split_err_sum=8.88e-16 custom=[[0], [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [3]] ref=[[0], [1, 2, 7, 8, 9, 11, 12, 13, 14, 15], [3], [4, 10], [5], [6]]
+PASS 383/1000 steps=219 fid=1.000000000000000 max|dp|=1.11e-15 groups=coarse splits=20 split_err_sum=1.89e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15], [10]] ref=[[0, 2, 3, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15], [1], [4], [10]]
+PASS 384/1000 steps=78 fid=1.000000000000001 max|dp|=4.44e-16 groups=coarse splits=24 split_err_sum=1.11e-15 custom=[[0, 5, 13], [1], [2, 3, 7, 8, 9, 10, 12, 15], [4], [6], [11], [14]] ref=[[0], [1], [2, 7], [3, 8, 9, 10, 12, 15], [4], [5, 13], [6], [11], [14]]
+PASS 385/1000 steps=24 fid=1.000000000000000 max|dp|=2.22e-16 groups=exact splits=8 split_err_sum=0.00e+00
+PASS 386/1000 steps=169 fid=1.000000000000000 max|dp|=2.89e-15 groups=coarse splits=25 split_err_sum=1.08e-14 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 13, 14, 15], [9], [12]] ref=[[0, 1, 3, 4, 5, 6, 7, 8, 10, 11, 13, 14, 15], [2], [9], [12]]
+PASS 387/1000 steps=231 fid=1.000000000000000 max|dp|=2.66e-15 groups=exact splits=52 split_err_sum=7.33e-15
+PASS 388/1000 steps=27 fid=1.000000000000000 max|dp|=2.22e-16 groups=coarse splits=7 split_err_sum=0.00e+00 custom=[[0], [1, 8, 9, 10, 15], [2], [3], [4], [5], [6], [7], [11], [12], [13], [14]] ref=[[0], [1, 8, 10], [2], [3], [4], [5], [6], [7], [9], [11], [12], [13], [14], [15]]
+PASS 389/1000 steps=124 fid=0.999999999999999 max|dp|=1.44e-15 groups=exact splits=25 split_err_sum=2.22e-15
+PASS 390/1000 steps=237 fid=0.999999999999999 max|dp|=3.77e-15 groups=coarse splits=33 split_err_sum=6.66e-15 custom=[[0, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [1], [2]] ref=[[0, 3, 4, 5, 7, 8, 9, 10, 11, 13, 14, 15], [1], [2], [6], [12]]
+PASS 391/1000 steps=103 fid=1.000000000000000 max|dp|=1.05e-15 groups=coarse splits=19 split_err_sum=2.22e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 14, 15], [9], [13]]
+PASS 392/1000 steps=242 fid=0.999999999999998 max|dp|=2.89e-15 groups=exact splits=23 split_err_sum=1.44e-15
+PASS 393/1000 steps=239 fid=0.999999999999999 max|dp|=2.11e-15 groups=coarse splits=24 split_err_sum=4.11e-15 custom=[[0, 2, 3, 4, 6, 7, 8, 10, 11, 13, 15], [1], [5], [9], [12], [14]] ref=[[0, 2, 3, 4, 6, 7, 8, 10, 11, 15], [1], [5], [9], [12], [13], [14]]
+PASS 394/1000 steps=237 fid=0.999999999999998 max|dp|=1.11e-15 groups=exact splits=28 split_err_sum=5.55e-16
+PASS 395/1000 steps=82 fid=0.999999999999999 max|dp|=2.22e-16 groups=coarse splits=15 split_err_sum=0.00e+00 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15], [9]] ref=[[0, 1, 2, 3, 6, 8, 10, 11, 12, 13, 14, 15], [4], [5], [7], [9]]
+PASS 396/1000 steps=73 fid=1.000000000000000 max|dp|=6.66e-16 groups=coarse splits=22 split_err_sum=6.66e-16 custom=[[0, 3, 5, 6, 7, 9, 11, 15], [1], [2], [4], [8], [10], [12], [13], [14]] ref=[[0, 5, 6, 11], [1], [2], [3], [4], [7], [8], [9], [10], [12], [13], [14], [15]]
+PASS 397/1000 steps=52 fid=1.000000000000000 max|dp|=3.33e-16 groups=coarse splits=12 split_err_sum=0.00e+00 custom=[[0], [1, 3, 4, 7, 9], [2], [5], [6], [8], [10], [11], [12, 13], [14], [15]] ref=[[0], [1, 3, 4, 7], [2], [5], [6], [8], [9], [10], [11], [12, 13], [14], [15]]
+PASS 398/1000 steps=151 fid=1.000000000000000 max|dp|=2.55e-15 groups=exact splits=31 split_err_sum=6.66e-16
+PASS 399/1000 steps=187 fid=0.999999999999999 max|dp|=2.44e-15 groups=exact splits=23 split_err_sum=6.00e-15
+PASS 400/1000 steps=199 fid=0.999999999999999 max|dp|=6.66e-16 groups=coarse splits=42 split_err_sum=8.88e-16 custom=[[0], [1, 3, 4, 6, 8, 9, 10, 11, 12, 13, 14, 15], [2], [5], [7]] ref=[[0], [1, 4, 6, 8, 9, 10, 11, 12, 13, 15], [2], [3], [5], [7], [14]]
+PASS 401/1000 steps=240 fid=0.999999999999999 max|dp|=3.00e-15 groups=exact splits=44 split_err_sum=7.77e-15
+PASS 402/1000 steps=250 fid=1.000000000000000 max|dp|=1.55e-15 groups=exact splits=35 split_err_sum=8.22e-15
+PASS 403/1000 steps=254 fid=0.999999999999996 max|dp|=2.55e-15 groups=exact splits=36 split_err_sum=6.55e-15
+PASS 404/1000 steps=181 fid=0.999999999999994 max|dp|=4.16e-15 groups=exact splits=14 split_err_sum=5.66e-15
+PASS 405/1000 steps=189 fid=1.000000000000000 max|dp|=2.89e-15 groups=exact splits=29 split_err_sum=6.77e-15
+PASS 406/1000 steps=77 fid=1.000000000000000 max|dp|=1.78e-15 groups=coarse splits=14 split_err_sum=8.88e-16 custom=[[0, 1, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15], [2], [9]] ref=[[0], [1, 4, 7, 10, 11, 14, 15], [2], [3], [5, 6, 8], [9], [12], [13]]
+PASS 407/1000 steps=250 fid=1.000000000000001 max|dp|=2.89e-15 groups=coarse splits=22 split_err_sum=6.22e-15 custom=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15], [3], [11]] ref=[[0, 1, 2, 4, 5, 6, 7, 8, 10, 12, 13, 14, 15], [3], [9], [11]]
+PASS 408/1000 steps=145 fid=1.000000000000001 max|dp|=7.77e-16 groups=coarse splits=15 split_err_sum=2.22e-16 custom=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 12, 13, 14], [6], [11], [15]] ref=[[0, 1, 2, 3, 4, 5, 7, 9, 10, 12, 13, 14], [6], [8], [11], [15]]
+PASS 409/1000 steps=185 fid=0.999999999999999 max|dp|=1.67e-15 groups=coarse splits=19 split_err_sum=6.00e-15 custom=[[0, 1, 2, 3, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15], [4], [6]] ref=[[0, 1, 2, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15], [3], [4], [6]]
+PASS 410/1000 steps=125 fid=1.000000000000000 max|dp|=5.27e-16 groups=coarse splits=26 split_err_sum=3.44e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15], [11]] ref=[[0, 1, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 15], [2, 14], [11]]
+PASS 411/1000 steps=73 fid=1.000000000000000 max|dp|=3.33e-16 groups=coarse splits=13 split_err_sum=0.00e+00 custom=[[0, 2, 3, 4, 5, 6, 7, 9, 12, 13, 15], [1], [8], [10], [11], [14]] ref=[[0, 2, 3, 4, 5, 6, 9, 15], [1], [7], [8], [10], [11], [12], [13], [14]]
+PASS 412/1000 steps=101 fid=1.000000000000000 max|dp|=6.66e-16 groups=coarse splits=16 split_err_sum=1.11e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 13, 14, 15], [7], [12]]
+PASS 413/1000 steps=84 fid=1.000000000000012 max|dp|=6.66e-16 groups=coarse splits=18 split_err_sum=6.66e-16 custom=[[0, 1, 2, 3, 4, 5, 7, 9, 10, 11, 12], [6], [8], [13], [14], [15]] ref=[[0], [1, 2, 4, 5, 7, 9, 10, 11, 12], [3], [6], [8], [13], [14], [15]]
+PASS 414/1000 steps=105 fid=1.000000000000000 max|dp|=3.33e-16 groups=coarse splits=16 split_err_sum=1.89e-15 custom=[[0, 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [2]] ref=[[0], [1, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15], [2], [7]]
+PASS 415/1000 steps=144 fid=1.000000000000000 max|dp|=2.11e-15 groups=coarse splits=32 split_err_sum=4.22e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15], [8]]
+PASS 416/1000 steps=128 fid=1.000000000000006 max|dp|=2.78e-15 groups=coarse splits=16 split_err_sum=5.55e-16 custom=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [5]] ref=[[0], [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [5]]
+PASS 417/1000 steps=49 fid=1.000000000000000 max|dp|=5.55e-16 groups=coarse splits=13 split_err_sum=0.00e+00 custom=[[0], [1, 4, 5, 8, 12, 15], [2], [3], [6], [7], [9], [10], [11], [13], [14]] ref=[[0], [1, 5, 12, 15], [2], [3], [4], [6], [7], [8], [9], [10], [11], [13], [14]]
+PASS 418/1000 steps=17 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=4 split_err_sum=0.00e+00
+PASS 419/1000 steps=185 fid=0.999999999999998 max|dp|=8.88e-16 groups=exact splits=22 split_err_sum=1.55e-15
+PASS 420/1000 steps=185 fid=1.000000000000000 max|dp|=4.44e-16 groups=coarse splits=21 split_err_sum=7.77e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14], [10], [15]] ref=[[0, 1, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14], [2], [10], [15]]
+PASS 421/1000 steps=250 fid=0.999999999999999 max|dp|=1.83e-15 groups=coarse splits=29 split_err_sum=2.78e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15], [13]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 14, 15], [10], [13]]
+PASS 422/1000 steps=42 fid=1.000000000000000 max|dp|=8.33e-17 groups=coarse splits=11 split_err_sum=4.44e-16 custom=[[0], [1, 8, 10, 12], [2], [3], [4], [5, 13, 15], [6], [7], [9], [11], [14]] ref=[[0], [1, 8, 10, 12], [2], [3], [4], [5, 15], [6], [7], [9], [11], [13], [14]]
+PASS 423/1000 steps=128 fid=0.999999999999999 max|dp|=9.99e-16 groups=coarse splits=34 split_err_sum=3.11e-15 custom=[[0, 1, 2, 3, 4, 7, 8, 9, 10, 11, 12, 13, 14], [5], [6], [15]] ref=[[0, 1, 3, 4, 7, 8, 10, 11, 12, 13, 14], [2], [5], [6], [9], [15]]
+PASS 424/1000 steps=222 fid=1.000000000000000 max|dp|=1.91e-14 groups=coarse splits=40 split_err_sum=6.00e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [2]]
+PASS 425/1000 steps=250 fid=0.999999999999991 max|dp|=3.55e-15 groups=coarse splits=27 split_err_sum=6.00e-15 custom=[[0, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [1], [2]] ref=[[0, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15], [1], [2], [13]]
+PASS 426/1000 steps=231 fid=1.000000000000000 max|dp|=1.83e-15 groups=exact splits=26 split_err_sum=7.22e-15
+PASS 427/1000 steps=109 fid=1.000000000000000 max|dp|=4.44e-16 groups=coarse splits=29 split_err_sum=1.55e-15 custom=[[0], [1, 2, 4, 5, 7, 9, 12, 13, 15], [3], [6], [8], [10], [11], [14]] ref=[[0], [1], [2, 4, 5, 7, 9, 12, 13, 15], [3], [6], [8], [10], [11], [14]]
+PASS 428/1000 steps=206 fid=0.999999999999999 max|dp|=1.18e-14 groups=exact splits=15 split_err_sum=8.66e-15
+PASS 429/1000 steps=20 fid=1.000000000000000 max|dp|=2.22e-16 groups=exact splits=8 split_err_sum=0.00e+00
+PASS 430/1000 steps=92 fid=0.999999999999999 max|dp|=1.22e-15 groups=coarse splits=22 split_err_sum=6.66e-16 custom=[[0, 1, 2, 4, 5, 7, 8, 9, 10, 12, 14, 15], [3], [6], [11], [13]] ref=[[0, 7, 10], [1, 2, 4, 5, 8, 9, 12, 14, 15], [3], [6], [11], [13]]
+PASS 431/1000 steps=29 fid=0.999999999999999 max|dp|=0.00e+00 groups=coarse splits=8 split_err_sum=0.00e+00 custom=[[0], [1], [2, 11, 15], [3], [4], [5, 12], [6], [7], [8], [9], [10], [13], [14]] ref=[[0], [1], [2, 11], [3], [4], [5, 12], [6], [7], [8], [9], [10], [13], [14], [15]]
+PASS 432/1000 steps=219 fid=1.000000000000000 max|dp|=4.88e-15 groups=coarse splits=25 split_err_sum=8.88e-16 custom=[[0, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15], [1], [7]] ref=[[0, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 15], [1], [7], [13], [14]]
+PASS 433/1000 steps=55 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=13 split_err_sum=2.22e-16 custom=[[0], [1, 2, 3, 5, 6, 9, 11, 15], [4], [7], [8], [10], [12], [13], [14]] ref=[[0], [1, 2, 3, 6, 9, 11, 15], [4], [5], [7], [8], [10], [12], [13], [14]]
+PASS 434/1000 steps=202 fid=1.000000000000000 max|dp|=2.01e-14 groups=exact splits=29 split_err_sum=4.22e-15
+PASS 435/1000 steps=208 fid=1.000000000000001 max|dp|=4.88e-15 groups=coarse splits=19 split_err_sum=6.33e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15], [11]]
+PASS 436/1000 steps=63 fid=0.999999999999999 max|dp|=0.00e+00 groups=coarse splits=19 split_err_sum=3.33e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 9, 10, 11, 12], [7], [8], [13], [14], [15]] ref=[[0, 1, 2, 3, 4, 5, 6, 9, 10, 12], [7], [8], [11], [13], [14], [15]]
+PASS 437/1000 steps=216 fid=0.999999999999998 max|dp|=8.33e-16 groups=exact splits=48 split_err_sum=5.77e-15
+PASS 438/1000 steps=219 fid=1.000000000000000 max|dp|=3.44e-15 groups=coarse splits=41 split_err_sum=4.00e-15 custom=[[0, 1, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15], [2], [8]] ref=[[0, 1, 3, 4, 5, 6, 7, 9, 10, 11, 12, 14, 15], [2], [8], [13]]
+PASS 439/1000 steps=183 fid=0.999999999999999 max|dp|=8.88e-16 groups=coarse splits=45 split_err_sum=1.33e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14], [9], [15]] ref=[[0], [1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14], [9], [15]]
+PASS 440/1000 steps=52 fid=1.000000000000000 max|dp|=4.44e-16 groups=coarse splits=17 split_err_sum=2.22e-16 custom=[[0], [1], [2], [3], [4, 10], [5], [6], [7], [8, 12, 14], [9], [11], [13], [15]] ref=[[0], [1], [2], [3], [4, 10], [5], [6], [7], [8, 12], [9], [11], [13], [14], [15]]
+PASS 441/1000 steps=57 fid=0.999999999999999 max|dp|=1.11e-16 groups=coarse splits=17 split_err_sum=3.33e-16 custom=[[0], [1, 3, 4], [2, 14], [5], [6], [7], [8], [9], [10], [11, 13], [12], [15]] ref=[[0], [1, 3, 4], [2], [5], [6], [7], [8], [9], [10], [11, 13], [12], [14], [15]]
+PASS 442/1000 steps=201 fid=1.000000000000001 max|dp|=1.28e-15 groups=coarse splits=25 split_err_sum=1.03e-14 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15], [14]]
+PASS 443/1000 steps=91 fid=1.000000000000000 max|dp|=4.44e-16 groups=coarse splits=22 split_err_sum=0.00e+00 custom=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 11, 13, 14, 15], [1], [10], [12]] ref=[[0, 2, 4, 5, 6, 7, 8, 9, 11, 13, 14, 15], [1], [3], [10], [12]]
+PASS 444/1000 steps=240 fid=1.000000000000001 max|dp|=1.78e-15 groups=coarse splits=27 split_err_sum=4.00e-15 custom=[[0, 2, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15], [1], [3], [10]] ref=[[0, 2, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15], [1], [3], [4], [10]]
+PASS 445/1000 steps=197 fid=1.000000000000000 max|dp|=3.33e-15 groups=exact splits=24 split_err_sum=1.37e-14
+PASS 446/1000 steps=64 fid=0.999999999999999 max|dp|=1.67e-16 groups=exact splits=23 split_err_sum=6.66e-16
+PASS 447/1000 steps=82 fid=1.000000000000000 max|dp|=5.55e-16 groups=coarse splits=18 split_err_sum=1.11e-16 custom=[[0, 11], [1], [2, 4, 5, 8, 13, 14], [3], [6], [7], [9], [10], [12], [15]] ref=[[0, 11], [1], [2, 4, 5, 8, 14], [3], [6], [7], [9], [10], [12], [13], [15]]
+PASS 448/1000 steps=69 fid=1.000000000000000 max|dp|=1.22e-15 groups=coarse splits=15 split_err_sum=1.11e-16 custom=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 13, 14], [3], [10], [11], [12], [15]] ref=[[0, 2, 4, 5, 6, 7, 8, 9, 13, 14], [1], [3], [10], [11], [12], [15]]
+PASS 449/1000 steps=118 fid=1.000000000000000 max|dp|=4.44e-16 groups=exact splits=15 split_err_sum=1.67e-15
+PASS 450/1000 steps=240 fid=1.000000000000000 max|dp|=3.89e-15 groups=coarse splits=35 split_err_sum=5.44e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [15]] ref=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 14], [3], [12], [13], [15]]
+PASS 451/1000 steps=89 fid=1.000000000000000 max|dp|=5.55e-16 groups=coarse splits=23 split_err_sum=2.66e-15 custom=[[0, 1, 7, 8, 9, 10, 11, 12, 13, 14, 15], [2], [3], [4], [5], [6]] ref=[[0, 1, 7, 8, 9, 10, 11, 12, 14, 15], [2], [3], [4], [5], [6], [13]]
+PASS 452/1000 steps=152 fid=1.000000000000044 max|dp|=1.09e-14 groups=coarse splits=25 split_err_sum=4.00e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [1]]
+PASS 453/1000 steps=101 fid=1.000000000000001 max|dp|=8.88e-16 groups=exact splits=24 split_err_sum=8.88e-16
+PASS 454/1000 steps=18 fid=0.999999999999999 max|dp|=0.00e+00 groups=exact splits=6 split_err_sum=0.00e+00
+PASS 455/1000 steps=213 fid=1.000000000000000 max|dp|=5.55e-16 groups=exact splits=12 split_err_sum=2.00e-15
+PASS 456/1000 steps=251 fid=1.000000000000001 max|dp|=9.99e-15 groups=coarse splits=37 split_err_sum=5.66e-15 custom=[[0, 1, 2, 4, 7, 8, 9, 10, 11, 13, 14, 15], [3], [5], [6], [12]] ref=[[0, 2, 8, 9, 10, 11, 14, 15], [1], [3], [4], [5], [6], [7], [12], [13]]
+PASS 457/1000 steps=76 fid=1.000000000000000 max|dp|=3.33e-16 groups=coarse splits=19 split_err_sum=4.44e-16 custom=[[0, 2, 3, 5, 6, 8, 9, 13, 14, 15], [1], [4], [7], [10], [11], [12]] ref=[[0, 5, 6, 9, 14], [1], [2, 13, 15], [3], [4], [7], [8], [10], [11], [12]]
+PASS 458/1000 steps=204 fid=1.000000000000000 max|dp|=1.67e-15 groups=coarse splits=34 split_err_sum=3.66e-15 custom=[[0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15], [4], [12]] ref=[[0], [1, 2, 3, 6, 7, 8, 9, 10, 11, 13, 14, 15], [4], [5], [12]]
+PASS 459/1000 steps=115 fid=1.000000000000000 max|dp|=8.88e-16 groups=coarse splits=25 split_err_sum=1.67e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15], [7]] ref=[[0, 1, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13], [2], [7], [14], [15]]
+PASS 460/1000 steps=150 fid=1.000000000000000 max|dp|=8.88e-16 groups=exact splits=17 split_err_sum=8.88e-16
+PASS 461/1000 steps=66 fid=1.000000000000000 max|dp|=1.67e-16 groups=coarse splits=15 split_err_sum=0.00e+00 custom=[[0, 4, 7, 8, 9, 10, 11, 13, 15], [1], [2, 3], [5], [6], [12], [14]] ref=[[0, 7, 10, 13], [1], [2, 3], [4, 8, 9, 15], [5], [6], [11], [12], [14]]
+PASS 462/1000 steps=170 fid=0.999999999999999 max|dp|=2.11e-15 groups=exact splits=29 split_err_sum=6.66e-15
+PASS 463/1000 steps=31 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=7 split_err_sum=5.55e-16 custom=[[0, 11], [1, 2, 4], [3, 7, 8, 12, 13, 14, 15], [5], [6], [9], [10]] ref=[[0, 11], [1], [2, 4], [3, 7, 8, 12, 13, 14, 15], [5], [6], [9], [10]]
+PASS 464/1000 steps=141 fid=1.000000000000000 max|dp|=5.55e-17 groups=exact splits=11 split_err_sum=3.33e-16
+PASS 465/1000 steps=50 fid=1.000000000000000 max|dp|=2.22e-16 groups=coarse splits=22 split_err_sum=2.22e-16 custom=[[0], [1], [2], [3], [4, 5, 6, 7, 10], [8], [9], [11], [12], [13], [14], [15]] ref=[[0], [1], [2], [3], [4, 7], [5, 10], [6], [8], [9], [11], [12], [13], [14], [15]]
+PASS 466/1000 steps=137 fid=1.000000000000000 max|dp|=1.72e-15 groups=coarse splits=32 split_err_sum=2.78e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 14, 15], [8], [13]] ref=[[0, 1, 2, 3, 4, 6, 7, 9, 10, 11, 12, 14, 15], [5], [8], [13]]
+PASS 467/1000 steps=85 fid=0.999999999999999 max|dp|=5.00e-16 groups=coarse splits=17 split_err_sum=1.11e-16 custom=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15], [3], [11], [13]] ref=[[0, 1, 4, 5, 7, 8, 10, 12, 14, 15], [2, 6, 9], [3], [11], [13]]
+PASS 468/1000 steps=38 fid=1.000000000000000 max|dp|=1.44e-15 groups=coarse splits=9 split_err_sum=2.22e-16 custom=[[0, 2, 4, 5, 9], [1], [3], [6, 7, 11], [8], [10], [12], [13], [14], [15]] ref=[[0, 2, 5, 9], [1], [3], [4], [6, 7, 11], [8], [10], [12], [13], [14], [15]]
+PASS 469/1000 steps=224 fid=0.999999999999994 max|dp|=1.11e-15 groups=exact splits=33 split_err_sum=2.33e-15
+PASS 470/1000 steps=41 fid=1.000000000000000 max|dp|=1.25e-18 groups=exact splits=15 split_err_sum=8.88e-16
+PASS 471/1000 steps=227 fid=1.000000000000000 max|dp|=2.22e-15 groups=exact splits=21 split_err_sum=5.66e-15
+PASS 472/1000 steps=112 fid=1.000000000000000 max|dp|=3.89e-16 groups=coarse splits=17 split_err_sum=6.66e-16 custom=[[0], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0], [1, 2, 3, 4, 6, 7, 9, 11, 12, 13, 14, 15], [5], [8], [10]]
+PASS 473/1000 steps=197 fid=1.000000000000001 max|dp|=5.55e-16 groups=exact splits=25 split_err_sum=4.33e-15
+PASS 474/1000 steps=193 fid=1.000000000000000 max|dp|=1.55e-15 groups=coarse splits=32 split_err_sum=3.00e-15 custom=[[0], [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15], [8]] ref=[[0], [1, 2, 3, 4, 5, 7, 9, 10, 11, 12, 13, 14, 15], [6], [8]]
+PASS 475/1000 steps=148 fid=0.999999999999998 max|dp|=4.44e-16 groups=coarse splits=42 split_err_sum=2.22e-15 custom=[[0, 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [2]] ref=[[0, 3, 4, 5, 6, 7, 8, 9, 10, 13, 14, 15], [1], [2], [11], [12]]
+PASS 476/1000 steps=169 fid=1.000000000000000 max|dp|=6.66e-16 groups=exact splits=18 split_err_sum=1.67e-15
+PASS 477/1000 steps=254 fid=1.000000000000000 max|dp|=7.22e-16 groups=exact splits=15 split_err_sum=8.88e-16
+PASS 478/1000 steps=239 fid=1.000000000000000 max|dp|=3.33e-15 groups=coarse splits=35 split_err_sum=1.33e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15], [13]] ref=[[0, 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15], [2], [13]]
+PASS 479/1000 steps=135 fid=1.000000000000000 max|dp|=1.28e-15 groups=exact splits=24 split_err_sum=1.33e-15
+PASS 480/1000 steps=51 fid=0.999999999999999 max|dp|=2.78e-17 groups=exact splits=19 split_err_sum=2.22e-16
+PASS 481/1000 steps=90 fid=1.000000000000001 max|dp|=5.55e-16 groups=coarse splits=24 split_err_sum=2.78e-15 custom=[[0, 1, 2, 4, 5, 6, 9, 10, 11, 14, 15], [3, 13], [7], [8], [12]] ref=[[0, 1, 2, 4, 5, 9, 14, 15], [3, 13], [6], [7], [8], [10], [11], [12]]
+PASS 482/1000 steps=120 fid=1.000000000000000 max|dp|=2.55e-15 groups=exact splits=19 split_err_sum=1.33e-15
+PASS 483/1000 steps=43 fid=1.000000000000001 max|dp|=0.00e+00 groups=coarse splits=8 split_err_sum=2.22e-16 custom=[[0, 1, 8, 9, 10, 12], [2], [3], [4], [5], [6], [7], [11], [13], [14], [15]] ref=[[0, 1, 8, 9, 12], [2], [3], [4], [5], [6], [7], [10], [11], [13], [14], [15]]
+PASS 484/1000 steps=216 fid=0.999999999999999 max|dp|=2.52e-14 groups=exact splits=18 split_err_sum=5.55e-15
+PASS 485/1000 steps=127 fid=0.999999999999998 max|dp|=9.44e-16 groups=coarse splits=23 split_err_sum=8.88e-16 custom=[[0, 1, 2, 3, 5, 6, 7, 9, 10, 11, 13, 14, 15], [4], [8], [12]] ref=[[0], [1, 2, 3, 5, 9, 10, 11, 13, 14, 15], [4], [6], [7], [8], [12]]
+PASS 486/1000 steps=64 fid=0.999999999999998 max|dp|=8.88e-16 groups=coarse splits=26 split_err_sum=0.00e+00 custom=[[0, 3, 6, 13, 14], [1], [2], [4], [5], [7], [8], [9, 10], [11], [12], [15]] ref=[[0], [1], [2], [3, 6, 13, 14], [4], [5], [7], [8], [9], [10], [11], [12], [15]]
+PASS 487/1000 steps=186 fid=1.000000000000000 max|dp|=1.10e-14 groups=exact splits=32 split_err_sum=7.55e-15
+PASS 488/1000 steps=193 fid=1.000000000000000 max|dp|=3.39e-15 groups=coarse splits=24 split_err_sum=3.33e-15 custom=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [5]] ref=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 12, 13, 14, 15], [5], [11]]
+PASS 489/1000 steps=200 fid=0.999999999999999 max|dp|=2.00e-15 groups=coarse splits=11 split_err_sum=3.11e-15 custom=[[0, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15], [1], [3], [13]] ref=[[0, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 15], [1], [3], [13], [14]]
+PASS 490/1000 steps=47 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=14 split_err_sum=0.00e+00
+PASS 491/1000 steps=145 fid=0.999999999999999 max|dp|=3.00e-15 groups=exact splits=23 split_err_sum=5.55e-16
+PASS 492/1000 steps=73 fid=1.000000000000000 max|dp|=8.88e-16 groups=exact splits=14 split_err_sum=2.22e-16
+PASS 493/1000 steps=241 fid=1.000000000000000 max|dp|=1.78e-15 groups=exact splits=28 split_err_sum=9.66e-15
+PASS 494/1000 steps=252 fid=1.000000000000000 max|dp|=1.14e-14 groups=exact splits=41 split_err_sum=8.55e-15
+PASS 495/1000 steps=161 fid=0.999999999999999 max|dp|=3.89e-15 groups=coarse splits=26 split_err_sum=8.66e-15 custom=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15], [6]] ref=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 11, 12, 13, 14, 15], [6], [10]]
+PASS 496/1000 steps=178 fid=1.000000000000001 max|dp|=2.33e-15 groups=coarse splits=21 split_err_sum=8.88e-16 custom=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [3]] ref=[[0, 1, 2, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [3], [5]]
+PASS 497/1000 steps=149 fid=0.999999999999999 max|dp|=2.66e-15 groups=coarse splits=36 split_err_sum=2.22e-15 custom=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [3]] ref=[[0, 1, 2, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [3], [4]]
+PASS 498/1000 steps=19 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=4 split_err_sum=0.00e+00
+PASS 499/1000 steps=158 fid=1.000000000000000 max|dp|=5.00e-16 groups=coarse splits=12 split_err_sum=6.33e-15 custom=[[0, 1, 2, 3, 4, 6, 7, 9, 10, 11, 12, 13, 14, 15], [5], [8]] ref=[[0, 1, 2, 3, 4, 6, 7, 9, 10, 11, 12, 14, 15], [5], [8], [13]]
+PASS 500/1000 steps=124 fid=1.000000000000000 max|dp|=8.88e-16 groups=exact splits=38 split_err_sum=8.88e-16
+PASS 501/1000 steps=83 fid=1.000000000000000 max|dp|=4.16e-17 groups=coarse splits=28 split_err_sum=8.88e-16 custom=[[0, 1, 2, 3, 4, 6, 7, 10, 11, 12, 13], [5], [8], [9], [14], [15]] ref=[[0, 1, 3, 4, 10, 11, 12], [2], [5], [6, 13], [7], [8], [9], [14], [15]]
+PASS 502/1000 steps=125 fid=1.000000000000000 max|dp|=2.44e-15 groups=exact splits=20 split_err_sum=4.44e-16
+PASS 503/1000 steps=70 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=28 split_err_sum=0.00e+00 custom=[[0], [1], [2, 3, 4, 5, 6, 10, 12, 13, 14, 15], [7], [8], [9], [11]] ref=[[0], [1], [2, 15], [3, 4, 5, 6, 10, 12, 13, 14], [7], [8], [9], [11]]
+PASS 504/1000 steps=18 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=7 split_err_sum=0.00e+00 custom=[[0], [1, 2], [3, 10, 11], [4], [5], [6], [7], [8], [9], [12], [13], [14], [15]] ref=[[0], [1, 2], [3, 10], [4], [5], [6], [7], [8], [9], [11], [12], [13], [14], [15]]
+PASS 505/1000 steps=178 fid=1.000000000000001 max|dp|=1.11e-15 groups=coarse splits=24 split_err_sum=5.33e-15 custom=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 11, 13, 14, 15], [6], [10], [12]] ref=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 11, 13, 14], [6], [10], [12], [15]]
+PASS 506/1000 steps=45 fid=1.000000000000000 max|dp|=1.11e-16 groups=exact splits=15 split_err_sum=7.77e-16
+PASS 507/1000 steps=200 fid=1.000000000000001 max|dp|=1.22e-15 groups=coarse splits=22 split_err_sum=4.44e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 14, 15], [8], [13]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 10, 11, 12, 14, 15], [8], [9], [13]]
+PASS 508/1000 steps=187 fid=1.000000000000000 max|dp|=1.33e-15 groups=coarse splits=29 split_err_sum=3.66e-15 custom=[[0], [1, 2, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15], [3], [9]] ref=[[0], [1, 2, 4, 5, 7, 8, 10, 11, 12, 13, 14, 15], [3], [6], [9]]
+PASS 509/1000 steps=90 fid=1.000000000000000 max|dp|=8.88e-16 groups=exact splits=21 split_err_sum=2.22e-15
+PASS 510/1000 steps=139 fid=0.999999999999999 max|dp|=2.78e-16 groups=exact splits=23 split_err_sum=4.44e-16
+PASS 511/1000 steps=162 fid=1.000000000000000 max|dp|=2.22e-15 groups=coarse splits=24 split_err_sum=7.77e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 12, 13, 14, 15], [8], [11]]
+PASS 512/1000 steps=99 fid=1.000000000000000 max|dp|=1.44e-15 groups=coarse splits=25 split_err_sum=5.55e-16 custom=[[0, 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15], [2], [12], [14]] ref=[[0, 1, 3, 4, 6, 8, 9, 13, 15], [2], [5, 7, 10, 11], [12], [14]]
+PASS 513/1000 steps=128 fid=1.000000000000000 max|dp|=4.22e-15 groups=exact splits=22 split_err_sum=2.89e-14
+PASS 514/1000 steps=189 fid=1.000000000000000 max|dp|=3.89e-16 groups=exact splits=22 split_err_sum=2.22e-16
+PASS 515/1000 steps=16 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=8 split_err_sum=1.11e-16
+PASS 516/1000 steps=188 fid=1.000000000000004 max|dp|=9.33e-15 groups=exact splits=32 split_err_sum=1.89e-15
+PASS 517/1000 steps=167 fid=0.999999999999996 max|dp|=1.44e-15 groups=coarse splits=15 split_err_sum=1.22e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15], [7]] ref=[[0, 1, 2, 3, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15], [4], [7]]
+PASS 518/1000 steps=154 fid=1.000000000000000 max|dp|=2.22e-16 groups=exact splits=25 split_err_sum=4.44e-16
+PASS 519/1000 steps=134 fid=0.999999999999999 max|dp|=1.11e-16 groups=coarse splits=24 split_err_sum=4.44e-16 custom=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15], [3], [12]] ref=[[0, 1, 2, 4, 5, 6, 8, 9, 10, 11, 13, 14, 15], [3], [7], [12]]
+PASS 520/1000 steps=129 fid=0.999999999999999 max|dp|=3.89e-16 groups=coarse splits=30 split_err_sum=8.88e-16 custom=[[0], [1, 2, 3, 4, 5, 7, 8, 9, 11, 12, 13, 15], [6], [10], [14]] ref=[[0], [1, 2, 3, 5, 7, 8, 9, 12, 13, 15], [4], [6], [10], [11], [14]]
+PASS 521/1000 steps=105 fid=1.000000000000000 max|dp|=2.22e-16 groups=coarse splits=31 split_err_sum=1.11e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 14, 15], [8], [12], [13]] ref=[[0, 1, 2, 4, 6, 10, 15], [3], [5], [7], [8], [9], [11], [12], [13], [14]]
+PASS 522/1000 steps=176 fid=1.000000000000000 max|dp|=1.22e-15 groups=exact splits=28 split_err_sum=6.22e-15
+PASS 523/1000 steps=238 fid=1.000000000000000 max|dp|=1.11e-15 groups=coarse splits=49 split_err_sum=7.22e-15 custom=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 13, 14, 15], [6], [12]] ref=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 14, 15], [6], [11], [12], [13]]
+PASS 524/1000 steps=196 fid=1.000000000000001 max|dp|=6.66e-16 groups=exact splits=28 split_err_sum=2.11e-15
+PASS 525/1000 steps=110 fid=0.999999999999999 max|dp|=7.09e-14 groups=coarse splits=21 split_err_sum=8.77e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 12, 13, 14], [7], [11], [15]] ref=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 12, 13, 14], [7], [10], [11], [15]]
+PASS 526/1000 steps=206 fid=1.000000000000000 max|dp|=1.22e-15 groups=coarse splits=19 split_err_sum=5.22e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14], [7], [15]] ref=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 12, 13, 14], [7], [11], [15]]
+PASS 527/1000 steps=64 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=25 split_err_sum=2.22e-16 custom=[[0, 8], [1, 5, 10, 11], [2, 4, 14, 15], [3, 12], [6], [7], [9], [13]] ref=[[0, 8], [1, 11], [2, 4, 14, 15], [3, 12], [5], [6], [7], [9], [10], [13]]
+PASS 528/1000 steps=105 fid=1.000000000000000 max|dp|=8.33e-16 groups=exact splits=33 split_err_sum=1.89e-15
+PASS 529/1000 steps=27 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=9 split_err_sum=0.00e+00
+PASS 530/1000 steps=96 fid=1.000000000000000 max|dp|=9.99e-16 groups=coarse splits=23 split_err_sum=9.99e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 14, 15], [11], [12], [13]] ref=[[0, 1, 2, 3, 5, 6, 8, 9, 10, 14, 15], [4], [7], [11], [12], [13]]
+PASS 531/1000 steps=51 fid=1.000000000000000 max|dp|=2.78e-16 groups=exact splits=19 split_err_sum=0.00e+00
+PASS 532/1000 steps=122 fid=0.999999999999999 max|dp|=4.44e-16 groups=coarse splits=23 split_err_sum=2.22e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 12, 13, 14, 15], [8], [11]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 9, 12, 13, 14, 15], [8], [10], [11]]
+PASS 533/1000 steps=26 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=7 split_err_sum=0.00e+00
+PASS 534/1000 steps=203 fid=1.000000000000001 max|dp|=4.55e-15 groups=exact splits=19 split_err_sum=1.17e-14
+PASS 535/1000 steps=117 fid=1.000000000000000 max|dp|=6.66e-16 groups=exact splits=36 split_err_sum=1.44e-15
+PASS 536/1000 steps=100 fid=1.000000000000000 max|dp|=2.22e-16 groups=coarse splits=27 split_err_sum=5.55e-16 custom=[[0, 6, 9, 10, 13], [1], [2, 3, 4, 5, 7, 8, 12, 14], [11], [15]] ref=[[0, 13], [1], [2, 3, 5, 7, 12, 14], [4], [6], [8], [9, 10], [11], [15]]
+PASS 537/1000 steps=206 fid=0.999999999999998 max|dp|=8.88e-16 groups=exact splits=17 split_err_sum=2.11e-15
+PASS 538/1000 steps=227 fid=1.000000000000001 max|dp|=3.77e-15 groups=exact splits=15 split_err_sum=8.33e-15
+PASS 539/1000 steps=144 fid=1.000000000000000 max|dp|=3.33e-16 groups=exact splits=24 split_err_sum=4.44e-16
+PASS 540/1000 steps=108 fid=0.999999999999993 max|dp|=8.88e-16 groups=coarse splits=27 split_err_sum=2.89e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 14, 15], [7], [13]] ref=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 14, 15], [7], [10, 11], [12], [13]]
+PASS 541/1000 steps=97 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=19 split_err_sum=6.66e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [15]] ref=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14], [5], [15]]
+PASS 542/1000 steps=182 fid=1.000000000000001 max|dp|=1.33e-15 groups=coarse splits=36 split_err_sum=2.00e-15 custom=[[0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15], [4], [13]] ref=[[0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 14, 15], [4], [12], [13]]
+PASS 543/1000 steps=34 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=18 split_err_sum=2.22e-16 custom=[[0], [1], [2], [3], [4, 8, 11, 12], [5], [6], [7], [9], [10], [13], [14], [15]] ref=[[0], [1], [2], [3], [4, 8], [5], [6], [7], [9], [10], [11, 12], [13], [14], [15]]
+PASS 544/1000 steps=43 fid=0.999999999999999 max|dp|=0.00e+00 groups=exact splits=16 split_err_sum=4.44e-16
+PASS 545/1000 steps=33 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=7 split_err_sum=1.11e-16 custom=[[0], [1], [2, 9, 12, 13, 14], [3], [4], [5], [6], [7], [8], [10, 11], [15]] ref=[[0], [1], [2, 14], [3], [4], [5], [6], [7], [8], [9, 12, 13], [10, 11], [15]]
+PASS 546/1000 steps=230 fid=0.999999999999998 max|dp|=5.33e-15 groups=coarse splits=17 split_err_sum=1.55e-15 custom=[[0, 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [2]] ref=[[0, 1, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15], [2], [9]]
+PASS 547/1000 steps=94 fid=1.000000000000000 max|dp|=5.55e-16 groups=coarse splits=25 split_err_sum=1.67e-15 custom=[[0, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [1], [2], [4]] ref=[[0, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [1], [2], [3], [4], [5]]
+PASS 548/1000 steps=147 fid=1.000000000000000 max|dp|=7.44e-15 groups=coarse splits=22 split_err_sum=2.89e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15], [11], [13]] ref=[[0], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15], [11], [13]]
+PASS 549/1000 steps=86 fid=0.999999999999999 max|dp|=3.33e-16 groups=exact splits=21 split_err_sum=0.00e+00
+PASS 550/1000 steps=100 fid=0.999999999999998 max|dp|=1.44e-15 groups=coarse splits=10 split_err_sum=4.44e-16 custom=[[0], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [15]] ref=[[0], [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [3], [15]]
+PASS 551/1000 steps=44 fid=0.999999999999999 max|dp|=3.33e-16 groups=coarse splits=9 split_err_sum=5.55e-16 custom=[[0, 1, 2, 3, 4, 5, 8, 9, 10, 11, 12, 15], [6], [7], [13], [14]] ref=[[0, 1, 2, 3, 4, 5, 8, 9, 11, 12, 15], [6], [7], [10], [13], [14]]
+PASS 552/1000 steps=214 fid=1.000000000000000 max|dp|=1.78e-15 groups=exact splits=28 split_err_sum=1.22e-15
+PASS 553/1000 steps=190 fid=1.000000000000021 max|dp|=2.44e-15 groups=exact splits=22 split_err_sum=7.88e-15
+PASS 554/1000 steps=56 fid=0.999999999999999 max|dp|=1.11e-16 groups=coarse splits=14 split_err_sum=2.22e-16 custom=[[0], [1, 3, 4, 6, 7, 9, 11, 13, 14], [2], [5], [8], [10], [12, 15]] ref=[[0], [1, 3, 6, 7, 11, 13, 14], [2], [4, 9], [5], [8], [10], [12, 15]]
+PASS 555/1000 steps=109 fid=1.000000000000001 max|dp|=2.78e-17 groups=coarse splits=24 split_err_sum=2.33e-15 custom=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [3]] ref=[[0, 1, 4, 5, 6, 7, 8, 9, 11, 12, 14, 15], [2], [3], [10, 13]]
+PASS 556/1000 steps=226 fid=1.000000000000000 max|dp|=4.16e-16 groups=exact splits=25 split_err_sum=6.88e-15
+PASS 557/1000 steps=109 fid=1.000000000000001 max|dp|=9.99e-16 groups=coarse splits=27 split_err_sum=9.99e-16 custom=[[0, 1, 2, 3, 4, 6, 9, 10, 11, 12, 13, 14, 15], [5], [7], [8]] ref=[[0, 1, 2, 3, 4, 6, 9, 10, 12, 15], [5], [7], [8], [11], [13], [14]]
+PASS 558/1000 steps=74 fid=0.999999999999998 max|dp|=1.44e-15 groups=coarse splits=19 split_err_sum=4.44e-16 custom=[[0], [1], [2], [3], [4, 6, 7, 8, 9, 10, 12, 13], [5], [11], [14], [15]] ref=[[0], [1], [2], [3], [4, 8, 13], [5], [6, 7, 9, 12], [10], [11], [14], [15]]
+PASS 559/1000 steps=130 fid=1.000000000000001 max|dp|=7.77e-16 groups=coarse splits=26 split_err_sum=2.66e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15], [8]] ref=[[0, 1, 2, 3, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15], [4], [8]]
+PASS 560/1000 steps=18 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=5 split_err_sum=0.00e+00 custom=[[0], [1], [2], [3, 5, 7], [4, 14], [6], [8], [9], [10], [11], [12], [13], [15]] ref=[[0], [1], [2], [3, 5], [4, 14], [6], [7], [8], [9], [10], [11], [12], [13], [15]]
+PASS 561/1000 steps=60 fid=1.000000000000000 max|dp|=5.55e-17 groups=coarse splits=19 split_err_sum=4.44e-16 custom=[[0, 4, 8, 10, 12], [1, 5, 13], [2], [3], [6], [7], [9], [11], [14], [15]] ref=[[0, 8], [1, 5, 13], [2], [3], [4], [6], [7], [9], [10, 12], [11], [14], [15]]
+PASS 562/1000 steps=46 fid=1.000000000000000 max|dp|=7.77e-16 groups=exact splits=25 split_err_sum=4.44e-16
+PASS 563/1000 steps=232 fid=1.000000000000001 max|dp|=2.66e-15 groups=exact splits=33 split_err_sum=1.67e-15
+PASS 564/1000 steps=26 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=10 split_err_sum=0.00e+00
+PASS 565/1000 steps=169 fid=1.000000000000001 max|dp|=5.55e-16 groups=exact splits=41 split_err_sum=6.66e-16
+PASS 566/1000 steps=72 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=24 split_err_sum=1.11e-16 custom=[[0, 1, 2, 3, 6, 7, 8, 12, 13, 14, 15], [4], [5], [9], [10], [11]] ref=[[0, 1, 2, 3, 6, 7, 8, 12, 13, 15], [4], [5], [9], [10], [11], [14]]
+PASS 567/1000 steps=207 fid=1.000000000000000 max|dp|=2.50e-15 groups=exact splits=28 split_err_sum=6.88e-15
+PASS 568/1000 steps=38 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=7 split_err_sum=0.00e+00 custom=[[0], [1], [2], [3], [4], [5], [6, 7, 9], [8, 12, 13, 14], [10], [11], [15]] ref=[[0], [1], [2], [3], [4], [5], [6], [7, 9], [8, 12, 13, 14], [10], [11], [15]]
+PASS 569/1000 steps=160 fid=1.000000000000000 max|dp|=1.22e-15 groups=coarse splits=16 split_err_sum=8.88e-16 custom=[[0, 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15], [2], [13]] ref=[[0, 1, 3, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15], [2], [4], [13]]
+PASS 570/1000 steps=22 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=8 split_err_sum=0.00e+00
+PASS 571/1000 steps=47 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=23 split_err_sum=0.00e+00 custom=[[0, 1], [2], [3, 5, 12], [4], [6, 7, 11], [8], [9], [10], [13], [14], [15]] ref=[[0, 1], [2], [3, 5, 12], [4], [6], [7, 11], [8], [9], [10], [13], [14], [15]]
+PASS 572/1000 steps=178 fid=1.000000000000000 max|dp|=3.22e-15 groups=coarse splits=21 split_err_sum=2.22e-16 custom=[[0], [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [5]] ref=[[0], [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 15], [5], [14]]
+PASS 573/1000 steps=97 fid=0.999999999999996 max|dp|=3.89e-16 groups=coarse splits=26 split_err_sum=8.88e-16 custom=[[0], [1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15], [2], [13]] ref=[[0], [1, 7], [2], [3, 4, 5, 6, 8, 9, 10, 11, 12, 15], [13], [14]]
+PASS 574/1000 steps=197 fid=0.999999999999998 max|dp|=5.55e-16 groups=coarse splits=23 split_err_sum=5.66e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15], [14]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15], [12], [14]]
+PASS 575/1000 steps=146 fid=0.999999999999998 max|dp|=2.28e-15 groups=exact splits=19 split_err_sum=1.67e-15
+PASS 576/1000 steps=212 fid=1.000000000000000 max|dp|=1.55e-15 groups=exact splits=38 split_err_sum=1.55e-15
+PASS 577/1000 steps=115 fid=0.999999999999998 max|dp|=1.05e-15 groups=coarse splits=19 split_err_sum=4.44e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15], [10]]
+PASS 578/1000 steps=104 fid=0.999999999999998 max|dp|=7.77e-16 groups=coarse splits=29 split_err_sum=6.66e-16 custom=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [1]] ref=[[0, 2, 4, 5, 6, 7, 15], [1], [3], [8, 14], [9, 12, 13], [10], [11]]
+PASS 579/1000 steps=255 fid=1.000000000000000 max|dp|=2.12e-14 groups=coarse splits=24 split_err_sum=1.44e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15], [12]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 13, 14, 15], [8], [12]]
+PASS 580/1000 steps=111 fid=1.000000000000000 max|dp|=2.11e-15 groups=exact splits=21 split_err_sum=9.99e-16
+PASS 581/1000 steps=179 fid=1.000000000000000 max|dp|=1.11e-16 groups=coarse splits=8 split_err_sum=4.44e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15], [13]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 14, 15], [10], [13]]
+PASS 582/1000 steps=191 fid=1.000000000000002 max|dp|=1.78e-15 groups=exact splits=23 split_err_sum=2.33e-15
+PASS 583/1000 steps=193 fid=0.999999999999999 max|dp|=6.66e-16 groups=exact splits=22 split_err_sum=1.11e-15
+PASS 584/1000 steps=130 fid=0.999999999999997 max|dp|=1.89e-15 groups=coarse splits=21 split_err_sum=2.22e-16 custom=[[0, 1, 2, 3, 5, 6, 7, 9, 10, 12, 13, 14, 15], [4], [8], [11]] ref=[[0, 1, 2, 3, 5, 6, 7, 10, 12, 13, 14, 15], [4], [8], [9], [11]]
+PASS 585/1000 steps=241 fid=1.000000000000000 max|dp|=1.83e-15 groups=exact splits=19 split_err_sum=7.99e-15
+PASS 586/1000 steps=153 fid=0.999999999999989 max|dp|=5.11e-15 groups=exact splits=31 split_err_sum=4.22e-15
+PASS 587/1000 steps=110 fid=1.000000000000000 max|dp|=9.99e-16 groups=coarse splits=13 split_err_sum=3.33e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 13, 14, 15], [10], [12]]
+PASS 588/1000 steps=177 fid=0.999999999999998 max|dp|=4.11e-15 groups=coarse splits=24 split_err_sum=5.66e-15 custom=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 11, 13, 14, 15], [6], [10], [12]] ref=[[0, 1, 3, 4, 5, 7, 8, 9, 11, 13, 14, 15], [2], [6], [10], [12]]
+PASS 589/1000 steps=174 fid=1.000000000000000 max|dp|=3.11e-15 groups=coarse splits=35 split_err_sum=1.33e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15], [7]] ref=[[0, 1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 15], [6], [7], [8]]
+PASS 590/1000 steps=138 fid=0.999999999999997 max|dp|=6.11e-16 groups=exact splits=11 split_err_sum=2.33e-15
+PASS 591/1000 steps=256 fid=1.000000000000002 max|dp|=2.66e-15 groups=exact splits=31 split_err_sum=7.11e-15
+PASS 592/1000 steps=190 fid=1.000000000000001 max|dp|=3.11e-15 groups=exact splits=21 split_err_sum=5.11e-15
+PASS 593/1000 steps=90 fid=1.000000000000000 max|dp|=2.22e-16 groups=coarse splits=23 split_err_sum=1.44e-15 custom=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 12, 13, 15], [3], [11], [14]] ref=[[0, 1, 2, 4, 5, 6, 7, 9, 10, 12, 13, 15], [3], [8], [11], [14]]
+PASS 594/1000 steps=155 fid=1.000000000000000 max|dp|=3.11e-15 groups=exact splits=22 split_err_sum=2.33e-15
+PASS 595/1000 steps=210 fid=1.000000000000001 max|dp|=1.72e-15 groups=coarse splits=22 split_err_sum=1.55e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [4], [15]]
+PASS 596/1000 steps=71 fid=1.000000000000001 max|dp|=2.22e-16 groups=coarse splits=18 split_err_sum=6.66e-16 custom=[[0], [1, 3, 4, 5, 6, 7, 12, 13, 15], [2], [8, 9], [10], [11], [14]] ref=[[0], [1, 15], [2], [3, 4, 5, 6, 7, 12], [8, 9], [10], [11], [13], [14]]
+PASS 597/1000 steps=128 fid=1.000000000000001 max|dp|=8.88e-16 groups=coarse splits=22 split_err_sum=2.44e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 12, 13, 14, 15], [8], [11]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 12, 14, 15], [8], [11], [13]]
+PASS 598/1000 steps=222 fid=1.000000000000000 max|dp|=2.22e-15 groups=coarse splits=22 split_err_sum=3.89e-15 custom=[[0, 1, 2, 3, 4, 8, 9, 10, 11, 12, 13, 14, 15], [5], [6], [7]] ref=[[0, 1, 3, 4, 9, 10, 11, 12, 13, 14, 15], [2], [5], [6], [7], [8]]
+PASS 599/1000 steps=251 fid=1.000000000000000 max|dp|=1.45e-14 groups=exact splits=27 split_err_sum=3.22e-15
+PASS 600/1000 steps=219 fid=0.999999999999999 max|dp|=7.77e-15 groups=coarse splits=29 split_err_sum=1.37e-14 custom=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [5]] ref=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 14, 15], [5], [13]]
+PASS 601/1000 steps=141 fid=1.000000000000003 max|dp|=4.33e-15 groups=coarse splits=28 split_err_sum=1.55e-15 custom=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 12, 13, 14, 15], [6], [10], [11]] ref=[[0, 1, 3, 4, 5, 7, 8, 9, 12, 14, 15], [2], [6], [10], [11], [13]]
+PASS 602/1000 steps=101 fid=0.999999999999999 max|dp|=1.55e-15 groups=coarse splits=24 split_err_sum=1.33e-15 custom=[[0], [1], [2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 15], [9], [14]] ref=[[0], [1], [2, 4, 5, 6, 7, 8, 11, 12, 13], [3], [9], [10], [14], [15]]
+PASS 603/1000 steps=172 fid=0.999999999999999 max|dp|=4.55e-15 groups=coarse splits=31 split_err_sum=0.00e+00 custom=[[0, 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [2]] ref=[[0, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [1], [2]]
+PASS 604/1000 steps=193 fid=1.000000000000000 max|dp|=7.77e-16 groups=exact splits=28 split_err_sum=3.66e-15
+PASS 605/1000 steps=89 fid=1.000000000000000 max|dp|=3.89e-16 groups=coarse splits=23 split_err_sum=4.44e-16 custom=[[0, 1, 2, 3, 6, 7, 9, 10, 11, 12, 13, 15], [4], [5], [8], [14]] ref=[[0], [1, 2, 3, 6, 7, 9, 10, 12, 13, 15], [4], [5], [8], [11], [14]]
+PASS 606/1000 steps=203 fid=0.999999999999999 max|dp|=1.55e-15 groups=exact splits=21 split_err_sum=1.67e-15
+PASS 607/1000 steps=81 fid=0.999999999999999 max|dp|=7.77e-16 groups=coarse splits=32 split_err_sum=5.55e-16 custom=[[0], [1, 4, 5, 7, 8, 11, 13], [2], [3], [6], [9], [10], [12], [14], [15]] ref=[[0], [1, 4, 5, 7, 8], [2], [3], [6], [9], [10], [11], [12], [13], [14], [15]]
+PASS 608/1000 steps=123 fid=0.999999999999999 max|dp|=1.08e-15 groups=coarse splits=19 split_err_sum=1.33e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 8, 10, 11, 12, 13, 14, 15], [7], [9]] ref=[[0, 1, 2, 4, 5, 6, 8, 10, 11, 12, 13, 14, 15], [3], [7], [9]]
+PASS 609/1000 steps=69 fid=1.000000000000000 max|dp|=1.11e-16 groups=exact splits=27 split_err_sum=1.22e-15
+PASS 610/1000 steps=63 fid=1.000000000000000 max|dp|=6.66e-16 groups=exact splits=18 split_err_sum=2.22e-16
+PASS 611/1000 steps=79 fid=1.000000000000001 max|dp|=1.39e-16 groups=coarse splits=22 split_err_sum=4.44e-16 custom=[[0, 2, 4, 6, 7, 8, 9, 13, 15], [1], [3], [5], [10], [11], [12], [14]] ref=[[0, 2, 6, 7, 8, 9, 13, 15], [1], [3], [4], [5], [10], [11], [12], [14]]
+PASS 612/1000 steps=198 fid=1.000000000000000 max|dp|=6.22e-15 groups=exact splits=50 split_err_sum=8.88e-15
+PASS 613/1000 steps=129 fid=1.000000000000000 max|dp|=4.44e-16 groups=coarse splits=17 split_err_sum=4.44e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 13, 14, 15], [10], [11]]
+PASS 614/1000 steps=105 fid=1.000000000000000 max|dp|=4.44e-16 groups=exact splits=18 split_err_sum=1.78e-15
+PASS 615/1000 steps=93 fid=0.999999999999999 max|dp|=5.55e-16 groups=coarse splits=20 split_err_sum=4.44e-16 custom=[[0, 4, 5, 8, 11, 15], [1], [2], [3, 9, 14], [6], [7], [10], [12], [13]] ref=[[0, 4, 5, 11, 15], [1], [2], [3, 9], [6], [7], [8], [10], [12], [13], [14]]
+PASS 616/1000 steps=166 fid=1.000000000000001 max|dp|=3.00e-15 groups=coarse splits=28 split_err_sum=1.22e-15 custom=[[0], [1, 2, 4, 5, 7, 8, 10, 11, 14, 15], [3], [6], [9], [12], [13]] ref=[[0], [1, 2, 4, 5, 7, 8, 11, 14, 15], [3], [6], [9], [10], [12], [13]]
+PASS 617/1000 steps=46 fid=0.999999999999999 max|dp|=5.55e-16 groups=coarse splits=13 split_err_sum=2.22e-16 custom=[[0, 1, 2, 4, 8, 13, 14], [3], [5], [6], [7], [9], [10], [11], [12], [15]] ref=[[0, 2, 4], [1, 8, 13, 14], [3], [5], [6], [7], [9], [10], [11], [12], [15]]
+PASS 618/1000 steps=189 fid=1.000000000000000 max|dp|=7.77e-16 groups=coarse splits=21 split_err_sum=1.44e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15], [12]]
+PASS 619/1000 steps=71 fid=1.000000000000001 max|dp|=9.44e-16 groups=coarse splits=16 split_err_sum=3.33e-16 custom=[[0, 1, 3, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [2], [4], [5]] ref=[[0, 1, 3, 8, 9, 11, 12], [2], [4], [5], [6], [7, 13], [10, 14, 15]]
+PASS 620/1000 steps=216 fid=1.000000000000000 max|dp|=1.67e-15 groups=exact splits=42 split_err_sum=8.22e-15
+PASS 621/1000 steps=180 fid=1.000000000000001 max|dp|=9.99e-16 groups=exact splits=27 split_err_sum=3.77e-15
+PASS 622/1000 steps=197 fid=1.000000000000001 max|dp|=6.38e-16 groups=coarse splits=33 split_err_sum=2.24e-14 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14], [12, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 13, 14], [8], [12, 15]]
+PASS 623/1000 steps=156 fid=1.000000000000000 max|dp|=8.88e-16 groups=exact splits=22 split_err_sum=1.78e-15
+PASS 624/1000 steps=57 fid=1.000000000000000 max|dp|=5.55e-17 groups=coarse splits=22 split_err_sum=9.99e-16 custom=[[0, 12, 13], [1, 10, 14, 15], [2], [3], [4], [5], [6], [7], [8], [9], [11]] ref=[[0, 12], [1], [2], [3], [4], [5], [6], [7], [8], [9], [10, 14, 15], [11], [13]]
+PASS 625/1000 steps=109 fid=1.000000000000000 max|dp|=1.11e-15 groups=coarse splits=29 split_err_sum=3.33e-16 custom=[[0, 1, 2, 3, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15], [4], [8]] ref=[[0, 1, 2, 10, 13, 15], [3, 5, 6, 7, 9, 11, 12, 14], [4], [8]]
+PASS 626/1000 steps=133 fid=0.999999999999999 max|dp|=8.33e-16 groups=exact splits=23 split_err_sum=1.78e-15
+PASS 627/1000 steps=24 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=8 split_err_sum=0.00e+00
+PASS 628/1000 steps=37 fid=1.000000000000001 max|dp|=2.22e-16 groups=exact splits=12 split_err_sum=0.00e+00
+PASS 629/1000 steps=64 fid=1.000000000000000 max|dp|=4.44e-16 groups=coarse splits=21 split_err_sum=5.55e-16 custom=[[0, 1, 4, 5, 6, 7, 8, 9, 12, 13, 15], [2], [3], [10], [11], [14]] ref=[[0, 1, 4, 5, 6, 7, 9, 15], [2], [3], [8], [10], [11], [12], [13], [14]]
+PASS 630/1000 steps=63 fid=0.999999999999998 max|dp|=3.89e-16 groups=exact splits=25 split_err_sum=3.33e-16
+PASS 631/1000 steps=75 fid=0.999999999999999 max|dp|=2.10e-34 groups=coarse splits=18 split_err_sum=6.66e-16 custom=[[0, 1, 2, 4, 6, 8, 9, 10, 12, 13, 15], [3], [5], [7, 14], [11]] ref=[[0, 4, 6, 8, 9, 10, 12, 15], [1, 2], [3], [5], [7, 14], [11], [13]]
+PASS 632/1000 steps=34 fid=0.999999999999999 max|dp|=0.00e+00 groups=exact splits=16 split_err_sum=1.11e-16
+PASS 633/1000 steps=193 fid=1.000000000000000 max|dp|=1.55e-15 groups=coarse splits=37 split_err_sum=2.66e-15 custom=[[0, 1, 2, 3, 4, 5, 7, 9, 10, 11, 12, 13, 14], [6], [8], [15]] ref=[[0], [1, 2, 3, 4, 5, 7, 9, 10, 11, 12, 13, 14], [6], [8], [15]]
+PASS 634/1000 steps=199 fid=0.999999999999999 max|dp|=8.88e-16 groups=coarse splits=27 split_err_sum=2.55e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 12, 13, 14, 15], [7], [11]] ref=[[0, 1, 3, 4, 5, 6, 8, 9, 10, 12, 13, 14, 15], [2], [7], [11]]
+PASS 635/1000 steps=66 fid=1.000000000000000 max|dp|=2.22e-16 groups=coarse splits=23 split_err_sum=0.00e+00 custom=[[0, 8], [1], [2], [3], [4, 9, 14], [5], [6], [7], [10], [11], [12], [13], [15]] ref=[[0, 8], [1], [2], [3], [4, 14], [5], [6], [7], [9], [10], [11], [12], [13], [15]]
+PASS 636/1000 steps=236 fid=1.000000000000003 max|dp|=1.18e-14 groups=exact splits=39 split_err_sum=5.00e-15
+PASS 637/1000 steps=140 fid=1.000000000000000 max|dp|=2.11e-15 groups=coarse splits=25 split_err_sum=1.44e-15 custom=[[0, 1, 2, 3, 4, 5, 8, 9, 10, 11, 12, 15], [6], [7], [13], [14]] ref=[[0, 2, 3, 4, 5, 9, 10, 11, 12, 15], [1], [6], [7], [8], [13], [14]]
+PASS 638/1000 steps=62 fid=0.999999999999998 max|dp|=5.55e-16 groups=coarse splits=18 split_err_sum=1.11e-16 custom=[[0], [1, 3, 4, 6, 7, 12, 13, 14, 15], [2], [5, 10], [8], [9], [11]] ref=[[0], [1, 4, 6, 7, 12, 13, 14, 15], [2], [3], [5], [8], [9], [10], [11]]
+PASS 639/1000 steps=251 fid=1.000000000000000 max|dp|=8.88e-16 groups=exact splits=21 split_err_sum=3.11e-15
+PASS 640/1000 steps=232 fid=1.000000000000000 max|dp|=2.33e-15 groups=coarse splits=27 split_err_sum=7.66e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15], [13]] ref=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 15], [3], [13], [14]]
+PASS 641/1000 steps=84 fid=1.000000000000000 max|dp|=1.55e-15 groups=coarse splits=28 split_err_sum=4.44e-16 custom=[[0], [1], [2, 7], [3], [4, 5, 9, 10, 11, 12, 13, 14, 15], [6], [8]] ref=[[0], [1], [2, 7], [3], [4], [5, 9, 15], [6], [8], [10, 11, 14], [12], [13]]
+PASS 642/1000 steps=66 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=13 split_err_sum=0.00e+00 custom=[[0, 1, 4, 5, 6, 7, 8, 10, 11, 12, 14], [2], [3], [9], [13], [15]] ref=[[0, 4, 6, 10, 11, 12, 14], [1, 5, 7], [2], [3], [8], [9], [13], [15]]
+PASS 643/1000 steps=182 fid=1.000000000000000 max|dp|=2.44e-15 groups=coarse splits=25 split_err_sum=1.78e-15 custom=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 14, 15], [6], [13]] ref=[[0, 1, 2, 3, 4, 5, 7, 9, 10, 12, 14, 15], [6], [8], [11], [13]]
+PASS 644/1000 steps=235 fid=1.000000000000000 max|dp|=6.33e-15 groups=coarse splits=31 split_err_sum=5.66e-15 custom=[[0], [1, 2, 3, 4, 6, 8, 9, 10, 11, 12, 13, 14, 15], [5], [7]] ref=[[0], [1], [2, 3, 4, 6, 8, 9, 10, 11, 12, 13, 14, 15], [5], [7]]
+PASS 645/1000 steps=187 fid=1.000000000000000 max|dp|=1.67e-15 groups=exact splits=8 split_err_sum=6.88e-15
+PASS 646/1000 steps=50 fid=1.000000000000000 max|dp|=8.33e-17 groups=exact splits=17 split_err_sum=0.00e+00
+PASS 647/1000 steps=111 fid=1.000000000000000 max|dp|=1.67e-16 groups=coarse splits=16 split_err_sum=0.00e+00 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 13, 14, 15], [9], [11]] ref=[[0, 1, 3, 5, 6, 7, 8, 10, 12, 13, 15], [2], [4], [9], [11], [14]]
+PASS 648/1000 steps=30 fid=1.000000000000000 max|dp|=2.22e-16 groups=exact splits=15 split_err_sum=0.00e+00
+PASS 649/1000 steps=149 fid=1.000000000000000 max|dp|=2.33e-15 groups=coarse splits=22 split_err_sum=7.55e-15 custom=[[0], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15], [14]] ref=[[0], [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 15], [5], [14]]
+PASS 650/1000 steps=131 fid=1.000000000000000 max|dp|=5.55e-16 groups=exact splits=16 split_err_sum=1.67e-15
+PASS 651/1000 steps=204 fid=1.000000000000001 max|dp|=2.66e-15 groups=coarse splits=41 split_err_sum=3.11e-15 custom=[[0, 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [2]] ref=[[0], [1], [2], [3, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15], [4], [6]]
+PASS 652/1000 steps=238 fid=0.999999999999999 max|dp|=1.50e-15 groups=exact splits=25 split_err_sum=6.55e-15
+PASS 653/1000 steps=235 fid=0.999999999999996 max|dp|=5.00e-16 groups=exact splits=30 split_err_sum=1.33e-15
+PASS 654/1000 steps=163 fid=1.000000000000000 max|dp|=2.78e-15 groups=exact splits=28 split_err_sum=1.11e-14
+PASS 655/1000 steps=85 fid=0.999999999999999 max|dp|=2.22e-16 groups=coarse splits=17 split_err_sum=7.77e-16 custom=[[0, 3, 4, 5, 9, 10, 11, 12, 14, 15], [1], [2], [6], [7], [8], [13]] ref=[[0, 4, 5, 9, 10, 11, 15], [1], [2], [3], [6], [7], [8], [12], [13], [14]]
+PASS 656/1000 steps=184 fid=0.999999999999994 max|dp|=1.04e-14 groups=coarse splits=33 split_err_sum=2.66e-15 custom=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 13, 14, 15], [6], [11], [12]] ref=[[0, 1, 2, 4, 5, 7, 8, 9, 10, 13, 14, 15], [3], [6], [11], [12]]
+PASS 657/1000 steps=56 fid=0.999999999999999 max|dp|=0.00e+00 groups=coarse splits=17 split_err_sum=4.44e-16 custom=[[0], [1], [2, 4, 6, 7, 8, 9, 10, 11, 12, 13, 15], [3], [5], [14]] ref=[[0], [1], [2, 4, 6, 7, 10, 11, 12, 15], [3], [5], [8], [9], [13], [14]]
+PASS 658/1000 steps=195 fid=0.999999999999998 max|dp|=1.44e-15 groups=coarse splits=18 split_err_sum=5.55e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 11, 12, 13, 14, 15], [7], [10]] ref=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 11, 13, 14, 15], [7], [10], [12]]
+PASS 659/1000 steps=17 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=8 split_err_sum=0.00e+00
+PASS 660/1000 steps=96 fid=1.000000000000000 max|dp|=2.22e-16 groups=coarse splits=15 split_err_sum=3.33e-16 custom=[[0, 1, 2, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15], [3], [4], [14]] ref=[[0, 1, 2, 5, 6, 7, 8, 9, 10, 11, 12, 15], [3], [4], [13], [14]]
+PASS 661/1000 steps=179 fid=1.000000000000001 max|dp|=6.00e-15 groups=exact splits=15 split_err_sum=2.89e-15
+PASS 662/1000 steps=103 fid=1.000000000000000 max|dp|=1.78e-15 groups=coarse splits=25 split_err_sum=8.88e-16 custom=[[0], [1, 2, 4, 5, 7, 8, 9, 10, 11, 12, 14], [3], [6], [13], [15]] ref=[[0], [1, 2, 4, 5, 7, 8, 9, 11, 12, 14], [3], [6], [10], [13], [15]]
+PASS 663/1000 steps=214 fid=0.999999999999998 max|dp|=2.89e-15 groups=exact splits=36 split_err_sum=2.11e-15
+PASS 664/1000 steps=238 fid=0.999999999999998 max|dp|=7.77e-16 groups=exact splits=12 split_err_sum=1.55e-15
+PASS 665/1000 steps=125 fid=1.000000000000000 max|dp|=6.66e-16 groups=coarse splits=39 split_err_sum=1.33e-15 custom=[[0, 1, 2, 3, 4, 5, 7, 9, 10, 11, 12, 13, 14, 15], [6], [8]] ref=[[0, 2, 3, 5, 9, 10, 12, 13, 14, 15], [1, 11], [4], [6], [7], [8]]
+PASS 666/1000 steps=244 fid=1.000000000000000 max|dp|=3.00e-15 groups=coarse splits=30 split_err_sum=7.55e-15 custom=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [5]] ref=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14], [5], [15]]
+PASS 667/1000 steps=163 fid=0.999999999999999 max|dp|=1.33e-15 groups=exact splits=15 split_err_sum=3.33e-16
+PASS 668/1000 steps=147 fid=1.000000000000001 max|dp|=1.32e-14 groups=coarse splits=22 split_err_sum=4.44e-16 custom=[[0], [1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15], [9]] ref=[[0], [1], [2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15], [9]]
+PASS 669/1000 steps=181 fid=1.000000000000000 max|dp|=1.05e-15 groups=exact splits=18 split_err_sum=1.11e-15
+PASS 670/1000 steps=134 fid=0.999999999999999 max|dp|=9.99e-16 groups=coarse splits=23 split_err_sum=5.55e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15], [7]] ref=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 13, 14, 15], [7], [12]]
+PASS 671/1000 steps=253 fid=1.000000000000000 max|dp|=3.00e-15 groups=exact splits=24 split_err_sum=4.22e-15
+PASS 672/1000 steps=91 fid=1.000000000000000 max|dp|=1.07e-14 groups=exact splits=9 split_err_sum=6.66e-16
+PASS 673/1000 steps=66 fid=1.000000000000001 max|dp|=1.55e-15 groups=coarse splits=18 split_err_sum=1.11e-15 custom=[[0], [1, 2, 3, 4, 6, 8, 9, 10, 11, 12, 13, 14, 15], [5], [7]] ref=[[0], [1], [2], [3, 4, 6, 9, 10, 11, 12, 13, 14, 15], [5], [7], [8]]
+PASS 674/1000 steps=231 fid=0.999999999999998 max|dp|=5.27e-15 groups=coarse splits=28 split_err_sum=3.22e-15 custom=[[0, 1, 2, 4, 5, 7, 8, 9, 10, 11, 13, 14, 15], [3], [6], [12]] ref=[[0, 1, 2, 4, 5, 7, 8, 10, 11, 13, 15], [3], [6], [9], [12], [14]]
+PASS 675/1000 steps=252 fid=1.000000000000000 max|dp|=4.33e-15 groups=exact splits=26 split_err_sum=1.04e-14
+PASS 676/1000 steps=226 fid=1.000000000000000 max|dp|=8.04e-14 groups=exact splits=24 split_err_sum=4.95e-14
+PASS 677/1000 steps=69 fid=0.999999999999999 max|dp|=0.00e+00 groups=coarse splits=25 split_err_sum=2.22e-16 custom=[[0, 1, 2, 3, 6, 8, 10, 13, 15], [4, 7], [5], [9], [11], [12], [14]] ref=[[0, 1, 2, 6, 10, 13], [3], [4, 7], [5], [8], [9], [11], [12], [14], [15]]
+PASS 678/1000 steps=252 fid=0.999999999999999 max|dp|=5.55e-16 groups=exact splits=15 split_err_sum=9.99e-16
+PASS 679/1000 steps=84 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=17 split_err_sum=4.44e-16 custom=[[0, 1, 4, 5, 6, 7, 8, 9, 10, 12, 15], [2], [3], [11], [13], [14]] ref=[[0], [1, 4, 5, 6, 7, 9, 10, 12, 15], [2], [3], [8], [11], [13], [14]]
+PASS 680/1000 steps=158 fid=1.000000000000000 max|dp|=2.28e-15 groups=exact splits=27 split_err_sum=1.33e-15
+PASS 681/1000 steps=128 fid=0.999999999999998 max|dp|=5.00e-16 groups=exact splits=22 split_err_sum=3.00e-15
+PASS 682/1000 steps=90 fid=1.000000000000000 max|dp|=1.11e-16 groups=coarse splits=26 split_err_sum=4.44e-16 custom=[[0, 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [2]] ref=[[0, 1, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [2], [4]]
+PASS 683/1000 steps=132 fid=1.000000000000000 max|dp|=7.99e-15 groups=exact splits=21 split_err_sum=6.66e-15
+PASS 684/1000 steps=187 fid=1.000000000000000 max|dp|=1.61e-15 groups=coarse splits=28 split_err_sum=2.66e-15 custom=[[0, 2, 4, 5, 6, 7, 9, 10, 12, 13, 14, 15], [1], [3], [8], [11]] ref=[[0, 2, 4, 5, 6, 7, 9, 10, 12, 14, 15], [1], [3], [8], [11], [13]]
+PASS 685/1000 steps=52 fid=0.999999999999997 max|dp|=1.11e-16 groups=exact splits=16 split_err_sum=0.00e+00
+PASS 686/1000 steps=158 fid=1.000000000000000 max|dp|=5.55e-16 groups=coarse splits=20 split_err_sum=5.77e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15], [14]] ref=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15], [3], [14]]
+PASS 687/1000 steps=247 fid=0.999999999999998 max|dp|=2.66e-15 groups=exact splits=33 split_err_sum=1.08e-14
+PASS 688/1000 steps=230 fid=0.999999999999994 max|dp|=1.67e-15 groups=exact splits=27 split_err_sum=6.44e-15
+PASS 689/1000 steps=155 fid=1.000000000000000 max|dp|=4.44e-16 groups=coarse splits=23 split_err_sum=5.55e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [5]]
+PASS 690/1000 steps=178 fid=1.000000000000000 max|dp|=4.44e-16 groups=coarse splits=31 split_err_sum=3.44e-15 custom=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 12, 15], [6], [11], [13], [14]] ref=[[0, 2, 3, 4, 5, 7, 8, 9, 10, 12, 15], [1], [6], [11], [13], [14]]
+PASS 691/1000 steps=68 fid=0.999999999999999 max|dp|=0.00e+00 groups=coarse splits=16 split_err_sum=1.33e-15 custom=[[0, 1, 3, 4, 5, 7, 8, 9, 10, 12, 14, 15], [2], [6, 13], [11]] ref=[[0, 5, 9, 10, 12, 14, 15], [1, 4], [2], [3], [6, 13], [7, 8], [11]]
+PASS 692/1000 steps=90 fid=1.000000000000000 max|dp|=1.67e-16 groups=coarse splits=21 split_err_sum=1.78e-15 custom=[[0, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 14], [1], [4], [13], [15]] ref=[[0, 2, 3, 5, 6, 7, 8, 10, 11, 12, 14], [1], [4], [9], [13], [15]]
+PASS 693/1000 steps=241 fid=0.999999999999999 max|dp|=6.44e-15 groups=exact splits=29 split_err_sum=9.10e-15
+PASS 694/1000 steps=208 fid=1.000000000000000 max|dp|=2.89e-15 groups=coarse splits=40 split_err_sum=2.22e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15], [9]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 13, 14, 15], [9], [11]]
+PASS 695/1000 steps=178 fid=1.000000000000000 max|dp|=9.44e-16 groups=coarse splits=26 split_err_sum=4.22e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 11, 12, 13, 14, 15], [9], [10]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 12, 14, 15], [9], [10], [11], [13]]
+PASS 696/1000 steps=226 fid=1.000000000000000 max|dp|=3.00e-15 groups=coarse splits=25 split_err_sum=6.77e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15], [10]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 13, 14, 15], [10], [11]]
+PASS 697/1000 steps=185 fid=1.000000000000001 max|dp|=2.00e-15 groups=coarse splits=17 split_err_sum=2.11e-15 custom=[[0, 1, 4, 5, 8, 9, 10, 11, 12, 13, 14, 15], [2], [3], [6], [7]] ref=[[0], [1, 4, 5, 8, 9, 10, 11, 12, 13, 14, 15], [2], [3], [6], [7]]
+PASS 698/1000 steps=149 fid=1.000000000000002 max|dp|=2.00e-15 groups=exact splits=23 split_err_sum=2.00e-15
+PASS 699/1000 steps=132 fid=0.999999999999999 max|dp|=1.67e-16 groups=exact splits=23 split_err_sum=5.00e-15
+PASS 700/1000 steps=86 fid=0.999999999999999 max|dp|=5.00e-16 groups=exact splits=27 split_err_sum=1.33e-15
+PASS 701/1000 steps=80 fid=0.999999999999999 max|dp|=0.00e+00 groups=coarse splits=14 split_err_sum=0.00e+00 custom=[[0, 1, 2, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15], [3], [8]] ref=[[0, 1, 2, 4, 5, 6, 7, 9, 10, 11, 13, 14, 15], [3], [8], [12]]
+PASS 702/1000 steps=251 fid=1.000000000000000 max|dp|=2.37e-13 groups=coarse splits=28 split_err_sum=1.74e-14 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13], [8], [14], [15]] ref=[[0, 1, 2, 3, 5, 6, 7, 9, 10, 11, 12, 13], [4], [8], [14], [15]]
+PASS 703/1000 steps=17 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=3 split_err_sum=0.00e+00 custom=[[0], [1], [2], [3], [4, 9, 10, 13], [5], [6], [7], [8], [11], [12], [14], [15]] ref=[[0], [1], [2], [3], [4, 9, 13], [5], [6], [7], [8], [10], [11], [12], [14], [15]]
+PASS 704/1000 steps=60 fid=0.999999999999999 max|dp|=0.00e+00 groups=coarse splits=15 split_err_sum=5.55e-16 custom=[[0, 2, 5, 7, 8, 9], [1], [3, 6, 10, 11, 12, 13, 14], [4], [15]] ref=[[0, 2, 5, 7, 8, 9], [1], [3, 6, 10, 12, 14], [4], [11], [13], [15]]
+PASS 705/1000 steps=203 fid=1.000000000000000 max|dp|=1.03e-14 groups=exact splits=24 split_err_sum=6.33e-15
+PASS 706/1000 steps=93 fid=1.000000000000000 max|dp|=1.11e-16 groups=coarse splits=18 split_err_sum=1.11e-15 custom=[[0], [1], [2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 14, 15], [9], [13]] ref=[[0], [1], [2], [3, 4, 5, 6, 7, 10, 11, 12, 14, 15], [8], [9], [13]]
+PASS 707/1000 steps=90 fid=1.000000000000000 max|dp|=6.66e-16 groups=coarse splits=16 split_err_sum=2.22e-16 custom=[[0, 2, 3, 6, 7, 8, 9, 10, 11, 12, 13, 15], [1], [4], [5], [14]] ref=[[0, 2, 6, 7, 8, 9, 12, 13, 15], [1], [3], [4], [5], [10], [11], [14]]
+PASS 708/1000 steps=180 fid=1.000000000000000 max|dp|=8.88e-15 groups=exact splits=11 split_err_sum=6.77e-15
+PASS 709/1000 steps=160 fid=1.000000000000000 max|dp|=2.00e-15 groups=exact splits=23 split_err_sum=2.22e-15
+PASS 710/1000 steps=251 fid=1.000000000000001 max|dp|=4.77e-15 groups=coarse splits=31 split_err_sum=2.02e-14 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [15]] ref=[[0, 1, 2, 4, 5, 7, 8, 10, 11, 12, 14], [3], [6], [9], [13], [15]]
+PASS 711/1000 steps=184 fid=1.000000000000000 max|dp|=8.10e-15 groups=coarse splits=30 split_err_sum=1.11e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [15]]
+PASS 712/1000 steps=36 fid=1.000000000000000 max|dp|=1.11e-16 groups=coarse splits=16 split_err_sum=0.00e+00 custom=[[0], [1], [2], [3], [4], [5], [6, 8, 12], [7], [9], [10], [11], [13], [14], [15]] ref=[[0], [1], [2], [3], [4], [5], [6], [7], [8, 12], [9], [10], [11], [13], [14], [15]]
+PASS 713/1000 steps=155 fid=1.000000000000000 max|dp|=5.55e-16 groups=exact splits=22 split_err_sum=6.66e-16
+PASS 714/1000 steps=152 fid=1.000000000000001 max|dp|=1.95e-14 groups=coarse splits=15 split_err_sum=3.22e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15], [1], [12]]
+PASS 715/1000 steps=128 fid=0.999999999999998 max|dp|=1.11e-16 groups=coarse splits=25 split_err_sum=2.00e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15], [14]]
+PASS 716/1000 steps=56 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=14 split_err_sum=4.44e-16 custom=[[0, 1, 2, 5, 6, 7, 8, 10, 11, 13, 14, 15], [3], [4], [9], [12]] ref=[[0, 2, 5, 6, 7, 8, 10, 11, 13, 14, 15], [1], [3], [4], [9], [12]]
+PASS 717/1000 steps=167 fid=1.000000000000000 max|dp|=2.00e-15 groups=coarse splits=16 split_err_sum=7.44e-15 custom=[[0, 1, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 15], [2], [9], [14]] ref=[[0, 1, 3, 4, 5, 7, 8, 10, 11, 12, 13, 15], [2], [6], [9], [14]]
+PASS 718/1000 steps=43 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=17 split_err_sum=1.11e-16 custom=[[0, 3], [1], [2, 11], [4, 5, 14], [6], [7], [8, 13, 15], [9], [10], [12]] ref=[[0, 3], [1], [2, 11], [4], [5, 14], [6], [7], [8, 13], [9], [10], [12], [15]]
+PASS 719/1000 steps=145 fid=1.000000000000003 max|dp|=5.00e-16 groups=coarse splits=15 split_err_sum=2.22e-16 custom=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [5]] ref=[[0, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [1], [5]]
+PASS 720/1000 steps=256 fid=1.000000000000002 max|dp|=2.00e-15 groups=coarse splits=32 split_err_sum=3.33e-15 custom=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15], [6]] ref=[[0, 1, 2, 3, 4, 5, 7, 9, 10, 11, 12, 13, 14, 15], [6], [8]]
+PASS 721/1000 steps=225 fid=1.000000000000001 max|dp|=3.00e-15 groups=exact splits=43 split_err_sum=6.55e-15
+PASS 722/1000 steps=246 fid=1.000000000000000 max|dp|=2.89e-15 groups=coarse splits=32 split_err_sum=1.23e-14 custom=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 15], [5], [14]] ref=[[0, 1, 2, 6, 7, 8, 9, 10, 11, 13, 15], [3], [4], [5], [12], [14]]
+PASS 723/1000 steps=224 fid=0.999999999999999 max|dp|=5.44e-15 groups=exact splits=12 split_err_sum=1.11e-16
+PASS 724/1000 steps=87 fid=0.999999999999999 max|dp|=5.55e-17 groups=coarse splits=23 split_err_sum=4.44e-16 custom=[[0, 1, 2, 3, 5, 6, 7, 8, 9, 12, 13, 14, 15], [4], [10], [11]] ref=[[0, 1, 2, 3, 6, 8, 9, 12, 14, 15], [4], [5], [7], [10], [11], [13]]
+PASS 725/1000 steps=165 fid=1.000000000000002 max|dp|=2.44e-15 groups=coarse splits=28 split_err_sum=8.55e-15 custom=[[0, 1, 2, 4, 5, 6, 7, 9, 10, 11, 13, 14, 15], [3], [8], [12]] ref=[[0, 1, 2, 4, 5, 7, 9, 10, 11, 14, 15], [3], [6], [8], [12], [13]]
+PASS 726/1000 steps=146 fid=1.000000000000000 max|dp|=5.66e-15 groups=coarse splits=20 split_err_sum=2.78e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 13, 14, 15], [10], [12]] ref=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 11, 13, 14, 15], [3], [10], [12]]
+PASS 727/1000 steps=184 fid=1.000000000000001 max|dp|=6.22e-15 groups=coarse splits=30 split_err_sum=7.88e-15 custom=[[0, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [1], [2]] ref=[[0], [1], [2], [3, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15], [4], [12]]
+PASS 728/1000 steps=107 fid=0.999999999999999 max|dp|=1.22e-15 groups=exact splits=17 split_err_sum=7.22e-15
+PASS 729/1000 steps=47 fid=1.000000000000000 max|dp|=2.22e-16 groups=exact splits=12 split_err_sum=3.33e-16
+PASS 730/1000 steps=129 fid=1.000000000000000 max|dp|=2.16e-15 groups=coarse splits=27 split_err_sum=5.55e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 14], [10, 12], [13], [15]] ref=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 11, 14], [3], [10, 12], [13], [15]]
+PASS 731/1000 steps=30 fid=1.000000000000000 max|dp|=3.33e-16 groups=coarse splits=8 split_err_sum=8.88e-16 custom=[[0], [1, 6, 9, 10, 12], [2], [3], [4], [5], [7], [8], [11], [13], [14], [15]] ref=[[0], [1], [2], [3], [4], [5], [6, 9, 10, 12], [7], [8], [11], [13], [14], [15]]
+PASS 732/1000 steps=89 fid=1.000000000000000 max|dp|=6.11e-16 groups=coarse splits=20 split_err_sum=1.55e-15 custom=[[0, 15], [1, 2, 4, 7, 8, 11, 13], [3], [5], [6], [9], [10], [12], [14]] ref=[[0, 15], [1, 2, 4, 7, 8, 13], [3], [5], [6], [9], [10], [11], [12], [14]]
+PASS 733/1000 steps=208 fid=1.000000000000001 max|dp|=7.77e-16 groups=exact splits=23 split_err_sum=9.66e-15
+PASS 734/1000 steps=201 fid=0.999999999999999 max|dp|=1.55e-15 groups=coarse splits=31 split_err_sum=1.78e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15], [12]]
+PASS 735/1000 steps=84 fid=1.000000000000000 max|dp|=1.11e-16 groups=coarse splits=17 split_err_sum=1.55e-15 custom=[[0], [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15], [7]] ref=[[0], [1, 2, 3, 4, 6, 8, 9, 10, 11, 12, 13, 14, 15], [5], [7]]
+PASS 736/1000 steps=18 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=6 split_err_sum=0.00e+00
+PASS 737/1000 steps=37 fid=1.000000000000000 max|dp|=1.11e-15 groups=coarse splits=14 split_err_sum=0.00e+00 custom=[[0, 9, 15], [1], [2], [3, 10, 13], [4], [5], [6], [7], [8], [11], [12], [14]] ref=[[0, 9], [1], [2], [3, 13], [4], [5], [6], [7], [8], [10], [11], [12], [14], [15]]
+PASS 738/1000 steps=136 fid=0.999999999999999 max|dp|=3.00e-15 groups=coarse splits=18 split_err_sum=1.89e-15 custom=[[0, 1, 3, 5, 7, 8, 9, 10, 11, 12, 13, 14], [2], [4], [6], [15]] ref=[[0, 3, 7, 8, 9, 10, 11, 12, 13, 14], [1], [2], [4], [5], [6], [15]]
+PASS 739/1000 steps=107 fid=1.000000000000000 max|dp|=1.22e-15 groups=coarse splits=27 split_err_sum=1.55e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 8, 10, 11, 13, 14], [7], [9], [12], [15]] ref=[[0, 1, 2, 3, 4, 6, 8, 14], [5, 13], [7], [9], [10], [11], [12], [15]]
+PASS 740/1000 steps=42 fid=0.999999999999999 max|dp|=8.33e-16 groups=coarse splits=14 split_err_sum=0.00e+00 custom=[[0], [1, 3, 9], [2], [4], [5], [6], [7], [8], [10], [11], [12, 13], [14], [15]] ref=[[0], [1], [2], [3], [4], [5], [6], [7], [8], [9], [10], [11], [12, 13], [14], [15]]
+PASS 741/1000 steps=164 fid=0.999999999999999 max|dp|=5.00e-16 groups=exact splits=21 split_err_sum=3.33e-16
+PASS 742/1000 steps=56 fid=1.000000000000000 max|dp|=5.55e-17 groups=coarse splits=11 split_err_sum=5.55e-16 custom=[[0, 1, 3, 4, 8, 9, 10, 11, 12, 14, 15], [2], [5], [6], [7], [13]] ref=[[0, 1, 4, 8, 9, 10, 11, 12, 14, 15], [2], [3], [5], [6], [7], [13]]
+PASS 743/1000 steps=184 fid=1.000000000000000 max|dp|=1.39e-14 groups=exact splits=25 split_err_sum=6.00e-15
+PASS 744/1000 steps=176 fid=1.000000000000000 max|dp|=1.44e-15 groups=coarse splits=40 split_err_sum=8.88e-16 custom=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [1]] ref=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15], [1], [13]]
+PASS 745/1000 steps=190 fid=0.999999999999999 max|dp|=3.44e-15 groups=coarse splits=26 split_err_sum=6.44e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15], [9]] ref=[[0, 1, 2, 3, 4, 5, 6, 8, 10, 11, 12, 13, 14, 15], [7], [9]]
+PASS 746/1000 steps=122 fid=1.000000000000001 max|dp|=2.66e-15 groups=coarse splits=22 split_err_sum=4.55e-15 custom=[[0, 1, 3, 4, 6, 7, 9, 10, 11, 12, 13, 15], [2], [5], [8], [14]] ref=[[0, 1, 3, 4, 6, 9, 10, 11, 12, 13, 15], [2], [5], [7], [8], [14]]
+PASS 747/1000 steps=179 fid=1.000000000000001 max|dp|=1.50e-15 groups=coarse splits=23 split_err_sum=1.33e-15 custom=[[0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [4]] ref=[[0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [4], [15]]
+PASS 748/1000 steps=152 fid=0.999999999999999 max|dp|=6.66e-16 groups=coarse splits=35 split_err_sum=2.78e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 12, 13, 14, 15], [7], [11]] ref=[[0, 1, 3, 4, 5, 6, 8, 9, 10, 12, 13, 14, 15], [2], [7], [11]]
+PASS 749/1000 steps=244 fid=1.000000000000005 max|dp|=5.55e-15 groups=exact splits=42 split_err_sum=5.44e-15
+PASS 750/1000 steps=109 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=26 split_err_sum=2.22e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 15], [9, 13], [14]] ref=[[0, 1, 2, 3, 4, 7, 8, 11, 12], [5], [6], [9, 13], [10], [14], [15]]
+PASS 751/1000 steps=227 fid=1.000000000000000 max|dp|=5.33e-15 groups=coarse splits=27 split_err_sum=5.55e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 6, 7, 8, 10, 11, 12, 13, 14, 15], [5], [9]]
+PASS 752/1000 steps=249 fid=1.000000000000000 max|dp|=2.89e-15 groups=exact splits=16 split_err_sum=1.89e-15
+PASS 753/1000 steps=28 fid=1.000000000000000 max|dp|=4.44e-16 groups=exact splits=12 split_err_sum=0.00e+00
+PASS 754/1000 steps=226 fid=0.999999999999996 max|dp|=1.67e-15 groups=exact splits=30 split_err_sum=4.77e-15
+PASS 755/1000 steps=126 fid=1.000000000000000 max|dp|=2.11e-15 groups=coarse splits=25 split_err_sum=3.33e-15 custom=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14], [1], [10], [15]] ref=[[0], [1], [2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13], [10], [14], [15]]
+PASS 756/1000 steps=78 fid=0.999999999999999 max|dp|=1.04e-17 groups=coarse splits=21 split_err_sum=0.00e+00 custom=[[0, 1, 2, 5, 6, 7, 9, 11, 12, 13, 14, 15], [3], [4], [8], [10]] ref=[[0, 1, 2, 5, 7, 9, 11, 12, 13, 14, 15], [3], [4], [6], [8], [10]]
+PASS 757/1000 steps=33 fid=0.999999999999999 max|dp|=0.00e+00 groups=exact splits=8 split_err_sum=0.00e+00
+PASS 758/1000 steps=147 fid=0.999999999999996 max|dp|=2.11e-15 groups=coarse splits=32 split_err_sum=9.99e-16 custom=[[0, 1, 2, 4, 7, 9, 10, 11, 13, 14, 15], [3], [5], [6], [8], [12]] ref=[[0, 4, 7, 13, 15], [1, 2, 10, 11, 14], [3], [5], [6], [8], [9], [12]]
+PASS 759/1000 steps=165 fid=0.999999999999999 max|dp|=3.33e-15 groups=coarse splits=26 split_err_sum=6.77e-15 custom=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 13, 14, 15], [5], [12]] ref=[[0, 2, 3, 4, 6, 7, 8, 9, 11, 13, 14, 15], [1], [5], [10], [12]]
+PASS 760/1000 steps=61 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=19 split_err_sum=2.22e-16 custom=[[0, 1, 2, 3, 5, 6, 9, 10, 11, 12], [4], [7], [8], [13, 15], [14]] ref=[[0, 2, 3, 5, 6, 9, 10, 11], [1], [4], [7], [8], [12], [13, 15], [14]]
+PASS 761/1000 steps=254 fid=1.000000000000000 max|dp|=1.28e-15 groups=exact splits=27 split_err_sum=2.22e-15
+PASS 762/1000 steps=210 fid=1.000000000000000 max|dp|=3.44e-15 groups=coarse splits=30 split_err_sum=8.77e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15], [13]] ref=[[0], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15], [13]]
+PASS 763/1000 steps=80 fid=1.000000000000000 max|dp|=8.88e-16 groups=exact splits=11 split_err_sum=6.66e-16
+PASS 764/1000 steps=231 fid=0.999999999999999 max|dp|=1.33e-15 groups=exact splits=24 split_err_sum=1.17e-14
+PASS 765/1000 steps=223 fid=1.000000000000000 max|dp|=1.67e-15 groups=coarse splits=31 split_err_sum=1.49e-14 custom=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [3]] ref=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15], [3], [11], [13]]
+PASS 766/1000 steps=153 fid=1.000000000000000 max|dp|=1.33e-15 groups=coarse splits=19 split_err_sum=3.11e-15 custom=[[0], [1, 2, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15], [3], [10]] ref=[[0], [1, 2, 4, 5, 6, 7, 8, 9, 11, 12, 13, 15], [3], [10], [14]]
+PASS 767/1000 steps=187 fid=1.000000000000000 max|dp|=5.55e-16 groups=exact splits=31 split_err_sum=4.11e-15
+PASS 768/1000 steps=178 fid=0.999999999999999 max|dp|=4.44e-16 groups=coarse splits=24 split_err_sum=9.99e-16 custom=[[0, 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [2]] ref=[[0, 1, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [2], [4]]
+PASS 769/1000 steps=193 fid=1.000000000000000 max|dp|=7.77e-16 groups=exact splits=26 split_err_sum=4.22e-15
+PASS 770/1000 steps=28 fid=1.000000000000000 max|dp|=2.22e-16 groups=exact splits=8 split_err_sum=0.00e+00
+PASS 771/1000 steps=17 fid=0.999999999999999 max|dp|=0.00e+00 groups=exact splits=10 split_err_sum=0.00e+00
+PASS 772/1000 steps=70 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=15 split_err_sum=1.89e-15
+PASS 773/1000 steps=52 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=9 split_err_sum=5.55e-16 custom=[[0, 1, 2, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14], [3], [9], [15]] ref=[[0, 1, 2, 4, 5, 6, 7, 8, 10, 11, 12], [3], [9], [13], [14], [15]]
+PASS 774/1000 steps=247 fid=1.000000000000000 max|dp|=6.38e-15 groups=coarse splits=19 split_err_sum=1.08e-14 custom=[[0, 2, 3, 4, 5, 6, 7, 9, 12, 13, 14, 15], [1], [8], [10], [11]] ref=[[0, 2, 3, 4, 5, 7, 9, 12, 13, 14, 15], [1], [6], [8], [10], [11]]
+PASS 775/1000 steps=132 fid=1.000000000000000 max|dp|=7.77e-16 groups=exact splits=25 split_err_sum=7.55e-15
+PASS 776/1000 steps=159 fid=0.999999999999999 max|dp|=2.55e-15 groups=coarse splits=19 split_err_sum=4.44e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15], [13]] ref=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15], [1], [13]]
+PASS 777/1000 steps=245 fid=0.999999999999999 max|dp|=8.88e-16 groups=coarse splits=49 split_err_sum=5.33e-15 custom=[[0], [1, 2, 3, 4, 5, 7, 8, 9, 11, 12, 13, 14, 15], [6], [10]] ref=[[0], [1, 2, 3, 4, 7, 8, 9, 11, 12, 13, 14, 15], [5], [6], [10]]
+PASS 778/1000 steps=63 fid=0.999999999999999 max|dp|=1.11e-16 groups=coarse splits=15 split_err_sum=8.88e-16 custom=[[0], [1, 5, 6, 7, 8, 10, 13], [2], [3], [4], [9], [11], [12], [14], [15]] ref=[[0], [1], [2], [3], [4], [5, 6, 7, 8], [9], [10, 13], [11], [12], [14], [15]]
+PASS 779/1000 steps=207 fid=1.000000000000002 max|dp|=2.05e-15 groups=coarse splits=33 split_err_sum=5.22e-15 custom=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [1]] ref=[[0, 2, 3, 4, 5, 6, 8, 9, 10, 11, 13, 14, 15], [1], [7], [12]]
+PASS 780/1000 steps=138 fid=0.999999999999999 max|dp|=7.77e-16 groups=coarse splits=25 split_err_sum=5.66e-15 custom=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [1]] ref=[[0, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 14, 15], [1], [8], [13]]
+PASS 781/1000 steps=241 fid=1.000000000000001 max|dp|=3.00e-15 groups=exact splits=21 split_err_sum=8.99e-15
+PASS 782/1000 steps=130 fid=0.999999999999999 max|dp|=9.99e-16 groups=coarse splits=40 split_err_sum=3.33e-16 custom=[[0], [1, 4, 11, 15], [2], [3, 5, 6, 8, 9, 10, 12, 13], [7], [14]] ref=[[0], [1, 4, 11], [2], [3, 5, 6, 8, 9, 10, 12, 13], [7], [14], [15]]
+PASS 783/1000 steps=173 fid=0.999999999999999 max|dp|=4.55e-15 groups=coarse splits=24 split_err_sum=1.05e-14 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15], [12]]
+PASS 784/1000 steps=227 fid=1.000000000000000 max|dp|=5.12e-14 groups=exact splits=26 split_err_sum=4.44e-16
+PASS 785/1000 steps=194 fid=1.000000000000000 max|dp|=5.77e-15 groups=coarse splits=19 split_err_sum=0.00e+00 custom=[[0], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0], [1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15], [9]]
+PASS 786/1000 steps=16 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=3 split_err_sum=0.00e+00 custom=[[0, 7, 13, 15], [1], [2, 3], [4, 9], [5], [6], [8], [10, 12], [11], [14]] ref=[[0, 7, 13, 15], [1], [2, 3], [4, 9], [5], [6], [8], [10], [11], [12], [14]]
+PASS 787/1000 steps=78 fid=1.000000000000000 max|dp|=4.09e-14 groups=coarse splits=12 split_err_sum=5.55e-16 custom=[[0, 1, 3, 5, 6, 7, 8, 9, 12, 14, 15], [2], [4], [10], [11], [13]] ref=[[0, 1, 3, 15], [2], [4], [5], [6], [7, 8, 12], [9], [10], [11], [13], [14]]
+PASS 788/1000 steps=234 fid=0.999999999999999 max|dp|=5.77e-15 groups=coarse splits=31 split_err_sum=1.11e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15], [13]] ref=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 12, 14, 15], [6], [11], [13]]
+PASS 789/1000 steps=56 fid=0.999999999999999 max|dp|=1.11e-16 groups=coarse splits=12 split_err_sum=1.11e-16 custom=[[0], [1, 10, 11], [2, 5, 8, 9, 12, 13, 14, 15], [3], [4], [6], [7]] ref=[[0], [1, 11], [2, 12, 14, 15], [3], [4], [5, 8, 9], [6], [7], [10], [13]]
+PASS 790/1000 steps=68 fid=1.000000000000000 max|dp|=2.78e-16 groups=coarse splits=19 split_err_sum=4.44e-16 custom=[[0], [1, 3, 5, 11, 13, 14, 15], [2], [4], [6], [7], [8], [9], [10], [12]] ref=[[0], [1, 5, 11, 13, 15], [2], [3], [4], [6], [7], [8], [9], [10], [12], [14]]
+PASS 791/1000 steps=18 fid=1.000000000000000 max|dp|=1.39e-17 groups=exact splits=6 split_err_sum=0.00e+00
+PASS 792/1000 steps=241 fid=0.999999999999999 max|dp|=1.39e-15 groups=coarse splits=53 split_err_sum=2.00e-15 custom=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [5]] ref=[[0], [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 14, 15], [5], [13]]
+PASS 793/1000 steps=235 fid=0.999999999999998 max|dp|=4.00e-15 groups=coarse splits=14 split_err_sum=5.88e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15], [1], [14]]
+PASS 794/1000 steps=248 fid=1.000000000000000 max|dp|=4.11e-15 groups=exact splits=42 split_err_sum=1.22e-15
+PASS 795/1000 steps=102 fid=1.000000000000000 max|dp|=2.78e-16 groups=coarse splits=13 split_err_sum=8.88e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15], [10]] ref=[[0, 1, 3, 4, 5, 6, 7, 8, 9, 11, 13, 14, 15], [2], [10], [12]]
+PASS 796/1000 steps=150 fid=1.000000000000000 max|dp|=8.88e-16 groups=coarse splits=28 split_err_sum=2.55e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 13, 14, 15], [11], [12]] ref=[[0, 1, 2, 3, 4, 5, 7, 10, 14, 15], [6], [8], [9], [11], [12], [13]]
+PASS 797/1000 steps=199 fid=0.999999999999997 max|dp|=1.55e-15 groups=exact splits=21 split_err_sum=1.22e-15
+PASS 798/1000 steps=76 fid=1.000000000000000 max|dp|=2.33e-14 groups=coarse splits=26 split_err_sum=3.33e-16 custom=[[0, 1, 3, 4, 5, 6, 8, 10, 11, 14], [2], [7], [9, 15], [12], [13]] ref=[[0, 1, 3, 4, 5, 6, 10, 11, 14], [2], [7], [8], [9, 15], [12], [13]]
+PASS 799/1000 steps=31 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=8 split_err_sum=0.00e+00 custom=[[0, 2, 5, 14], [1], [3], [4], [6, 11], [7], [8, 10], [9], [12], [13], [15]] ref=[[0, 5, 14], [1], [2], [3], [4], [6, 11], [7], [8, 10], [9], [12], [13], [15]]
+PASS 800/1000 steps=41 fid=0.999999999999999 max|dp|=1.11e-16 groups=exact splits=9 split_err_sum=0.00e+00
+PASS 801/1000 steps=159 fid=1.000000000000000 max|dp|=7.77e-16 groups=exact splits=19 split_err_sum=1.44e-15
+PASS 802/1000 steps=162 fid=1.000000000000000 max|dp|=4.44e-16 groups=exact splits=36 split_err_sum=2.22e-16
+PASS 803/1000 steps=51 fid=1.000000000000001 max|dp|=2.22e-16 groups=coarse splits=17 split_err_sum=4.44e-16 custom=[[0], [1, 2, 3, 8, 9, 10, 14], [4, 6], [5], [7], [11], [12], [13], [15]] ref=[[0], [1], [2], [3, 8, 9, 10, 14], [4, 6], [5], [7], [11], [12], [13], [15]]
+PASS 804/1000 steps=217 fid=1.000000000000003 max|dp|=3.89e-15 groups=exact splits=27 split_err_sum=7.88e-15
+PASS 805/1000 steps=231 fid=1.000000000000000 max|dp|=8.88e-16 groups=coarse splits=16 split_err_sum=3.33e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 15], [8], [14]] ref=[[0], [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 15], [8], [14]]
+PASS 806/1000 steps=228 fid=1.000000000000000 max|dp|=1.04e-14 groups=exact splits=43 split_err_sum=8.22e-15
+PASS 807/1000 steps=48 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=12 split_err_sum=3.33e-16 custom=[[0, 1, 3, 4, 7, 8, 9, 12, 14], [2], [5], [6], [10], [11], [13], [15]] ref=[[0, 1, 4, 7, 8, 12, 14], [2], [3], [5], [6], [9], [10], [11], [13], [15]]
+PASS 808/1000 steps=144 fid=0.999999999999999 max|dp|=1.33e-15 groups=coarse splits=29 split_err_sum=5.77e-15 custom=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14], [1], [11], [15]] ref=[[0], [1], [2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14], [11], [15]]
+PASS 809/1000 steps=179 fid=1.000000000000000 max|dp|=6.66e-16 groups=coarse splits=31 split_err_sum=4.44e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 15], [11], [14]]
+PASS 810/1000 steps=226 fid=1.000000000000001 max|dp|=4.11e-15 groups=exact splits=32 split_err_sum=5.00e-15
+PASS 811/1000 steps=206 fid=0.999999999999993 max|dp|=9.44e-16 groups=exact splits=11 split_err_sum=2.22e-16
+PASS 812/1000 steps=237 fid=1.000000000000000 max|dp|=1.47e-14 groups=exact splits=30 split_err_sum=7.55e-15
+PASS 813/1000 steps=230 fid=0.999999999999995 max|dp|=9.21e-15 groups=coarse splits=33 split_err_sum=7.66e-15 custom=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [5]] ref=[[0, 1, 2, 4, 6, 7, 8, 9, 11, 12, 13, 14, 15], [3], [5], [10]]
+PASS 814/1000 steps=113 fid=0.999999999999997 max|dp|=8.88e-16 groups=exact splits=15 split_err_sum=3.33e-15
+PASS 815/1000 steps=176 fid=0.999999999999996 max|dp|=1.17e-15 groups=exact splits=28 split_err_sum=2.44e-15
+PASS 816/1000 steps=197 fid=1.000000000000004 max|dp|=3.33e-15 groups=coarse splits=36 split_err_sum=1.67e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 11, 12, 13, 14], [7], [10], [15]] ref=[[0, 1, 2, 5, 9, 12, 13], [3, 4, 6], [7], [8, 11, 14], [10], [15]]
+PASS 817/1000 steps=20 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=8 split_err_sum=1.11e-16
+PASS 818/1000 steps=144 fid=1.000000000000000 max|dp|=5.55e-16 groups=coarse splits=33 split_err_sum=1.67e-15 custom=[[0, 1, 2, 3, 5, 6, 7, 11, 13, 14], [4], [8], [9], [10], [12], [15]] ref=[[0], [1, 2, 3, 5, 7, 11, 13, 14], [4], [6], [8], [9], [10], [12], [15]]
+PASS 819/1000 steps=212 fid=1.000000000000000 max|dp|=5.00e-15 groups=coarse splits=30 split_err_sum=3.44e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 8, 9, 10, 11, 12, 13, 14, 15], [6], [7]]
+PASS 820/1000 steps=225 fid=1.000000000000000 max|dp|=2.33e-15 groups=coarse splits=47 split_err_sum=8.44e-15 custom=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [1]] ref=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15], [1], [11]]
+PASS 821/1000 steps=126 fid=0.999999999999995 max|dp|=2.33e-15 groups=exact splits=23 split_err_sum=4.44e-16
+PASS 822/1000 steps=50 fid=1.000000000000000 max|dp|=1.11e-16 groups=coarse splits=16 split_err_sum=5.55e-16 custom=[[0], [1, 8, 9, 12, 14, 15], [2, 5], [3], [4], [6], [7], [10], [11], [13]] ref=[[0], [1, 8, 9, 14, 15], [2, 5], [3], [4], [6], [7], [10], [11], [12], [13]]
+PASS 823/1000 steps=18 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=7 split_err_sum=0.00e+00
+PASS 824/1000 steps=176 fid=1.000000000000003 max|dp|=3.55e-15 groups=coarse splits=40 split_err_sum=3.00e-15 custom=[[0, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15], [1], [8]] ref=[[0], [1], [2, 3, 4, 5, 6, 7, 10, 11, 12, 13, 15], [8], [9], [14]]
+PASS 825/1000 steps=57 fid=1.000000000000000 max|dp|=1.11e-16 groups=coarse splits=11 split_err_sum=0.00e+00 custom=[[0], [1], [2], [3], [4], [5, 12], [6], [7, 8, 9, 10, 11, 13, 14, 15]] ref=[[0], [1], [2], [3], [4], [5, 12], [6], [7, 8, 9, 10, 13, 14, 15], [11]]
+PASS 826/1000 steps=162 fid=1.000000000000000 max|dp|=1.67e-15 groups=coarse splits=33 split_err_sum=7.11e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], [14], [15]]
+PASS 827/1000 steps=36 fid=1.000000000000000 max|dp|=1.11e-16 groups=coarse splits=15 split_err_sum=0.00e+00 custom=[[0], [1, 5, 9], [2], [3], [4], [6], [7], [8], [10], [11], [12, 15], [13], [14]] ref=[[0], [1], [2], [3], [4], [5], [6], [7], [8], [9], [10], [11], [12, 15], [13], [14]]
+PASS 828/1000 steps=99 fid=1.000000000000000 max|dp|=4.44e-16 groups=coarse splits=33 split_err_sum=8.88e-16 custom=[[0, 2, 3, 4, 5, 6, 8, 9, 11, 14, 15], [1], [7], [10], [12], [13]] ref=[[0, 2, 3, 5, 8, 11], [1], [4], [6, 14, 15], [7], [9], [10], [12], [13]]
+PASS 829/1000 steps=170 fid=1.000000000000000 max|dp|=2.00e-15 groups=exact splits=22 split_err_sum=1.33e-15
+PASS 830/1000 steps=84 fid=1.000000000000000 max|dp|=2.22e-16 groups=coarse splits=31 split_err_sum=1.55e-15 custom=[[0, 1, 2, 4, 10, 11, 14, 15], [3], [5], [6], [7], [8], [9], [12], [13]] ref=[[0, 10, 14, 15], [1, 2], [3], [4], [5], [6], [7], [8], [9], [11], [12], [13]]
+PASS 831/1000 steps=231 fid=0.999999999999960 max|dp|=8.77e-15 groups=coarse splits=27 split_err_sum=4.00e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15], [6]]
+PASS 832/1000 steps=114 fid=1.000000000000000 max|dp|=1.11e-15 groups=coarse splits=35 split_err_sum=9.99e-16 custom=[[0], [1, 3, 5, 6, 7, 8, 9, 13, 14, 15], [2], [4], [10], [11], [12]] ref=[[0], [1, 3, 5, 6, 8, 9, 13, 14, 15], [2], [4], [7], [10], [11], [12]]
+PASS 833/1000 steps=164 fid=1.000000000000000 max|dp|=3.89e-16 groups=exact splits=22 split_err_sum=3.33e-16
+PASS 834/1000 steps=155 fid=1.000000000000000 max|dp|=2.11e-15 groups=exact splits=19 split_err_sum=1.33e-15
+PASS 835/1000 steps=189 fid=1.000000000000000 max|dp|=7.77e-16 groups=coarse splits=19 split_err_sum=9.66e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15], [4], [14]]
+PASS 836/1000 steps=249 fid=1.000000000000000 max|dp|=1.33e-15 groups=exact splits=26 split_err_sum=2.22e-16
+PASS 837/1000 steps=18 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=5 split_err_sum=0.00e+00 custom=[[0], [1], [2, 8, 11], [3], [4], [5], [6], [7], [9], [10], [12, 13], [14], [15]] ref=[[0], [1], [2], [3], [4], [5], [6], [7], [8, 11], [9], [10], [12, 13], [14], [15]]
+PASS 838/1000 steps=212 fid=0.999999999999999 max|dp|=9.99e-16 groups=exact splits=23 split_err_sum=1.89e-15
+PASS 839/1000 steps=242 fid=0.999999999999998 max|dp|=6.55e-15 groups=coarse splits=19 split_err_sum=7.22e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15], [8]]
+PASS 840/1000 steps=160 fid=0.999999999999999 max|dp|=2.44e-15 groups=coarse splits=15 split_err_sum=6.99e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15], [10]] ref=[[0, 2, 3, 6, 7, 8, 9, 11, 12, 13, 14, 15], [1], [4], [5], [10]]
+PASS 841/1000 steps=28 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=13 split_err_sum=0.00e+00 custom=[[0, 2, 14], [1], [3], [4], [5], [6, 11], [7], [8], [9], [10], [12], [13], [15]] ref=[[0], [1], [2, 14], [3], [4], [5], [6, 11], [7], [8], [9], [10], [12], [13], [15]]
+PASS 842/1000 steps=68 fid=1.000000000000000 max|dp|=7.33e-15 groups=coarse splits=17 split_err_sum=2.22e-16 custom=[[0, 1, 4, 13, 15], [2, 14], [3], [5], [6], [7], [8], [9], [10], [11], [12]] ref=[[0, 13, 15], [1, 4], [2, 14], [3], [5], [6], [7], [8], [9], [10], [11], [12]]
+PASS 843/1000 steps=199 fid=1.000000000000004 max|dp|=6.66e-16 groups=coarse splits=26 split_err_sum=5.11e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15], [14]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], [14], [15]]
+PASS 844/1000 steps=144 fid=1.000000000000000 max|dp|=1.11e-15 groups=exact splits=26 split_err_sum=8.88e-16
+PASS 845/1000 steps=105 fid=1.000000000000000 max|dp|=2.22e-15 groups=exact splits=30 split_err_sum=1.11e-15
+PASS 846/1000 steps=107 fid=1.000000000000002 max|dp|=6.66e-16 groups=coarse splits=25 split_err_sum=1.22e-15 custom=[[0, 1, 2, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [3], [5]] ref=[[0, 1, 2, 4, 6, 8, 9, 10, 11, 12, 13, 14, 15], [3], [5], [7]]
+PASS 847/1000 steps=161 fid=1.000000000000000 max|dp|=1.22e-15 groups=coarse splits=13 split_err_sum=1.11e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15], [7]]
+PASS 848/1000 steps=37 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=7 split_err_sum=0.00e+00
+PASS 849/1000 steps=183 fid=1.000000000000001 max|dp|=1.33e-15 groups=exact splits=22 split_err_sum=8.33e-15
+PASS 850/1000 steps=253 fid=1.000000000000000 max|dp|=3.66e-15 groups=coarse splits=30 split_err_sum=1.44e-15 custom=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [5]] ref=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14], [5], [15]]
+PASS 851/1000 steps=40 fid=1.000000000000000 max|dp|=4.44e-16 groups=coarse splits=14 split_err_sum=1.11e-16 custom=[[0], [1], [2], [3, 6], [4, 7, 15], [5], [8], [9], [10], [11], [12, 13], [14]] ref=[[0], [1], [2], [3, 6], [4, 7], [5], [8], [9], [10], [11], [12, 13], [14], [15]]
+PASS 852/1000 steps=48 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=6 split_err_sum=0.00e+00 custom=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15], [3], [12]] ref=[[0, 2, 4, 5, 7, 8, 9, 10, 13, 14, 15], [1, 6], [3], [11], [12]]
+PASS 853/1000 steps=33 fid=1.000000000000000 max|dp|=1.11e-16 groups=exact splits=10 split_err_sum=0.00e+00
+PASS 854/1000 steps=154 fid=1.000000000000000 max|dp|=1.78e-15 groups=coarse splits=32 split_err_sum=9.99e-16 custom=[[0, 1, 2, 3, 5, 6, 9, 10, 11, 12, 13, 14, 15], [4], [7], [8]] ref=[[0, 1, 2, 3, 6, 9, 10, 11, 12, 13, 14, 15], [4], [5], [7], [8]]
+PASS 855/1000 steps=236 fid=1.000000000000001 max|dp|=8.88e-16 groups=exact splits=21 split_err_sum=2.00e-15
+PASS 856/1000 steps=40 fid=1.000000000000000 max|dp|=1.11e-16 groups=coarse splits=17 split_err_sum=2.22e-16 custom=[[0], [1], [2], [3], [4, 10, 11], [5], [6], [7], [8], [9], [12], [13], [14], [15]] ref=[[0], [1], [2], [3], [4, 11], [5], [6], [7], [8], [9], [10], [12], [13], [14], [15]]
+PASS 857/1000 steps=173 fid=1.000000000000000 max|dp|=1.78e-15 groups=exact splits=41 split_err_sum=1.22e-15
+PASS 858/1000 steps=223 fid=0.999999999999998 max|dp|=1.55e-15 groups=exact splits=22 split_err_sum=2.22e-16
+PASS 859/1000 steps=128 fid=1.000000000000000 max|dp|=1.33e-15 groups=coarse splits=44 split_err_sum=1.44e-15 custom=[[0], [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14], [8], [15]] ref=[[0], [1, 2, 3, 6, 10, 12], [4, 5, 7, 9, 11, 14], [8], [13], [15]]
+PASS 860/1000 steps=167 fid=1.000000000000000 max|dp|=1.17e-15 groups=coarse splits=18 split_err_sum=2.22e-16 custom=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15], [6]] ref=[[0, 1, 2, 3, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15], [4], [6]]
+PASS 861/1000 steps=125 fid=0.999999999999999 max|dp|=3.33e-16 groups=coarse splits=31 split_err_sum=8.88e-16 custom=[[0], [1, 2, 3, 4, 5, 7, 8, 9, 10, 12, 13, 14, 15], [6], [11]] ref=[[0], [1, 2, 3, 4, 5, 8, 9, 10, 12, 13, 15], [6], [7], [11], [14]]
+PASS 862/1000 steps=80 fid=1.000000000000000 max|dp|=3.33e-16 groups=exact splits=18 split_err_sum=1.22e-15
+PASS 863/1000 steps=108 fid=0.999999999999998 max|dp|=4.44e-16 groups=coarse splits=28 split_err_sum=7.77e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15], [13]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 14, 15], [9], [13]]
+PASS 864/1000 steps=117 fid=1.000000000000000 max|dp|=2.78e-15 groups=exact splits=25 split_err_sum=2.55e-15
+PASS 865/1000 steps=35 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=12 split_err_sum=0.00e+00
+PASS 866/1000 steps=201 fid=1.000000000000000 max|dp|=2.81e-14 groups=coarse splits=31 split_err_sum=5.55e-16 custom=[[0, 2, 3, 4, 6, 7, 8, 10, 11, 12, 14, 15], [1], [5], [9], [13]] ref=[[0], [1], [2, 3, 4, 6, 8, 10, 11, 12, 14, 15], [5], [7], [9], [13]]
+PASS 867/1000 steps=60 fid=0.999999999999999 max|dp|=0.00e+00 groups=coarse splits=16 split_err_sum=2.22e-16 custom=[[0, 2, 4, 8, 13], [1, 5, 6, 9, 11, 15], [3, 10, 12], [7], [14]] ref=[[0, 2, 4, 13], [1, 5, 6, 9, 11, 15], [3, 10, 12], [7], [8], [14]]
+PASS 868/1000 steps=38 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=22 split_err_sum=4.44e-16
+PASS 869/1000 steps=190 fid=1.000000000000000 max|dp|=7.11e-15 groups=coarse splits=26 split_err_sum=7.44e-15 custom=[[0, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14], [1], [7], [15]] ref=[[0, 2, 3, 4, 5, 6, 8, 10, 11, 12, 13, 14], [1], [7], [9], [15]]
+PASS 870/1000 steps=24 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=9 split_err_sum=0.00e+00
+PASS 871/1000 steps=118 fid=1.000000000000000 max|dp|=1.50e-15 groups=exact splits=24 split_err_sum=1.78e-15
+PASS 872/1000 steps=252 fid=1.000000000000001 max|dp|=4.44e-16 groups=coarse splits=30 split_err_sum=1.55e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15], [13]] ref=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 14, 15], [7], [13]]
+PASS 873/1000 steps=236 fid=0.999999999999999 max|dp|=3.55e-15 groups=exact splits=21 split_err_sum=2.05e-14
+PASS 874/1000 steps=207 fid=0.999999999999997 max|dp|=1.94e-15 groups=coarse splits=22 split_err_sum=3.89e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15], [13]]
+PASS 875/1000 steps=200 fid=0.999999999999998 max|dp|=1.83e-14 groups=exact splits=19 split_err_sum=8.66e-15
+PASS 876/1000 steps=182 fid=1.000000000000000 max|dp|=1.78e-15 groups=coarse splits=28 split_err_sum=4.44e-16 custom=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [3]] ref=[[0, 1, 2, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15], [3], [8]]
+PASS 877/1000 steps=141 fid=1.000000000000000 max|dp|=9.10e-15 groups=coarse splits=32 split_err_sum=1.33e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0], [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 13, 14, 15], [7], [12]]
+PASS 878/1000 steps=133 fid=1.000000000000000 max|dp|=1.22e-15 groups=exact splits=30 split_err_sum=5.11e-15
+PASS 879/1000 steps=104 fid=0.999999999999999 max|dp|=1.11e-15 groups=coarse splits=37 split_err_sum=6.66e-16 custom=[[0], [1, 4, 5, 6, 7, 9, 10, 11, 12, 14, 15], [2], [3], [8], [13]] ref=[[0], [1], [2], [3], [4, 5, 14], [6, 7, 9, 10, 12, 15], [8], [11], [13]]
+PASS 880/1000 steps=215 fid=1.000000000000008 max|dp|=9.99e-16 groups=coarse splits=39 split_err_sum=8.22e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15], [11]] ref=[[0, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15], [1], [2], [11]]
+PASS 881/1000 steps=24 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=9 split_err_sum=0.00e+00 custom=[[0], [1], [2], [3], [4], [5], [6, 8, 12, 14], [7], [9], [10], [11], [13], [15]] ref=[[0], [1], [2], [3], [4], [5], [6, 12, 14], [7], [8], [9], [10], [11], [13], [15]]
+PASS 882/1000 steps=198 fid=1.000000000000000 max|dp|=4.00e-15 groups=coarse splits=28 split_err_sum=1.22e-15 custom=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15], [3], [14]] ref=[[0, 1, 2, 4, 5, 7, 8, 9, 10, 11, 12, 13, 15], [3], [6], [14]]
+PASS 883/1000 steps=109 fid=1.000000000000001 max|dp|=5.55e-16 groups=coarse splits=18 split_err_sum=2.44e-15 custom=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [3]] ref=[[0, 1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [2], [3], [15]]
+PASS 884/1000 steps=42 fid=1.000000000000001 max|dp|=8.88e-16 groups=exact splits=12 split_err_sum=0.00e+00
+PASS 885/1000 steps=222 fid=1.000000000000002 max|dp|=8.88e-16 groups=coarse splits=32 split_err_sum=1.44e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [4], [15]]
+PASS 886/1000 steps=167 fid=1.000000000000000 max|dp|=6.66e-16 groups=coarse splits=28 split_err_sum=3.77e-15 custom=[[0, 1, 2, 4, 5, 7, 8, 9, 10, 12, 13, 14], [3], [6], [11], [15]] ref=[[0], [1], [2], [3], [4, 5, 7, 8, 9, 10, 12, 13, 14], [6], [11], [15]]
+PASS 887/1000 steps=35 fid=1.000000000000000 max|dp|=4.16e-17 groups=coarse splits=13 split_err_sum=8.88e-16 custom=[[0], [1], [2], [3], [4], [5, 6, 12], [7], [8, 14], [9, 15], [10], [11], [13]] ref=[[0], [1], [2], [3], [4], [5], [6, 12], [7], [8, 14], [9, 15], [10], [11], [13]]
+PASS 888/1000 steps=162 fid=0.999999999999999 max|dp|=1.47e-14 groups=coarse splits=25 split_err_sum=9.88e-15 custom=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15], [6]] ref=[[0, 1, 2, 3, 4, 7, 8, 9, 11, 12, 13, 14, 15], [5], [6], [10]]
+PASS 889/1000 steps=184 fid=0.999999999999998 max|dp|=4.11e-15 groups=coarse splits=27 split_err_sum=2.38e-14 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [15]] ref=[[0, 1, 2, 3, 5, 6, 7, 8, 10, 11, 12, 13, 14], [4], [9], [15]]
+PASS 890/1000 steps=77 fid=0.999999999999999 max|dp|=3.33e-16 groups=coarse splits=22 split_err_sum=6.66e-16 custom=[[0], [1], [2], [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0], [1], [2], [3, 5, 7, 8, 10], [4, 6, 9, 11, 12, 14], [13], [15]]
+PASS 891/1000 steps=205 fid=1.000000000000000 max|dp|=4.22e-15 groups=exact splits=35 split_err_sum=8.55e-15
+PASS 892/1000 steps=126 fid=1.000000000000001 max|dp|=4.44e-16 groups=coarse splits=12 split_err_sum=8.88e-16 custom=[[0], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], [14], [15]]
+PASS 893/1000 steps=125 fid=1.000000000000000 max|dp|=9.99e-16 groups=coarse splits=25 split_err_sum=7.77e-16 custom=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15], [6]] ref=[[0, 1, 2, 3, 4, 7, 8, 9, 11, 13, 14, 15], [5], [6], [10], [12]]
+PASS 894/1000 steps=154 fid=1.000000000000000 max|dp|=2.11e-15 groups=exact splits=22 split_err_sum=1.44e-15
+PASS 895/1000 steps=96 fid=1.000000000000000 max|dp|=5.55e-16 groups=coarse splits=21 split_err_sum=2.00e-15 custom=[[0], [1], [2, 3, 5, 7, 8, 9, 10, 11, 13, 14], [4], [6], [12], [15]] ref=[[0], [1], [2, 3, 9, 10, 11, 13, 14], [4], [5, 7], [6], [8], [12], [15]]
+PASS 896/1000 steps=256 fid=1.000000000000000 max|dp|=4.22e-15 groups=exact splits=20 split_err_sum=3.33e-16
+PASS 897/1000 steps=100 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=10 split_err_sum=0.00e+00 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [3]]
+PASS 898/1000 steps=255 fid=1.000000000000000 max|dp|=3.33e-16 groups=exact splits=23 split_err_sum=3.33e-16
+PASS 899/1000 steps=121 fid=0.999999999999999 max|dp|=5.55e-16 groups=coarse splits=21 split_err_sum=1.11e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 13, 14, 15], [9], [11]] ref=[[0, 1, 2, 3, 4, 6, 7, 10, 12, 14], [5, 13], [8], [9], [11], [15]]
+PASS 900/1000 steps=100 fid=1.000000000000000 max|dp|=3.89e-16 groups=coarse splits=21 split_err_sum=1.11e-16 custom=[[0, 1, 2, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [3], [4]] ref=[[0, 1, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15], [2], [3], [4], [14]]
+PASS 901/1000 steps=243 fid=1.000000000000000 max|dp|=6.27e-15 groups=exact splits=18 split_err_sum=7.11e-15
+PASS 902/1000 steps=59 fid=1.000000000000003 max|dp|=6.66e-16 groups=coarse splits=17 split_err_sum=0.00e+00 custom=[[0], [1, 4, 6, 8, 10, 11, 12, 14, 15], [2, 3], [5], [7], [9], [13]] ref=[[0], [1, 4, 6, 8], [2, 3], [5], [7], [9], [10, 14], [11, 12, 15], [13]]
+PASS 903/1000 steps=210 fid=1.000000000000010 max|dp|=1.72e-15 groups=coarse splits=18 split_err_sum=2.23e-14 custom=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 14], [5], [13], [15]] ref=[[0, 1, 3, 4, 6, 7, 8, 9, 10, 11, 12, 14], [2], [5], [13], [15]]
+PASS 904/1000 steps=185 fid=1.000000000000000 max|dp|=1.78e-15 groups=coarse splits=29 split_err_sum=8.10e-15 custom=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 12, 13, 14, 15], [5], [11]] ref=[[0, 1, 2, 3, 4, 7, 8, 9, 12, 13, 14, 15], [5], [6], [10], [11]]
+PASS 905/1000 steps=168 fid=1.000000000000000 max|dp|=3.66e-15 groups=exact splits=22 split_err_sum=1.45e-14
+PASS 906/1000 steps=195 fid=1.000000000000013 max|dp|=5.88e-15 groups=exact splits=43 split_err_sum=3.00e-15
+PASS 907/1000 steps=243 fid=0.999999999999994 max|dp|=2.78e-15 groups=exact splits=31 split_err_sum=2.89e-15
+PASS 908/1000 steps=159 fid=1.000000000000000 max|dp|=2.22e-16 groups=coarse splits=26 split_err_sum=1.33e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [2]]
+PASS 909/1000 steps=185 fid=0.999999999999995 max|dp|=2.22e-15 groups=exact splits=27 split_err_sum=1.20e-14
+PASS 910/1000 steps=195 fid=0.999999999999999 max|dp|=5.00e-15 groups=coarse splits=33 split_err_sum=7.99e-15 custom=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [3]] ref=[[0, 1, 2, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15], [3], [8]]
+PASS 911/1000 steps=79 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=24 split_err_sum=2.22e-16 custom=[[0, 3, 4, 6, 7, 8, 9, 10, 12, 13, 14, 15], [1], [2, 11], [5]] ref=[[0, 3, 4, 6, 7, 8, 9, 10, 13, 14, 15], [1], [2, 11], [5], [12]]
+PASS 912/1000 steps=28 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=10 split_err_sum=0.00e+00
+PASS 913/1000 steps=177 fid=1.000000000000001 max|dp|=1.94e-15 groups=exact splits=26 split_err_sum=3.22e-15
+PASS 914/1000 steps=182 fid=0.999999999999999 max|dp|=8.88e-16 groups=coarse splits=31 split_err_sum=2.22e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15], [12]]
+PASS 915/1000 steps=23 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=11 split_err_sum=0.00e+00
+PASS 916/1000 steps=30 fid=1.000000000000001 max|dp|=0.00e+00 groups=exact splits=7 split_err_sum=1.11e-16
+PASS 917/1000 steps=82 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=17 split_err_sum=1.55e-15 custom=[[0], [1, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [2], [4]] ref=[[0], [1, 3, 5, 6, 7, 10, 11, 12, 13, 14, 15], [2], [4], [8], [9]]
+PASS 918/1000 steps=148 fid=0.999999999999996 max|dp|=1.22e-15 groups=coarse splits=29 split_err_sum=1.11e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 15], [9], [14]] ref=[[0], [1, 2, 3, 5, 6, 7, 10, 11, 12, 13, 15], [4], [8], [9], [14]]
+PASS 919/1000 steps=146 fid=1.000000000000000 max|dp|=8.88e-16 groups=coarse splits=17 split_err_sum=4.44e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15], [9]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 10, 11, 12, 13, 14, 15], [8], [9]]
+PASS 920/1000 steps=252 fid=0.999999999999996 max|dp|=1.69e-14 groups=exact splits=23 split_err_sum=8.88e-16
+PASS 921/1000 steps=181 fid=0.999999999999998 max|dp|=0.00e+00 groups=exact splits=17 split_err_sum=4.44e-16
+PASS 922/1000 steps=44 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=14 split_err_sum=1.55e-15
+PASS 923/1000 steps=174 fid=1.000000000000000 max|dp|=8.88e-16 groups=exact splits=30 split_err_sum=2.44e-15
+PASS 924/1000 steps=24 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=9 split_err_sum=0.00e+00
+PASS 925/1000 steps=240 fid=1.000000000000000 max|dp|=3.44e-15 groups=coarse splits=52 split_err_sum=4.22e-15 custom=[[0, 1, 2, 3, 4, 7, 8, 9, 10, 11, 12, 13, 14, 15], [5], [6]] ref=[[0, 1, 2, 3, 7, 8, 9, 10, 11, 12, 13, 14, 15], [4], [5], [6]]
+PASS 926/1000 steps=245 fid=1.000000000000000 max|dp|=7.55e-15 groups=coarse splits=27 split_err_sum=5.44e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15], [13]]
+PASS 927/1000 steps=100 fid=1.000000000000000 max|dp|=5.55e-16 groups=exact splits=33 split_err_sum=5.55e-16
+PASS 928/1000 steps=69 fid=0.999999999999999 max|dp|=0.00e+00 groups=coarse splits=25 split_err_sum=1.55e-15 custom=[[0, 6, 10, 13, 14, 15], [1], [2, 4], [3], [5], [7, 12], [8], [9], [11]] ref=[[0, 6, 10, 14, 15], [1], [2, 4], [3], [5], [7, 12], [8], [9], [11], [13]]
+PASS 929/1000 steps=175 fid=1.000000000000000 max|dp|=1.44e-15 groups=exact splits=24 split_err_sum=6.66e-16
+PASS 930/1000 steps=71 fid=0.999999999999999 max|dp|=5.55e-16 groups=coarse splits=13 split_err_sum=1.11e-16 custom=[[0, 12], [1, 2, 4, 5, 6, 7, 9, 10, 13, 14, 15], [3], [8], [11]] ref=[[0, 12], [1, 4, 5, 6, 7, 9, 10, 13, 14], [2], [3], [8], [11], [15]]
+PASS 931/1000 steps=44 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=13 split_err_sum=2.22e-16 custom=[[0, 4, 13, 15], [1], [2, 3, 5, 10, 12], [6], [7], [8], [9], [11], [14]] ref=[[0, 13, 15], [1], [2, 3, 5, 10, 12], [4], [6], [7], [8], [9], [11], [14]]
+PASS 932/1000 steps=75 fid=1.000000000000000 max|dp|=4.44e-16 groups=coarse splits=24 split_err_sum=5.55e-16 custom=[[0], [1, 2, 3, 5, 6, 9, 12, 15], [4], [7], [8], [10], [11], [13], [14]] ref=[[0], [1, 2, 3, 5, 6, 9], [4], [7], [8], [10], [11], [12, 15], [13], [14]]
+PASS 933/1000 steps=38 fid=1.000000000000000 max|dp|=6.66e-16 groups=exact splits=15 split_err_sum=0.00e+00
+PASS 934/1000 steps=75 fid=1.000000000000002 max|dp|=1.55e-15 groups=coarse splits=15 split_err_sum=0.00e+00 custom=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [3]] ref=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15], [3], [10]]
+PASS 935/1000 steps=125 fid=1.000000000000000 max|dp|=6.11e-16 groups=coarse splits=19 split_err_sum=1.55e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15], [7]] ref=[[0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 15], [7], [14]]
+PASS 936/1000 steps=137 fid=1.000000000000000 max|dp|=4.44e-16 groups=coarse splits=38 split_err_sum=7.77e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 13, 14, 15], [8], [12]]
+PASS 937/1000 steps=77 fid=0.999999999999999 max|dp|=5.00e-16 groups=coarse splits=15 split_err_sum=2.22e-16 custom=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [3]] ref=[[0, 1, 2, 4, 6, 7, 9, 10, 11, 12], [3], [5], [8], [13], [14], [15]]
+PASS 938/1000 steps=107 fid=1.000000000000000 max|dp|=1.67e-16 groups=exact splits=22 split_err_sum=4.44e-16
+PASS 939/1000 steps=31 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=7 split_err_sum=0.00e+00 custom=[[0], [1, 2, 3, 4, 5, 6, 13, 14], [7], [8], [9], [10], [11], [12], [15]] ref=[[0], [1], [2, 3, 4, 5, 6, 13, 14], [7], [8], [9], [10], [11], [12], [15]]
+PASS 940/1000 steps=256 fid=1.000000000000002 max|dp|=3.11e-15 groups=exact splits=34 split_err_sum=4.66e-15
+PASS 941/1000 steps=175 fid=1.000000000000000 max|dp|=6.55e-15 groups=coarse splits=38 split_err_sum=5.66e-15 custom=[[0, 1, 2, 5, 6, 10, 12, 15], [3], [4, 11], [7], [8], [9], [13], [14]] ref=[[0, 1, 2, 5, 10, 12, 15], [3], [4, 11], [6], [7], [8], [9], [13], [14]]
+PASS 942/1000 steps=46 fid=0.999999999999999 max|dp|=0.00e+00 groups=coarse splits=8 split_err_sum=1.89e-15 custom=[[0, 2, 3, 4, 6, 7, 8, 10, 11, 13, 14, 15], [1], [5], [9], [12]] ref=[[0, 2, 3, 4, 6, 7, 8, 10, 11, 13, 14], [1], [5], [9], [12], [15]]
+PASS 943/1000 steps=87 fid=1.000000000000000 max|dp|=2.22e-16 groups=exact splits=31 split_err_sum=8.88e-16
+PASS 944/1000 steps=75 fid=1.000000000000000 max|dp|=7.77e-16 groups=coarse splits=20 split_err_sum=1.22e-15 custom=[[0, 2, 3, 4, 5, 11, 12, 13, 14, 15], [1], [6], [7, 9], [8], [10]] ref=[[0, 3, 4, 5, 11, 12, 13, 14, 15], [1], [2], [6], [7, 9], [8], [10]]
+PASS 945/1000 steps=94 fid=0.999999999999996 max|dp|=1.44e-15 groups=coarse splits=24 split_err_sum=3.44e-15 custom=[[0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [4]] ref=[[0, 1, 2, 3, 5, 6, 7, 8, 11, 12, 13, 14, 15], [4], [9], [10]]
+PASS 946/1000 steps=239 fid=0.999999999999999 max|dp|=7.77e-15 groups=exact splits=36 split_err_sum=3.77e-15
+PASS 947/1000 steps=37 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=20 split_err_sum=0.00e+00
+PASS 948/1000 steps=219 fid=1.000000000000000 max|dp|=4.11e-15 groups=exact splits=22 split_err_sum=5.55e-15
+PASS 949/1000 steps=248 fid=0.999999999999999 max|dp|=9.99e-16 groups=exact splits=18 split_err_sum=1.89e-15
+PASS 950/1000 steps=16 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=7 split_err_sum=0.00e+00 custom=[[0], [1], [2], [3], [4], [5], [6], [7], [8], [9, 12, 13], [10], [11], [14], [15]] ref=[[0], [1], [2], [3], [4], [5], [6], [7], [8], [9], [10], [11], [12, 13], [14], [15]]
+PASS 951/1000 steps=175 fid=1.000000000000000 max|dp|=7.77e-16 groups=exact splits=30 split_err_sum=3.66e-15
+PASS 952/1000 steps=253 fid=1.000000000000002 max|dp|=5.38e-15 groups=coarse splits=26 split_err_sum=8.55e-15 custom=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 13, 14, 15], [6], [12]] ref=[[0, 1, 2, 3, 5, 7, 8, 9, 10, 11, 13, 14, 15], [4], [6], [12]]
+PASS 953/1000 steps=113 fid=1.000000000000000 max|dp|=7.77e-16 groups=coarse splits=37 split_err_sum=0.00e+00 custom=[[0, 1, 2, 3, 5, 7, 10, 11, 12, 14], [4], [6], [8], [9], [13], [15]] ref=[[0, 11], [1, 2, 3, 5, 7, 10, 12, 14], [4], [6], [8], [9], [13], [15]]
+PASS 954/1000 steps=55 fid=1.000000000000000 max|dp|=4.44e-16 groups=coarse splits=13 split_err_sum=6.66e-16 custom=[[0], [1, 3, 5, 6, 7, 8, 11, 12, 13, 14], [2], [4], [9], [10], [15]] ref=[[0], [1, 13], [2], [3, 5, 6, 7, 8, 11, 12, 14], [4], [9], [10], [15]]
+PASS 955/1000 steps=73 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=30 split_err_sum=5.55e-16 custom=[[0], [1], [2, 3, 4, 6, 7], [5], [8], [9], [10, 11], [12], [13], [14], [15]] ref=[[0], [1], [2, 6], [3, 7], [4], [5], [8], [9], [10, 11], [12], [13], [14], [15]]
+PASS 956/1000 steps=204 fid=1.000000000000000 max|dp|=7.11e-15 groups=exact splits=34 split_err_sum=1.35e-14
+PASS 957/1000 steps=188 fid=1.000000000000000 max|dp|=3.44e-15 groups=coarse splits=37 split_err_sum=7.22e-15 custom=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15], [1], [14]] ref=[[0, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 15], [1], [9], [14]]
+PASS 958/1000 steps=170 fid=0.999999999999999 max|dp|=5.33e-15 groups=coarse splits=26 split_err_sum=1.32e-14 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15], [13]]
+PASS 959/1000 steps=181 fid=1.000000000000001 max|dp|=5.00e-15 groups=exact splits=37 split_err_sum=1.18e-14
+PASS 960/1000 steps=193 fid=1.000000000000002 max|dp|=1.11e-15 groups=exact splits=21 split_err_sum=2.33e-14
+PASS 961/1000 steps=95 fid=1.000000000000000 max|dp|=1.11e-15 groups=coarse splits=18 split_err_sum=1.11e-15 custom=[[0, 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15], [2], [14]] ref=[[0, 1, 3, 5, 7, 8, 9, 10, 11, 12, 13, 15], [2], [4], [6], [14]]
+PASS 962/1000 steps=62 fid=1.000000000000000 max|dp|=1.11e-16 groups=coarse splits=20 split_err_sum=1.22e-15 custom=[[0], [1], [2], [3, 11, 14], [4, 5, 6, 7, 9], [8], [10], [12], [13], [15]] ref=[[0], [1], [2], [3, 11, 14], [4, 5], [6, 7, 9], [8], [10], [12], [13], [15]]
+PASS 963/1000 steps=203 fid=0.999999999999999 max|dp|=3.33e-15 groups=coarse splits=31 split_err_sum=7.11e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15], [13]]
+PASS 964/1000 steps=61 fid=1.000000000000000 max|dp|=0.00e+00 groups=coarse splits=11 split_err_sum=0.00e+00 custom=[[0, 1, 2, 3, 5, 7, 8, 9, 10, 11, 13, 14, 15], [4], [6], [12]] ref=[[0], [1, 2, 3, 5, 7, 8, 9, 11, 13, 14, 15], [4], [6], [10], [12]]
+PASS 965/1000 steps=235 fid=1.000000000000000 max|dp|=1.45e-14 groups=exact splits=39 split_err_sum=1.68e-14
+PASS 966/1000 steps=132 fid=1.000000000000000 max|dp|=1.28e-15 groups=exact splits=34 split_err_sum=5.55e-16
+PASS 967/1000 steps=76 fid=0.999999988799382 max|dp|=5.55e-16 groups=coarse splits=19 split_err_sum=1.12e-08 custom=[[0, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [1], [2], [3]] ref=[[0, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [1], [2], [3], [15]]
+PASS 968/1000 steps=229 fid=1.000000000000000 max|dp|=2.44e-15 groups=coarse splits=25 split_err_sum=1.11e-15 custom=[[0, 1, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15], [2], [6]] ref=[[0, 1, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14], [2], [6], [15]]
+PASS 969/1000 steps=76 fid=0.999999999999999 max|dp|=1.44e-15 groups=coarse splits=16 split_err_sum=0.00e+00 custom=[[0, 2, 4, 5, 6, 7, 10, 11, 12, 14, 15], [1], [3], [8], [9], [13]] ref=[[0, 4, 5, 6, 7, 10, 11, 12, 14, 15], [1], [2], [3], [8], [9], [13]]
+PASS 970/1000 steps=232 fid=1.000000000000000 max|dp|=2.11e-15 groups=exact splits=39 split_err_sum=2.66e-15
+PASS 971/1000 steps=19 fid=1.000000000000000 max|dp|=0.00e+00 groups=exact splits=5 split_err_sum=0.00e+00
+PASS 972/1000 steps=56 fid=1.000000000000000 max|dp|=3.33e-16 groups=coarse splits=11 split_err_sum=2.22e-16 custom=[[0, 1, 2, 3, 4, 6, 9, 10, 11, 14, 15], [5], [7], [8], [12], [13]] ref=[[0], [1, 2, 3, 4, 11, 14], [5], [6, 9, 15], [7], [8], [10], [12], [13]]
+PASS 973/1000 steps=210 fid=0.999999999999999 max|dp|=1.55e-15 groups=coarse splits=30 split_err_sum=2.78e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15], [6]]
+PASS 974/1000 steps=229 fid=1.000000000000001 max|dp|=1.55e-14 groups=coarse splits=40 split_err_sum=6.88e-15 custom=[[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15], [6]] ref=[[0, 1, 2, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15], [3], [6]]
+PASS 975/1000 steps=69 fid=1.000000000000000 max|dp|=1.11e-16 groups=coarse splits=12 split_err_sum=5.55e-16 custom=[[0], [1], [2, 3, 4, 5, 6, 8, 9, 11, 12], [7], [10], [13], [14], [15]] ref=[[0], [1], [2, 3, 4, 5, 6, 9, 11, 12], [7], [8], [10], [13], [14], [15]]
+PASS 976/1000 steps=140 fid=1.000000000000000 max|dp|=1.44e-15 groups=exact splits=27 split_err_sum=1.11e-16
+PASS 977/1000 steps=128 fid=1.000000000000000 max|dp|=1.67e-16 groups=coarse splits=30 split_err_sum=6.66e-16 custom=[[0, 1, 2, 3, 6, 7, 8, 9, 10, 11, 12, 13, 15], [4], [5], [14]] ref=[[0, 1, 3, 6, 8, 10, 11, 12, 13], [2], [4], [5], [7], [9], [14], [15]]
+PASS 978/1000 steps=179 fid=1.000000000000000 max|dp|=2.78e-15 groups=exact splits=22 split_err_sum=6.44e-15
+PASS 979/1000 steps=143 fid=1.000000000000001 max|dp|=1.33e-15 groups=coarse splits=15 split_err_sum=3.44e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15], [8]]
+PASS 980/1000 steps=74 fid=1.000000000000000 max|dp|=4.44e-16 groups=coarse splits=20 split_err_sum=4.44e-16 custom=[[0], [1], [2], [3, 4, 5, 7, 11, 13, 14, 15], [6], [8], [9], [10], [12]] ref=[[0], [1], [2], [3, 5, 7, 14], [4, 11, 13, 15], [6], [8], [9], [10], [12]]
+PASS 981/1000 steps=179 fid=1.000000000000000 max|dp|=9.44e-15 groups=coarse splits=13 split_err_sum=1.55e-14 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14], [12], [15]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 14], [12], [13], [15]]
+PASS 982/1000 steps=22 fid=0.999999999999999 max|dp|=0.00e+00 groups=exact splits=8 split_err_sum=0.00e+00
+PASS 983/1000 steps=171 fid=0.999999999999999 max|dp|=5.55e-16 groups=exact splits=24 split_err_sum=2.78e-15
+PASS 984/1000 steps=45 fid=1.000000000000000 max|dp|=3.82e-17 groups=coarse splits=12 split_err_sum=0.00e+00 custom=[[0, 1, 4, 7, 10, 11, 12], [2], [3], [5, 8], [6], [9], [13], [14], [15]] ref=[[0, 1, 10, 11, 12], [2], [3], [4], [5, 8], [6], [7], [9], [13], [14], [15]]
+PASS 985/1000 steps=228 fid=1.000000000000000 max|dp|=6.66e-15 groups=coarse splits=35 split_err_sum=9.10e-15 custom=[[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 13, 14, 15], [1], [11], [12]] ref=[[0, 3, 4, 5, 6, 7, 8, 13, 14, 15], [1], [2], [9], [10], [11], [12]]
+PASS 986/1000 steps=151 fid=0.999999999999999 max|dp|=2.00e-15 groups=exact splits=15 split_err_sum=2.66e-15
+PASS 987/1000 steps=205 fid=0.999999999999992 max|dp|=1.61e-15 groups=exact splits=15 split_err_sum=1.44e-15
+PASS 988/1000 steps=145 fid=0.999999999999998 max|dp|=1.11e-15 groups=coarse splits=21 split_err_sum=1.33e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15], [12], [14]] ref=[[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15], [3], [12], [14]]
+PASS 989/1000 steps=150 fid=1.000000000000000 max|dp|=3.33e-16 groups=exact splits=40 split_err_sum=2.22e-15
+PASS 990/1000 steps=227 fid=1.000000000000003 max|dp|=3.11e-15 groups=exact splits=24 split_err_sum=5.88e-15
+PASS 991/1000 steps=140 fid=0.999999999999999 max|dp|=5.55e-17 groups=exact splits=16 split_err_sum=5.55e-16
+PASS 992/1000 steps=236 fid=1.000000000000001 max|dp|=3.22e-15 groups=coarse splits=22 split_err_sum=2.89e-15 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [15]] ref=[[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14], [5], [15]]
+PASS 993/1000 steps=70 fid=0.999999999999999 max|dp|=6.66e-16 groups=coarse splits=14 split_err_sum=4.44e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 14, 15], [10], [13]] ref=[[0, 1, 2, 3, 4, 5, 7, 8, 11, 12, 14, 15], [6], [9], [10], [13]]
+PASS 994/1000 steps=152 fid=0.999999999999999 max|dp|=2.89e-15 groups=exact splits=17 split_err_sum=1.44e-15
+PASS 995/1000 steps=93 fid=1.000000000000000 max|dp|=4.44e-16 groups=coarse splits=15 split_err_sum=5.55e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15], [8]] ref=[[0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 12, 13, 14, 15], [8], [11]]
+PASS 996/1000 steps=121 fid=1.000000000000000 max|dp|=8.33e-16 groups=exact splits=24 split_err_sum=5.00e-15
+PASS 997/1000 steps=36 fid=1.000000000000000 max|dp|=1.11e-16 groups=exact splits=15 split_err_sum=6.66e-16
+PASS 998/1000 steps=101 fid=1.000000000000000 max|dp|=5.55e-16 groups=coarse splits=30 split_err_sum=0.00e+00 custom=[[0, 1, 2, 3, 4, 7, 8, 9, 10, 11, 12, 13, 14, 15], [5], [6]] ref=[[0, 1, 2, 3, 4, 8, 9, 10, 11, 12, 13, 14, 15], [5], [6], [7]]
+PASS 999/1000 steps=123 fid=1.000000000000000 max|dp|=9.99e-16 groups=coarse splits=32 split_err_sum=5.55e-16 custom=[[0], [1, 3, 4, 5, 7, 9, 10, 11, 12, 14, 15], [2, 13], [6], [8]] ref=[[0], [1, 3, 5, 7, 10, 14, 15], [2, 13], [4, 9, 11, 12], [6], [8]]
+PASS 1000/1000 steps=109 fid=1.000000000000000 max|dp|=9.44e-15 groups=coarse splits=28 split_err_sum=3.33e-16 custom=[[0, 1, 2, 3, 4, 5, 6, 7, 9, 12, 13, 14, 15], [8], [10], [11]] ref=[[0], [1, 2, 3, 4, 5, 6, 7, 9, 12, 14, 15], [8], [10], [11], [13]]
+TEST SUMMARY
+Fidelity ok            : 1000/1000 (max |1-F| = 1.120e-08)
+Max |p1_qdes - p1_ref| : 2.368e-13
+Groups exact/coarse/wrong: 394/606/0
+Max split error bound  : 1.122e-08

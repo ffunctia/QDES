@@ -5,6 +5,8 @@
 #include <cmath>
 #include <algorithm> 
 #include <random>
+#include <tuple>
+#include <atomic>
 #include <omp.h>
 
 using pybind11::array_t;
@@ -23,7 +25,9 @@ inline int logical_to_state_bit(int qubit_count, int logical_idx)
     return qubit_count - 1 - logical_idx;
 }
 
-void apply_gate(
+// Idx: integer type of the amplitude indices (int below 32 qubits, int64_t from 32 qubits on).
+template <typename Idx>
+void apply_gate_impl(
     array_t<complex<double>> state_vector,
     array_t<complex<double>> gate,
     array_t<int64_t> target_qubits){
@@ -51,16 +55,16 @@ void apply_gate(
     } 
     #pragma omp parallel
     {
-        vector<int> indices(dim);
+        vector<Idx> indices(dim);
         vector<complex<double>> col_vec(dim);
 
         #pragma omp for
-        for (int col = 0; col < (1 << n_rest); col++) {
+        for (Idx col = 0; col < (Idx(1) << n_rest); col++) {
             
             for (int row = 0; row < dim; row++) {
-                int idx = 0;
+                Idx idx = 0;
                 for (int bp = 0; bp < k; bp++)
-                    idx |= ((row >> (k - 1 - bp)) & 1)
+                    idx |= Idx((row >> (k - 1 - bp)) & 1)
                         << logical_to_state_bit(n, (int)tq(bp));
                 for (int bp = 0; bp < n_rest; bp++)
                     idx |= ((col >> (n_rest - 1 - bp)) & 1) << other[bp];
@@ -78,6 +82,17 @@ void apply_gate(
             }
         }
     }
+}
+
+void apply_gate(
+    array_t<complex<double>> state_vector,
+    array_t<complex<double>> gate,
+    array_t<int64_t> target_qubits){
+
+    if (state_vector.size() < (int64_t(1) << 32))
+        apply_gate_impl<int>(state_vector, gate, target_qubits);
+    else
+        apply_gate_impl<int64_t>(state_vector, gate, target_qubits);
 }
 
 /*
@@ -260,7 +275,8 @@ bool is_entangled_no_copy(
     return entangled_flag.load();
 }
 
-pair<array_t<complex<double>>, array_t<complex<double>>> factor_rank1_no_copy(
+// Returns (Ua, Vb, split_fidelity) with split_fidelity = ||Vb||^2 / ||psi||^2 (before norm balancing).
+std::tuple<array_t<complex<double>>, array_t<complex<double>>, double> factor_rank1_no_copy(
     array_t<complex<double>> state_vector,
     array_t<int64_t> subset,
     array_t<int64_t> complement,
@@ -309,7 +325,7 @@ pair<array_t<complex<double>>, array_t<complex<double>>> factor_rank1_no_copy(
     if (ref_col < 0) {
         for (int64_t i = 0; i < size_a; i++) Ua(i) = 0;
         for (int64_t j = 0; j < size_b; j++) Vb(j) = 0;
-        return {sv_a, sv_b};
+        return std::make_tuple(sv_a, sv_b, 1.0);
     }
 
     int64_t ref_idx_j = 0;
@@ -326,7 +342,8 @@ pair<array_t<complex<double>>, array_t<complex<double>>> factor_rank1_no_copy(
         Ua(i) = SV(ref_idx_j | idx_i) / ref_norm;
     }
 
-    #pragma omp parallel for
+    double psi_norm2 = 0.0;
+    #pragma omp parallel for reduction(+:psi_norm2)
     for (int64_t j = 0; j < size_b; j++) {
         int64_t idx_j = 0;
         for (int bp = 0; bp < n_rest; bp++) {
@@ -338,7 +355,9 @@ pair<array_t<complex<double>>, array_t<complex<double>>> factor_rank1_no_copy(
             for (int bp = 0; bp < k; bp++) {
                 if ((i >> (k - 1 - bp)) & 1) idx_i |= (1ULL << sub_bits[bp]);
             }
-            ip += conj(Ua(i)) * SV(idx_j | idx_i);
+            complex<double> amp = SV(idx_j | idx_i);
+            psi_norm2 += norm(amp);
+            ip += conj(Ua(i)) * amp;
         }
         Vb(j) = ip;
     }
@@ -346,12 +365,13 @@ pair<array_t<complex<double>>, array_t<complex<double>>> factor_rank1_no_copy(
     double vb_norm2 = 0.0;
     for (int64_t j = 0; j < size_b; j++) vb_norm2 += norm(Vb(j));
     double vb_norm = sqrt(vb_norm2);
+    double split_fidelity = (psi_norm2 > 0.0) ? (vb_norm2 / psi_norm2) : 1.0;
     if (vb_norm > EPS) {
         for (int64_t j = 0; j < size_b; j++) Vb(j) /= vb_norm;
         for (int64_t i = 0; i < size_a; i++) Ua(i) *= vb_norm;
     }
 
-    return {sv_a, sv_b};
+    return std::make_tuple(sv_a, sv_b, split_fidelity);
 }
 
 double measure_probability(
